@@ -1,0 +1,12 @@
+{
+  "name": "continual-learning",
+  "displayName": "Continual Learning",
+  "version": "1.0.0+antigravity.112d93e2",
+  "description": "Incrementally learns durable user preferences and workspace facts from transcript changes and keeps AGENTS.md up to date with plain bullet points.",
+  "logo": "assets/avatar.png",
+  "author": {
+    "name": "Eric Zakariasson"
+  },
+  "homepage": "https://github.com/cursor/plugins",
+  "repository": "https://github.com/cursor/plugins"
+}
