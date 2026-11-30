@@ -213,13 +213,24 @@ for (const [sig, expectedCode] of [
       const leftovers = fs.readdirSync(tmp).filter((f) => f.includes(".statechart-"));
       assert.deepEqual(leftovers, []);
 
-      let alive = true;
-      try {
-        process.kill(childPid, 0);
-      } catch {
-        alive = false;
+      // SIGKILL delivery/reaping can lag the parent exit, especially under load.
+      // Like the TLA+ cleanup tests, require ESRCH within a bounded interval;
+      // a permission error is not evidence that the process has gone.
+      let gone = false;
+      for (let i = 0; i < 250; i++) {
+        try {
+          process.kill(childPid, 0);
+        } catch (error) {
+          const code = (error as NodeJS.ErrnoException).code;
+          if (code === "ESRCH") {
+            gone = true;
+            break;
+          }
+          assert.equal(code, "EPERM");
+        }
+        await sleep(20);
       }
-      assert.equal(alive, false, "extractor process survived signal cleanup");
+      assert.ok(gone, "extractor process survived signal cleanup or was not reaped");
     } finally {
       fs.rmSync(tmp, { recursive: true, force: true });
     }
