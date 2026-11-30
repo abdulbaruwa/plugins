@@ -155,7 +155,7 @@
       "status": "adapted-skills",
       "reason": "Adds Lean 4 proof charts with native scratch-package isolation, explicit outputs and target-scoped trust limits. Retains inherited models, Reframe, compiler output draining/cancellation, prompt-only workflows, ownership and shipping safeguards.",
       "path": "./plugins/pstack",
-      "reviewedSourceCommit": "e391b6526a313712764c1b4a047585f4d02572bb"
+      "reviewedSourceCommit": "7150898d3b0c2e625adb6152d83c7d2b17031853"
     },
     {
       "originalName": "dyl-stack",

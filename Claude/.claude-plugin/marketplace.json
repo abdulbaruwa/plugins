@@ -209,7 +209,7 @@
       "name": "pstack",
       "source": "./plugins/pstack",
       "description": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence.",
-      "version": "0.15.49+claude.6f7612d7",
+      "version": "0.15.49+claude.3dccc78a",
       "author": {
         "name": "Lauren Tan"
       },
