@@ -73,6 +73,17 @@ jobs:
           echo "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88  $RUNNER_TEMP/tla2tools.jar" | sha256sum --check
           echo "JAVA=$JAVA_HOME_17_X64/bin/java" >> "$GITHUB_ENV"
           echo "TLA2TOOLS=$RUNNER_TEMP/tla2tools.jar" >> "$GITHUB_ENV"
+      - name: Prepare pinned Lean and Lake for live proof tests
+        shell: bash
+        run: |
+          curl --fail --location --retry 3 --output "$RUNNER_TEMP/lean.zip" \
+            https://github.com/leanprover/lean4/releases/download/v4.34.1/lean-4.34.1-linux.zip
+          echo "3013aba02bb8bf31b1cf8c9d956d60fb95bb1c10920dfe91abcaa59cb461ddac  $RUNNER_TEMP/lean.zip" | sha256sum --check
+          unzip -q "$RUNNER_TEMP/lean.zip" -d "$RUNNER_TEMP/statechart-lean"
+          LEAN_SYSROOT="$RUNNER_TEMP/statechart-lean/lean-4.34.1-linux"
+          "$LEAN_SYSROOT/bin/lean" --version | grep -F 'version 4.34.1'
+          "$LEAN_SYSROOT/bin/lake" --version | grep -F 'Lean version 4.34.1'
+          echo "LEAN_SYSROOT=$LEAN_SYSROOT" >> "$GITHUB_ENV"
       - name: Test the packaged statechart compiler and renderer
         working-directory: Codex/plugins/pstack/skills/statechart/scripts
         run: npm test
