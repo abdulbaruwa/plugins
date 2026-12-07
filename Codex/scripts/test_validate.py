@@ -202,6 +202,18 @@ class PackageValidationTests(unittest.TestCase):
             "Another literal ` here.\n")
         self.assert_error("broken relative reference ./missing.md")
 
+    def test_escaped_tick_does_not_hide_a_real_link(self):
+        (self.plugin / "README.md").write_text(
+            "Use \\` literally; see [missing](./missing.md); run `cmd`.\n")
+        self.assert_error("broken relative reference ./missing.md")
+
+    def test_reference_links_and_images_are_checked(self):
+        for text in ("See [missing][page].\n\n[page]: ./missing.md\n",
+                     "![missing image](./missing.png)\n"):
+            with self.subTest(markdown=text):
+                (self.plugin / "README.md").write_text(text)
+                self.assert_error("broken relative reference ./missing.")
+
     def test_installed_package_keeps_its_references(self):
         installed = self.root / "cache/teaching/local"
         shutil.copytree(self.plugin, installed)

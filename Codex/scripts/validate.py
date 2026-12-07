@@ -10,6 +10,7 @@ import tomllib
 from urllib.parse import unquote, urlsplit
 
 from jsonschema import Draft202012Validator
+from markdown_it import MarkdownIt
 import yaml
 
 
@@ -24,10 +25,21 @@ def contained(root, path):
         return False
 
 
+def markdown_targets(tokens):
+    for token in tokens:
+        if token.type in ("link_open", "image"):
+            target = token.attrGet("href" if token.type == "link_open" else "src")
+            if target:
+                yield target
+        if token.children:
+            yield from markdown_targets(token.children)
+
+
 def validate(root):
     root = root.resolve()
     errors = []
     counts = {"plugins": 0, "skills": 0, "mcp_servers": 0}
+    markdown_parser = MarkdownIt("commonmark").enable("table")
 
     def fail(path, message):
         errors.append(f"{path}: {message}")
@@ -222,13 +234,10 @@ def validate(root):
         for markdown in directory.rglob("*.md"):
             if not contained(directory, markdown):
                 continue
-            prose = re.sub(r"(?ms)^```.*?^```[^\n]*", "", markdown.read_text(encoding="utf-8"))
-            # Single-line code spans demonstrate syntax without creating links.
-            # Stay conservative across lines so unmatched ticks in separate
-            # Markdown blocks cannot hide a real package reference.
-            prose = re.sub(r"(?<!`)(`+)(?!`)[^\r\n]*?(?<!`)\1(?!`)", "", prose)
-            for target in re.findall(r"\[[^\]]*\]\(([^)]+)\)", prose):
-                target = target.strip().split(" ", 1)[0].strip("<>")
+            # Parse rendered links, including reference links/images. Code spans,
+            # fences, escapes and paragraph boundaries need Markdown semantics.
+            tokens = markdown_parser.parse(markdown.read_text(encoding="utf-8"))
+            for target in markdown_targets(tokens):
                 if not target or target.startswith(("#", "http:", "https:", "mailto:", "/", "$")):
                     continue
                 target = unquote(target.split("#", 1)[0])
