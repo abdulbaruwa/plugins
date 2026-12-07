@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "newegg": {
+      "type": "streamable-http",
+      "url": "https://commerce-api.newegg.com/openai/mcp/chatgpt-newegg-app"
+    }
+  }
+}

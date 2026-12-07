@@ -1,0 +1,32 @@
+{
+  "name": "oobit",
+  "description": "Pay online with single-use Oobit virtual cards, confirming each purchase in chat.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.oobit.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "oobit",
+    "payments",
+    "virtual cards",
+    "crypto",
+    "checkout",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Oobit",
+        "shortDescription": "Pay online with single-use Oobit virtual cards, confirming each purchase in chat.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

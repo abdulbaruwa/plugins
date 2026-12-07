@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seatgeek": {
+      "type": "http",
+      "url": "https://mcp-app.seatgeek.com/mcp"
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 A standalone Codex marketplace adapted from this repository's 160 Cursor plugin entries. Packages and tooling live under `Codex/`, with validation in `.github/workflows/codex-ci.yml`. The original plugin folders retain the upstream implementation.
 
-The port exposes **132 packages**: 17 adapted workflow plugins, 82 provider MCP bundles, and 33 setup workflows requiring credentials, tenant details, or provider registration. Twenty-eight host-specific or unimplemented entries are excluded. Read the [full compatibility review](COMPATIBILITY.md) before assuming feature parity or a connected service.
+The port exposes **214 packages**: 17 adapted workflow plugins, 160 provider MCP bundles, and 37 setup workflows requiring provider qualification. 29 host-specific or unimplemented entries are excluded. Read the [full compatibility review](COMPATIBILITY.md) before assuming feature parity or a connected service.
 
 This is a community port. Original author metadata and each plugin's MIT license are preserved. It is not an official Cursor or OpenAI release.
 

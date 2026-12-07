@@ -1,0 +1,23 @@
+{
+  "name": "redirhub",
+  "displayName": "RedirHub",
+  "version": "1.0.0+claude.e74b97ea",
+  "description": "Set up domain redirects, branded short links, and dynamic QR codes, and fix domain DNS with RedirHub.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.redirhub.com/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "redirhub",
+    "redirects",
+    "301",
+    "short links",
+    "qr codes",
+    "dns",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

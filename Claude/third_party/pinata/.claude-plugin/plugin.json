@@ -1,0 +1,22 @@
+{
+  "name": "pinata",
+  "displayName": "Pinata",
+  "version": "1.0.0+claude.e2eca12a",
+  "description": "Upload, share, and manage files on Pinata.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://docs.pinata.cloud/tools/skills",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "pinata",
+    "ipfs",
+    "file storage",
+    "uploads",
+    "web3",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "dadan",
+  "description": "Record, edit, transcribe, translate, and share videos with Dadan.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.dadan.io/dadan-mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "dadan",
+    "video",
+    "screen recording",
+    "transcription",
+    "video sharing",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Dadan",
+        "shortDescription": "Record, edit, transcribe, translate, and share videos with Dadan.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

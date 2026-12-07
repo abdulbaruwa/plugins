@@ -1,0 +1,32 @@
+{
+  "name": "dealmachine",
+  "description": "Search properties, research owners, and build real estate lead lists with DealMachine.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.dealmachine.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "dealmachine",
+    "real estate",
+    "property search",
+    "lead lists",
+    "investors",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "DealMachine",
+        "shortDescription": "Search properties, research owners, and build real estate lead lists with DealMachine.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

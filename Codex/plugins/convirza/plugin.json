@@ -1,0 +1,33 @@
+{
+  "name": "convirza",
+  "description": "Work with Convirza call tracking, conversation analytics, phone numbers, SMS outreach, and AI voice agent reviews.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.convirza.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "convirza",
+    "call tracking",
+    "conversation analytics",
+    "phone numbers",
+    "sms",
+    "voice agents",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Convirza",
+        "shortDescription": "Work with Convirza call tracking, conversation analytics, phone numbers, SMS outreach, and AI voice agent reviews.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

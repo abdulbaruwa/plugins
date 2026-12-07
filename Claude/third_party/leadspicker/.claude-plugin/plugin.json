@@ -1,0 +1,22 @@
+{
+  "name": "leadspicker",
+  "displayName": "Leadspicker",
+  "version": "1.0.0+claude.df8406cc",
+  "description": "Find B2B prospects in Leadspicker, build prospect lists, and draft outreach sequences without sending them.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.leadspicker.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "leadspicker",
+    "lead generation",
+    "prospecting",
+    "b2b",
+    "outreach",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

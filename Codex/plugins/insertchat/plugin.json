@@ -1,0 +1,32 @@
+{
+  "name": "insertchat",
+  "description": "Review the calls and chats your InsertChat AI receptionist and chatbot handled, look up leads, and train your assistant.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://insertchat.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "insertchat",
+    "ai chatbot",
+    "ai receptionist",
+    "customer support",
+    "leads",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "InsertChat",
+        "shortDescription": "Review the calls and chats your InsertChat AI receptionist and chatbot handled, look up leads, and train your assistant.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

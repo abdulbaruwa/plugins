@@ -1,0 +1,23 @@
+{
+  "name": "plivo",
+  "displayName": "Plivo",
+  "version": "1.0.0+claude.4158d303",
+  "description": "Send SMS and WhatsApp messages, make calls, and manage phone numbers on your Plivo account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://mcp.plivo.com/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "plivo",
+    "sms",
+    "whatsapp",
+    "voice",
+    "phone numbers",
+    "messaging",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

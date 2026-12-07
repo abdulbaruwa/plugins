@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "luxury-escapes": {
+      "type": "streamable-http",
+      "url": "https://apiv2.luxuryescapes.com/api/mcp"
+    }
+  }
+}

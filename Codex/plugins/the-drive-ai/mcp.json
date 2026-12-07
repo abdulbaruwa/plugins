@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "the-drive-ai": {
+      "type": "streamable-http",
+      "url": "https://mcp.thedrive.ai/mcp"
+    }
+  }
+}

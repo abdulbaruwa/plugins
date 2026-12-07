@@ -1,6 +1,5 @@
 {
   "name": "salesforce",
-  "version": "1.0.0-codex.2",
   "description": "Query, create, and update records in your org.",
   "author": {
     "name": "Cursor",
@@ -17,11 +16,12 @@
     "soql",
     "sobject"
   ],
+  "version": "1.0.2-codex.1",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Salesforce",
+        "displayName": "Salesforce (Custom)",
         "shortDescription": "Query, create, and update records in your org.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",

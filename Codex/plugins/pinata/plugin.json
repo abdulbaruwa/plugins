@@ -1,0 +1,32 @@
+{
+  "name": "pinata",
+  "description": "Upload, share, and manage files on Pinata.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://docs.pinata.cloud/tools/skills",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "pinata",
+    "ipfs",
+    "file storage",
+    "uploads",
+    "web3",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Pinata",
+        "shortDescription": "Upload, share, and manage files on Pinata.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

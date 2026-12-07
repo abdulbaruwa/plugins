@@ -1,0 +1,22 @@
+{
+  "name": "italic",
+  "displayName": "Italic",
+  "version": "1.0.0+claude.12191eeb",
+  "description": "Search, recap, and save your Italic voice notes, and review what your workflows drafted.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://app.italic.com/about",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "italic",
+    "voice notes",
+    "notes",
+    "workflows",
+    "productivity",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

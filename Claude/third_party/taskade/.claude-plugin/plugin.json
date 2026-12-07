@@ -1,0 +1,24 @@
+{
+  "name": "taskade",
+  "displayName": "Taskade",
+  "version": "1.0.0+claude.5c544db0",
+  "description": "Work with your Taskade projects, tasks, AI agents, automations, and Taskade Genesis apps.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.taskade.com/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "taskade",
+    "projects",
+    "tasks",
+    "ai agents",
+    "automations",
+    "genesis",
+    "productivity",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

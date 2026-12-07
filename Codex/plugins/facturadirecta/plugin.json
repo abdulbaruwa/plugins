@@ -1,0 +1,33 @@
+{
+  "name": "facturadirecta",
+  "description": "Manage invoicing and accounting for freelancers and small businesses in Spain in your FacturaDirecta account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.facturadirecta.com/en/ia/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "facturadirecta",
+    "invoicing",
+    "accounting",
+    "spain",
+    "freelancers",
+    "small business",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "FacturaDirecta",
+        "shortDescription": "Manage invoicing and accounting for freelancers and small businesses in Spain in your FacturaDirecta account.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

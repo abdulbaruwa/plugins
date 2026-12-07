@@ -1,0 +1,23 @@
+{
+  "name": "ipinfo",
+  "displayName": "IPinfo",
+  "version": "1.0.0+claude.0865bed8",
+  "description": "Look up IP address geolocation, network ownership, and VPN, proxy, and Tor detection with IPinfo.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://ipinfo.io/developers/mcp-server",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "ipinfo",
+    "ip address",
+    "geolocation",
+    "asn",
+    "vpn detection",
+    "proxy detection",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

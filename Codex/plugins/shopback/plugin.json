@@ -1,0 +1,38 @@
+{
+  "name": "shopback",
+  "description": "Search ShopBack merchants and in-store brands, read offers and cashback terms, find products by name or photo, search hotels and flights, and create tracked shopping trips.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://docs.shopback.com/docs/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "shopback",
+    "cashback",
+    "shopping",
+    "deals",
+    "offers",
+    "merchants",
+    "promos",
+    "hotels",
+    "flights",
+    "travel",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ShopBack",
+        "shortDescription": "Search ShopBack merchants and in-store brands, read offers and cashback terms, find products by name or photo, search hotels and flights, an",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/setup-shopback/SKILL.md"
+    }
+  }
+}

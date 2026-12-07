@@ -185,6 +185,16 @@ class PackageValidationTests(unittest.TestCase):
         (self.plugin / "README.md").write_text("See [marketplace guide](../../README.md).")
         self.assert_error("broken relative reference")
 
+    def test_markdown_examples_are_not_links_but_real_links_still_are(self):
+        readme = self.plugin / "README.md"
+        examples = ("Write `[Quickstart](./guides/quickstart.md)` in your project.\n"
+                    "Use ``[API `code`](./apis/example.yaml)`` for nested backticks.\n")
+        readme.write_text(examples)
+        errors, _ = validate(self.root)
+        self.assertFalse(any("broken relative reference" in e for e in errors), errors)
+        readme.write_text(examples + "See [real missing page](./missing.md).\n")
+        self.assert_error("broken relative reference ./missing.md")
+
     def test_installed_package_keeps_its_references(self):
         installed = self.root / "cache/teaching/local"
         shutil.copytree(self.plugin, installed)

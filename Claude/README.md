@@ -1,6 +1,6 @@
 # Claude Code port
 
-Claude Code versions of the Cursor plugins in this repository, as one marketplace: **16** workflow plugins and **89** MCP integrations.
+Claude Code versions of the Cursor plugins in this repository, as one marketplace: **16** workflow plugins and **166** MCP integrations.
 
 > [!IMPORTANT]
 > Everything in `plugins/`, `third_party/`, `.claude-plugin/`, and this README is generated. To change a plugin, edit [`scripts/port.config.mjs`](scripts/port.config.mjs) or add a file under [`overrides/<plugin>/`](overrides/), then rebuild.
@@ -136,7 +136,6 @@ OAuth servers may sign in through `/mcp`; plugins with a required token prompt f
 | [Mem](third_party/mem/) | Capture, search, and organize notes and collections. | — |
 | [Readwise](third_party/readwise/) | Search highlights and Reader documents, save articles. | — |
 | [Similarweb](third_party/similarweb/) | Analyze website traffic, audiences, and competitors. | `SIMILARWEB_API_KEY` |
-| [Xero](third_party/xero/) | Read and write invoices, contacts, reports, and payroll. | `XERO_CLIENT_ID`, `XERO_CLIENT_SECRET` |
 | [Attio](third_party/attio/) | Search and update CRM records, lists, notes, and tasks. | — |
 | [Hunter](third_party/hunter/) | Find and verify emails, discover companies, and save leads. | `HUNTER_API_KEY` |
 | [Stable](third_party/stable/) | Find mail, read scanned documents, and call Stable API endpoints. | `STABLE_API_KEY` |
@@ -188,6 +187,84 @@ OAuth servers may sign in through `/mcp`; plugins with a required token prompt f
 | [Campfire](third_party/campfire/) | Pull financial statements, ledgers, AR/AP, revenue recognition, and close status, and ask Ember about your books. | — |
 | [Easyship](third_party/easyship/) | Compare courier rates, create shipments, buy labels, book pickups, track parcels, and read shipping analytics across 550+ couriers. | — |
 | [folk](third_party/folk/) | Search and update people, companies, deals, notes, tasks, and interactions, enrich contacts, and run email campaigns in folk. | — |
+| [Ploid](third_party/ploid/) | Search people, run source-reviewed research on one person, and build verified lists of people and decision-makers from Ploid's people index. | — |
+| [lemlist](third_party/lemlist/) | Create multichannel outreach campaigns, build and preview sequences, add and enrich leads, manage CRM contacts, work inbox replies, read campaign stats, and check deliverability and DNS health in lemlist. | — |
+| [Publer](third_party/publer/) | Create, schedule, and publish social media posts, manage drafts, ideas, labels, and media, and review analytics and competitor performance in Publer. | — |
+| [Scalable Capital](third_party/scalable-capital/) | View your Scalable Capital portfolios, holdings, cash, savings, and market data, manage watchlists, alerts, and groups, and preview or place trades and savings plans. | — |
+| [Orion Sleep](third_party/orion-sleep/) | Control your Orion Sleep System temperature, schedule, and settings. Set yourself away, add a guest, and even read your sleep insights. | — |
+| [eSky](third_party/esky/) | Get travel information from eSky, the online travel agency, such as the destination countries eSky covers. | — |
+| [Newegg](third_party/newegg/) | Browse Newegg deals on computer hardware and electronics, with item names, images, and prices. | — |
+| [Vonage](third_party/vonage/) | Search the Vonage developer docs and get API references, SDK details, code samples, tutorials, and troubleshooting help for Vonage APIs. | — |
+| [Wego](third_party/wego/) | Search and compare live flights and hotels on Wego, find airports and cities, look up public holidays, and get checkout links to book. | — |
+| [Binance](third_party/binance/) | Read live Binance market data, such as futures price tickers. | — |
+| [Glassnode](third_party/glassnode/) | Look up the crypto assets Glassnode covers and its on-chain and market data for Bitcoin, Ethereum, and more. | — |
+| [SeatGeek](third_party/seatgeek/) | Search SeatGeek for concerts, sports, and other live events, with dates, venues, and starting ticket prices. | — |
+| [Luxury Escapes](third_party/luxury-escapes/) | Search Luxury Escapes hotel offers by name, with guest ratings and links to the offer on Luxury Escapes. | — |
+| [Wolfram](third_party/wolfram/) | Get computed answers from Wolfram\|Alpha, run Wolfram Language code, and search Wolfram documentation. | — |
+| [DEWA](third_party/dewa/) | Read the latest news from Dubai Electricity and Water Authority (DEWA). | — |
+| [Morpho](third_party/morpho/) | Read live Morpho vault, market, position, and docs data, and prepare unsigned transactions for your own wallet to sign. Never signs or sends. | — |
+| [Redocly](third_party/redocly/) | Write, lint, and document APIs with Redocly. Skills for Redocly CLI, lint rules, and Redocly docs projects, plus live search across the Redocly docs. | — |
+| [Airtasker](third_party/airtasker/) | Browse the Airtasker marketplace, post tasks, and accept offers. | — |
+| [Tactiq](third_party/tactiq/) | Search your Tactiq meetings and read their summaries, action items, and transcripts. | — |
+| [Phrase](third_party/phrase/) | Work with the Phrase language platform for translation, terminology, and quality checks. | — |
+| [Stack Overflow](third_party/stack-overflow/) | Search trusted answers and knowledge from your company's Stack Overflow Internal site. | — |
+| [Alchemy](third_party/alchemy/) | Read token prices, NFTs, transfers, and other blockchain data across 100+ chains, and manage your Alchemy apps. | — |
+| [Canny](third_party/canny/) | See what customers ask for in Canny, what each request is worth, and what to build next. | — |
+| [AssemblyAI](third_party/assemblyai/) | Transcribe audio and video, identify speakers, and summarize, translate, or redact transcripts with AssemblyAI. | — |
+| [Quantum Metric](third_party/quantum-metric/) | Analyze funnels, errors, friction, and session replays in Quantum Metric to fix digital experience issues. | — |
+| [Taskade](third_party/taskade/) | Work with your Taskade projects, tasks, AI agents, automations, and Taskade Genesis apps. | — |
+| [Axiom](third_party/axiom/) | Search logs, query metrics, follow traces, and build dashboards and alerts in Axiom. | — |
+| [Plivo](third_party/plivo/) | Send SMS and WhatsApp messages, make calls, and manage phone numbers on your Plivo account. | — |
+| [Pinata](third_party/pinata/) | Upload, share, and manage files on Pinata. | — |
+| [Artificial Analysis](third_party/artificial-analysis/) | Compare AI models and API providers on intelligence, price, speed, and latency with Artificial Analysis benchmarks. | — |
+| [Magic Hour](third_party/magic-hour/) | Create and edit images and video with Magic Hour, such as text-to-image, image-to-video, face swap, and lip sync. | — |
+| [PixVerse](third_party/pixverse/) | Create and edit videos and images with PixVerse through conversation. | — |
+| [IPinfo](third_party/ipinfo/) | Look up IP address geolocation, network ownership, and VPN, proxy, and Tor detection with IPinfo. | — |
+| [Deliverect](third_party/deliverect/) | Ask about your restaurant's sales, orders, menus, and opening hours across locations and channels in Deliverect. | — |
+| [Paperform](third_party/paperform/) | Create Paperform forms that take payments, bookings, and signatures, and analyze the results. | — |
+| [Raindrop.io](third_party/raindrop/) | Search, save, and organize your bookmarks in Raindrop.io. | — |
+| [RocketReach](third_party/rocketreach/) | Find people and companies, get verified emails and phone numbers, and enrich accounts with RocketReach. | — |
+| [Pollo AI](third_party/pollo/) | Generate and edit images and video with leading models through one Pollo AI sign-in, with credit estimates. | — |
+| [Tolstoy](third_party/tolstoy/) | Create images and videos from your store's products, manage your media library, and read store analytics with Tolstoy. | — |
+| [Fish Audio](third_party/fish-audio/) | Generate lifelike speech, clone voices, and transcribe audio with Fish Audio. | — |
+| [Gleap](third_party/gleap/) | Triage Gleap support tickets, reply to customers, manage contacts and CRM pipelines, and write help center articles. | — |
+| [Shipbook](third_party/shipbook/) | Investigate app issues with Shipbook's classified errors and log search. | — |
+| [Process Street](third_party/process-street/) | Work with Process Street workflows, workflow runs, tasks, users, and data sets. | — |
+| [Oobit](third_party/oobit/) | Pay online with single-use Oobit virtual cards, confirming each purchase in chat. | — |
+| [Tomba](third_party/tomba/) | Find, verify, and enrich B2B email contacts with Tomba. | — |
+| [Fair Value Calculator](third_party/fair-value-calculator/) | Look up fair value, quality scores, and buy rules for 40,000+ stocks, screen them, and check your portfolio. | — |
+| [Emailit](third_party/emailit/) | Send email, verify domains, and manage campaigns and webhooks in Emailit. | — |
+| [Formaloo](third_party/formaloo/) | Build and manage Formaloo forms, submissions, apps, and integrations. | — |
+| [Templated](third_party/templated/) | Render images, PDFs, and MP4 videos from your Templated templates. | — |
+| [RedirHub](third_party/redirhub/) | Set up domain redirects, branded short links, and dynamic QR codes, and fix domain DNS with RedirHub. | — |
+| [Convirza](third_party/convirza/) | Work with Convirza call tracking, conversation analytics, phone numbers, SMS outreach, and AI voice agent reviews. | — |
+| [Leadspicker](third_party/leadspicker/) | Find B2B prospects in Leadspicker, build prospect lists, and draft outreach sequences without sending them. | — |
+| [Jepto](third_party/jepto/) | Ask about live Google Ads, GA4, Search Console, Meta Ads, and Google Business Profile data for your Jepto clients. | — |
+| [ShortsIntel](third_party/shortsintel/) | Research short-form video and ads on TikTok, Instagram Reels, YouTube Shorts, and Facebook with ShortsIntel. | — |
+| [Italic](third_party/italic/) | Search, recap, and save your Italic voice notes, and review what your workflows drafted. | — |
+| [Evaboot](third_party/evaboot/) | Build LinkedIn Sales Navigator searches, export leads, find and verify emails, and push results to your CRM with Evaboot. | — |
+| [Windsor.ai](third_party/windsor-ai/) | Report on and manage Google, Meta, TikTok, LinkedIn, and Microsoft ads and Instagram through Windsor.ai. | — |
+| [AdPlug](third_party/adplug/) | Check Google, LinkedIn, Microsoft, and Meta ad campaigns, flag what needs attention, and make changes you approve with AdPlug. | — |
+| [The Drive AI](third_party/the-drive-ai/) | Find, read, and reorganize files across Google Drive, OneDrive, SharePoint, and Dropbox, with changes previewed and undoable. | — |
+| [easyPDF](third_party/easypdf/) | Edit, compress, merge, split, translate, and convert PDF files with easyPDF. | — |
+| [Keboola](third_party/keboola/) | Explore and query your Keboola projects, build SQL transformations and flows, and debug failed jobs. | — |
+| [Phare](third_party/phare/) | Check and manage your Phare uptime monitors, incidents, maintenance windows, and status pages. | — |
+| [Grain](third_party/grain/) | Search your Grain meeting recordings and transcripts for cited answers, follow-ups, and meeting prep. | — |
+| [FacturaDirecta](third_party/facturadirecta/) | Manage invoicing and accounting for freelancers and small businesses in Spain in your FacturaDirecta account. | — |
+| [Ambrook](third_party/ambrook/) | Read your Ambrook transactions, invoices, bills, and financial reports. | — |
+| [InsertChat](third_party/insertchat/) | Review the calls and chats your InsertChat AI receptionist and chatbot handled, look up leads, and train your assistant. | — |
+| [Zarla](third_party/zarla/) | Build, edit, and publish websites hosted by Zarla. | — |
+| [Dadan](third_party/dadan/) | Record, edit, transcribe, translate, and share videos with Dadan. | — |
+| [ContextQA](third_party/contextqa/) | Author, run, and debug ContextQA test cases. | — |
+| [Subbly](third_party/subbly/) | Manage products, subscriptions, customers, orders, and coupons in your Subbly store. | — |
+| [MailSlurp](third_party/mailslurp/) | Send, receive, and test email and SMS with MailSlurp. | — |
+| [Buzzfy](third_party/buzzfy/) | Audit your Instagram account, find what goes viral in your niche, answer comments and DMs, and schedule posts with Buzzfy. | — |
+| [Signal House](third_party/signal-house/) | Send and track business SMS and MMS, manage phone numbers, and register 10DLC brands and campaigns in Signal House. | — |
+| [LinqSender](third_party/linqsender/) | Check your LinqSender LinkedIn campaigns, read results and replies, and prepare new campaigns. | — |
+| [Submagic](third_party/submagic/) | Edit videos with Submagic's AI editor, add captions, cut short clips, and publish to your socials. | — |
+| [Creative Claw](third_party/creative-claw/) | Generate and edit on-brand images, videos, speech, and branded graphics with Creative Claw. | — |
+| [PaidSync.ai](third_party/paidsync/) | Manage your Google, Meta, LinkedIn, and TikTok ads with the PaidSync.ai agent. | — |
+| [DealMachine](third_party/dealmachine/) | Search properties, research owners, and build real estate lead lists with DealMachine. | — |
 
 ## Add these servers yourself
 
@@ -195,7 +272,13 @@ These servers require provider-specific endpoint, registration, redirect, or sec
 
 | Server | Why | Command |
 | --- | --- | --- |
-| jobber | Requires an own registered confidential OAuth app with client ID and secret; DCR is unsupported. Verify the actual native callback (source documents localhost:8787), account permissions and Core/Connect/Grow/Plus plan. Clients/properties/requests can be created or edited; quotes are create-only, with total/deposit/discount but no unit costs/margins. Jobs/invoices/schedule are read-only; no delete/archive. Preserve the provider's advertised client/request/quote/job/invoice/visit scopes and approve exact record changes. Sign-in is user-mediated, never through a browser agent. | `claude mcp add --transport http jobber https://mcp.getjobber.com/mcp --client-id <your-client-id> --callback-port 8787 --client-secret` |
+| apero | Both ports: qualification-only manual setup at https://api.aperoreserve.com/mcp. Source explicitly leaves transport, auth, DCR, redirects and tools unverified; invent neither client credentials nor a working recipe. Requires a restaurant account and monthly subscription per location; preserve sensitive guest names, telephone numbers, allergies and preferences. | `No command: qualify native client registration and redirect support first.` |
+| artlist | Both ports: qualification-only manual setup at https://mcp.artlist.io/mcp. Source documents sign-in but does not establish DCR or native registration; do not invent credentials. AI generation spends Artlist credits: inspect balance/cost and obtain generation authority; preserve licensed-catalog distinctions. | `No command: qualify native client registration and redirect support first.` |
+| bill | Both ports: qualification-only manual setup preserving https://gateway.preprod.bill.com/ai-mcp-server/v1. Source uses PKCE with Client ID Metadata Documents, not DCR, through auth.cashview.com/oauth with openid/offline_access; no API key, client ID or secret is supplied. Qualify native CIMD and environment explicitly; creating, approving or paying bills can move real money. | `No command: qualify native client registration and redirect support first.` |
+| capital-one-shopping | Both ports: qualification-only manual setup at https://connector.capitaloneshopping.com/mcp. OAuth metadata, DCR, redirects and tools were unprobed; no invented registration recipe. Requires a free US account; all advertised tools are read-only, with checkout, purchase, returns and rewards redemption remaining on merchant/provider sites. | `No command: qualify native client registration and redirect support first.` |
+| shopback | No DCR; source uses ShopBack's pre-registered Cursor client ID and server-side OAuth, so require a supported native client/redirect rather than copying it. Preserve member-market eligibility, scopes, image/promo writes, non-idempotent trip creation including search_products/search_by_image, verbatim disclosures and no automatic retries; checkout remains external. | `No command: qualify native client registration and redirect support first.` |
+| webex | DCR, redirect handling and tools were explicitly unverified; native setup may require a registered Integration or static bearer token. Require paid account, Control Hub Agentic Apps admin enablement, spark:mcp plus relevant product scopes, and exact message/file/meeting write approval. | `No command: qualify native client registration and redirect support first.` |
+| xero | Source moves to hosted read-only MCP through Cursor's Xero OAuth app; absent credentials do not establish native DCR support. Retire maintained npx/Custom Connection/payroll/write claims, verify native registration and consent scopes, preserve organization selection, and leave installed user configuration untouched. | `No command: qualify native client registration and redirect support first.` |
 | front | Front 1.1.1 removes credential fields because Cursor now supplies its OAuth client and scope. This does not establish DCR or a native client. Qualify current provider-supported registration and exact native redirect before proceeding; no command is supplied meanwhile. Preserve feature:mcp, separate read/write/send permissions, reconnect after permission changes, teammate/inbox ACLs and rate limits. Confirm exact recipients/content before sending. | `No command: qualify native client registration and redirect support first.` |
 | expensify | Source availability is labeled Grok-only despite a first-party PKCE/DCR endpoint. Qualify actual Claude Code registration, redirect and tool access before using this conditional template. Search expenses/reports within approval/admin permissions only; no submissions, approvals, edits, cards or money movement. | `claude mcp add-json expensify '{"type":"http","url":"https://www.expensify.com/mcp","oauth":{"callbackPort":8787,"scopes":"mcp:tools"}}'` |
 | redo | DCR permits only allowlisted redirects; the source explicitly includes http://localhost:8787/callback. Use this fixed-port conditional template only after actual native registration is qualified. Preserve store permissions, ready-state return drafts, async polling, non-idempotent analytics quotas, expectedRevision, risk acknowledgements, confirmLiveChange, shipping quote/idempotency and human-entered secrets. Sanitized feedback requires user permission. | `claude mcp add-json redo '{"type":"http","url":"https://mcp.getredo.com/mcp","oauth":{"callbackPort":8787}}'` |
@@ -212,8 +295,7 @@ These servers require provider-specific endpoint, registration, redirect, or sec
 | gmail | Google offers no dynamic client registration. Create a Desktop OAuth client in Google Cloud with the Gmail API enabled. | `claude mcp add --transport http gmail https://gmailmcp.googleapis.com/mcp/v1 --client-id <your-client-id> --callback-port 8787 --client-secret` |
 | google-calendar | Google offers no dynamic client registration. Create a Desktop OAuth client in Google Cloud with the Calendar API enabled. | `claude mcp add --transport http google-calendar https://calendarmcp.googleapis.com/mcp/v1 --client-id <your-client-id> --callback-port 8787 --client-secret` |
 | google-cloud-bigquery | Upstream now requires a team-owned Google client ID and secret. Verify a provider-supported native app type, redirect, and BigQuery scope; Cursor's web-app callback and backend secret storage do not transfer. Queries may be billed to the selected project, and execute_sql can write when IAM permits. | `claude mcp add --transport http google-cloud-bigquery https://bigquery.googleapis.com/mcp --client-id <your-client-id> --callback-port 8787 --client-secret` |
-| salesforce | Needs your org's MCP URL and an External Client App consumer key (Connected Apps are not supported; enable JWT-based access tokens). | `claude mcp add-json salesforce '{"type":"http","url":"<salesforce-mcp-url>","oauth":{"clientId":"<your-client-id>","callbackPort":8787,"scopes":"mcp_api refresh_token"}}'` |
-| salesforce-headless-360 | Needs your org's MCP URL and an External Client App consumer key and secret (Connected Apps are not supported). | `claude mcp add-json salesforce-headless-360 '{"type":"http","url":"<salesforce-mcp-url>","oauth":{"clientId":"<your-client-id>","callbackPort":8787,"scopes":"mcp_api refresh_token"}}' --client-secret` |
+| salesforce | Update display/version to Salesforce (Custom) 1.0.2 while retaining the stable package key. Preserve External Client App rather than Connected App, native callback verification, PKCE without secret, JWT-based named-user tokens, exact mcp_api/refresh_token scopes and narrow server/org permissions. | `claude mcp add-json salesforce '{"type":"http","url":"<salesforce-mcp-url>","oauth":{"clientId":"<your-client-id>","callbackPort":8787,"scopes":"mcp_api refresh_token"}}'` |
 | x | Requires a provider-supported native OAuth client and redirect; the example requests read scopes only. See [native X setup, posting and Chat](X.md) for explicit write opt-in and connection limits. | `claude mcp add-json x '{"type":"http","url":"https://api.x.com/mcp","oauth":{"clientId":"<your-client-id>","callbackPort":8787,"scopes":"tweet.read users.read"}}'` |
 | x-ads | X's MCP uses a fixed client ID whose allowed redirect URIs are not documented. Try X's client ID from the Cursor plugin's `mcp.json` first; if sign-in fails, register your own X app. | `claude mcp add-json x-ads '{"type":"http","url":"https://ads-api.x.com/mcp","oauth":{"clientId":"<your-client-id>","callbackPort":8787,"scopes":"ads.read ads.write media.write offline.access"}}'` |
 
@@ -221,6 +303,7 @@ These servers require provider-specific endpoint, registration, redirect, or sec
 
 | Plugin | Reason |
 | --- | --- |
+| reddit | Cursor-hosted api.cursor.com/rest-mcp endpoint with Grok/Sand entitlement and cursor:never. No transferable native OAuth/client support is established; do not transplant the endpoint or promised write behavior. |
 | google-search-console | The MCP server is Cursor's hosted proxy (`api.cursor.com/rest-mcp`), which needs a Cursor account. |
 | uber-courier | Cursor REST proxy plus Grok registration; no portable native booking implementation is supplied. |
 | sap-s4hana-cloud | Cursor hosts this connector and supplies no endpoint or implementation. Do not request communication-user credentials for an unavailable native connector. |

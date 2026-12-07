@@ -1,0 +1,33 @@
+{
+  "name": "phrase",
+  "description": "Work with the Phrase language platform for translation, terminology, and quality checks.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://developers.phrase.com/en/mcp-server",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "phrase",
+    "translation",
+    "localization",
+    "terminology",
+    "i18n",
+    "language",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Phrase",
+        "shortDescription": "Work with the Phrase language platform for translation, terminology, and quality checks.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

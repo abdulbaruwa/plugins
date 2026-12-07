@@ -1,0 +1,32 @@
+{
+  "name": "buzzfy",
+  "description": "Audit your Instagram account, find what goes viral in your niche, answer comments and DMs, and schedule posts with Buzzfy.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://buzzfy.co/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "buzzfy",
+    "instagram",
+    "social media",
+    "reels",
+    "content scheduling",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Buzzfy",
+        "shortDescription": "Audit your Instagram account, find what goes viral in your niche, answer comments and DMs, and schedule posts with Buzzfy.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

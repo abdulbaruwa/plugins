@@ -1,0 +1,23 @@
+{
+  "name": "seatgeek",
+  "displayName": "SeatGeek",
+  "version": "1.0.0+claude.4ed4de55",
+  "description": "Search SeatGeek for concerts, sports, and other live events, with dates, venues, and starting ticket prices.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://seatgeek.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "seatgeek",
+    "tickets",
+    "events",
+    "concerts",
+    "sports",
+    "live events",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

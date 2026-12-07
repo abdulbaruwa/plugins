@@ -1,0 +1,32 @@
+{
+  "name": "canny",
+  "description": "See what customers ask for in Canny, what each request is worth, and what to build next.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://canny.io/features/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "canny",
+    "customer feedback",
+    "feature requests",
+    "roadmap",
+    "product management",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Canny",
+        "shortDescription": "See what customers ask for in Canny, what each request is worth, and what to build next.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

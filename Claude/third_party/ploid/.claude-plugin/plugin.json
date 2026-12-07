@@ -1,0 +1,26 @@
+{
+  "name": "ploid",
+  "displayName": "Ploid",
+  "version": "1.0.0+claude.355e5652",
+  "description": "Search people, run source-reviewed research on one person, and build verified lists of people and decision-makers from Ploid's people index.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://ploid.com/documentation/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "ploid",
+    "people-search",
+    "people-data",
+    "person-research",
+    "decision-makers",
+    "prospecting",
+    "lead-generation",
+    "recruiting",
+    "sales",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "tomba",
+  "displayName": "Tomba",
+  "version": "1.0.0+claude.35b642cb",
+  "description": "Find, verify, and enrich B2B email contacts with Tomba.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://tomba.io",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "tomba",
+    "email finder",
+    "email verification",
+    "enrichment",
+    "b2b",
+    "prospecting",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

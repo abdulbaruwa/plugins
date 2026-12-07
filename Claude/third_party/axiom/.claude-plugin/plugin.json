@@ -1,0 +1,24 @@
+{
+  "name": "axiom",
+  "displayName": "Axiom",
+  "version": "1.0.0+claude.1a1770ad",
+  "description": "Search logs, query metrics, follow traces, and build dashboards and alerts in Axiom.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://axiom.co/docs/console/intelligence/mcp-server",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "axiom",
+    "observability",
+    "logs",
+    "metrics",
+    "traces",
+    "monitoring",
+    "alerts",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

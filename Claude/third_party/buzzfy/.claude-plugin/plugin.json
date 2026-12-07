@@ -1,0 +1,22 @@
+{
+  "name": "buzzfy",
+  "displayName": "Buzzfy",
+  "version": "1.0.0+claude.4ba3a2d5",
+  "description": "Audit your Instagram account, find what goes viral in your niche, answer comments and DMs, and schedule posts with Buzzfy.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://buzzfy.co/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "buzzfy",
+    "instagram",
+    "social media",
+    "reels",
+    "content scheduling",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

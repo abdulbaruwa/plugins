@@ -1,0 +1,32 @@
+{
+  "name": "italic",
+  "description": "Search, recap, and save your Italic voice notes, and review what your workflows drafted.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://app.italic.com/about",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "italic",
+    "voice notes",
+    "notes",
+    "workflows",
+    "productivity",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Italic",
+        "shortDescription": "Search, recap, and save your Italic voice notes, and review what your workflows drafted.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

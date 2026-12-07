@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "esky": {
+      "type": "http",
+      "url": "https://mcp.esky.com/claude"
+    }
+  }
+}
