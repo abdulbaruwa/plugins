@@ -1,6 +1,6 @@
 # Codex plugin port
 
-A standalone Codex marketplace adapted from this repository's 160 Cursor plugin entries. Packages and tooling live under `Codex/`, with validation in `.github/workflows/codex-ci.yml`. The original plugin folders retain the upstream implementation.
+A standalone Codex marketplace adapted from this repository's 243 Cursor plugin entries. Packages and tooling live under `Codex/`, with validation in `.github/workflows/codex-ci.yml`. The original plugin folders retain the upstream implementation.
 
 The port exposes **214 packages**: 17 adapted workflow plugins, 160 provider MCP bundles, and 37 setup workflows requiring provider qualification. 29 host-specific or unimplemented entries are excluded. Read the [full compatibility review](COMPATIBILITY.md) before assuming feature parity or a connected service.
 
@@ -62,4 +62,4 @@ When updating a port, compare it with the named source version, preserve attribu
 
 See [Keeping the Codex port current](UPDATING.md) for the fork/remotes, read-only source-diff checker, reconciliation checkpoints, and Codex CI workflow.
 
-The 16 November catalog retires upstream Framer and Jobber entries and renames Databricks Genie One to Databricks Genie. See [migration notes](../PORT-MIGRATIONS.md); this repository update does not uninstall existing packages or change saved client configuration.
+The 7 December catalog retires Jobber and Salesforce Headless 360 and changes Xero to remote, read-only, native qualification. See [migration notes](../PORT-MIGRATIONS.md); this repository update does not uninstall existing packages or change saved client configuration.
