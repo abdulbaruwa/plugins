@@ -223,8 +223,10 @@ def validate(root):
             if not contained(directory, markdown):
                 continue
             prose = re.sub(r"(?ms)^```.*?^```[^\n]*", "", markdown.read_text(encoding="utf-8"))
-            # Code spans demonstrate Markdown syntax without creating links.
-            prose = re.sub(r"(?<!`)(`+)(?!`)[\s\S]*?(?<!`)\1(?!`)", "", prose)
+            # Single-line code spans demonstrate syntax without creating links.
+            # Stay conservative across lines so unmatched ticks in separate
+            # Markdown blocks cannot hide a real package reference.
+            prose = re.sub(r"(?<!`)(`+)(?!`)[^\r\n]*?(?<!`)\1(?!`)", "", prose)
             for target in re.findall(r"\[[^\]]*\]\(([^)]+)\)", prose):
                 target = target.strip().split(" ", 1)[0].strip("<>")
                 if not target or target.startswith(("#", "http:", "https:", "mailto:", "/", "$")):

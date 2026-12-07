@@ -195,6 +195,13 @@ class PackageValidationTests(unittest.TestCase):
         readme.write_text(examples + "See [real missing page](./missing.md).\n")
         self.assert_error("broken relative reference ./missing.md")
 
+    def test_unmatched_ticks_in_separate_blocks_do_not_hide_links(self):
+        (self.plugin / "README.md").write_text(
+            "A literal unmatched ` here.\n\n"
+            "See [real missing page](./missing.md).\n\n"
+            "Another literal ` here.\n")
+        self.assert_error("broken relative reference ./missing.md")
+
     def test_installed_package_keeps_its_references(self):
         installed = self.root / "cache/teaching/local"
         shutil.copytree(self.plugin, installed)

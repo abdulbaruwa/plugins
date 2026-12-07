@@ -2036,7 +2036,7 @@
       "name": "redocly",
       "source": "./third_party/redocly",
       "description": "Write, lint, and document APIs with Redocly. Skills for Redocly CLI, lint rules, and Redocly docs projects, plus live search across the Redocly docs.",
-      "version": "1.0.0+claude.8d36601e",
+      "version": "1.0.0+claude.fa4f0ca7",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
