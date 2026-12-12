@@ -1,0 +1,23 @@
+{
+  "name": "the-drive-ai",
+  "displayName": "The Drive AI",
+  "version": "1.0.0+claude.4e8a6485",
+  "description": "Find, read, and reorganize files across Google Drive, OneDrive, SharePoint, and Dropbox, with changes previewed and undoable.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://thedrive.ai/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "the drive ai",
+    "file management",
+    "google drive",
+    "onedrive",
+    "sharepoint",
+    "dropbox",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

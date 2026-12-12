@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ploid": {
+      "type": "http",
+      "url": "https://api.ploid.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "keboola",
+  "displayName": "Keboola",
+  "version": "1.0.0+claude.3a0c6e09",
+  "description": "Explore and query your Keboola projects, build SQL transformations and flows, and debug failed jobs.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://help.keboola.com/ai/mcp-server/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "keboola",
+    "data platform",
+    "etl",
+    "sql",
+    "data pipelines",
+    "transformations",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

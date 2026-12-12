@@ -1,0 +1,39 @@
+{
+  "name": "capital-one-shopping",
+  "description": "Check Capital One Shopping Rewards rates and coupon codes for online stores, compare rewards across retailers, browse featured deals, and view your rewards balance and shopping trip status (US only).",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://capitaloneshopping.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "capital one shopping",
+    "capital one",
+    "shopping",
+    "rewards",
+    "cashback",
+    "coupons",
+    "deals",
+    "promo codes",
+    "discounts",
+    "gift cards",
+    "retailers",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Capital One Shopping",
+        "shortDescription": "Check Capital One Shopping Rewards rates and coupon codes for online stores, compare rewards across retailers, browse featured deals, and vi",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/setup-capital-one-shopping/SKILL.md"
+    }
+  }
+}

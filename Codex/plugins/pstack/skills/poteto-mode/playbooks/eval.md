@@ -1,7 +1,9 @@
 # Eval
 
-Read ../../../references/codex-runtime.md.
+Read ../../../references/codex-runtime.md. Use only authorized tools, model choices, budgets and isolated owned worktrees. Keep configured or inherited model roles. A multi-model experiment or paid call requires actual available tools and task authority; never invent an external judge. If deterministic checks cannot decide and the required judge is unavailable, report the gap and an inconclusive result.
 
-Define positive, negative, and inconclusive cases before running. Freeze inputs and version identifiers, execute the actual behavior, retain meaningful evidence, and report the coverage and limitations.
-
-Finish with the actual result, checks run, gaps, and the next concrete step if work remains.
+1. Scale the experiment to the decision. Skip full evals for mechanical fixes. Freeze variants, tasks, deterministic checks, exclusions and promotion thresholds before running. Pair treatment/control on identical task/model cells. Add a negative control for over-triggering and a minimal-subset/leave-one-out ablation for multi-part edits.
+2. Give candidates sanitized independent environments and organic prompts, without the rubric, expected answer, model identities or knowledge of other arms. Pilot a baseline to catch ceiling/floor effects. When variance can change the verdict, run at least two independent trials per cell and report spread or pass^k; differences within noise are inconclusive.
+3. Grade actual behavior and built artifacts deterministically first. Use a blinded subjective rubric only where needed. When authorized and available, use a judge from another vendor, sanitize branch/commit/model identifiers, counterbalance pairwise order, treat order flips as ties and check verbosity bias. No missing judge is represented as a completed review.
+4. Inspect only transcripts supplied for this chat and its own authorized candidate runs. Verify actual file opens, treatment adherence and absence of control reads of sibling variants, Git history or other runs. Never glob unrelated chats or global transcript stores. Report intention-to-treat totals before any per-protocol slice when runs fail, drop out or leak.
+5. Read every result yourself, retain blinded baseline/variant prose pairs when human judgment matters, and explain disagreements or ambiguity. Report checks, rubric, per-candidate results, spreads, failures, contamination, limitations and whether to promote, trim, reject or remain inconclusive. Preserve evidence outside disposable worktrees.

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "linqsender": {
+      "type": "http",
+      "url": "https://mcp.linqsender.com/mcp"
+    }
+  }
+}

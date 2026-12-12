@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "italic": {
+      "type": "http",
+      "url": "https://app.italic.com/api/v1/mcp"
+    }
+  }
+}

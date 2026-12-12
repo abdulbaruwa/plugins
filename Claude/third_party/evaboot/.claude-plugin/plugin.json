@@ -1,0 +1,23 @@
+{
+  "name": "evaboot",
+  "displayName": "Evaboot",
+  "version": "1.0.0+claude.cbfde9ba",
+  "description": "Build LinkedIn Sales Navigator searches, export leads, find and verify emails, and push results to your CRM with Evaboot.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://evaboot.com/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "evaboot",
+    "linkedin",
+    "sales navigator",
+    "lead export",
+    "email finder",
+    "crm",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

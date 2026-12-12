@@ -1,0 +1,23 @@
+{
+  "name": "shortsintel",
+  "displayName": "ShortsIntel",
+  "version": "1.0.0+claude.c2f7393a",
+  "description": "Research short-form video and ads on TikTok, Instagram Reels, YouTube Shorts, and Facebook with ShortsIntel.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.shortsintel.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "shortsintel",
+    "tiktok",
+    "instagram reels",
+    "youtube shorts",
+    "ad library",
+    "social media research",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

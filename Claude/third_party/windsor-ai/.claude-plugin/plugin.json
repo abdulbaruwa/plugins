@@ -1,0 +1,24 @@
+{
+  "name": "windsor-ai",
+  "displayName": "Windsor.ai",
+  "version": "1.0.0+claude.a0be9421",
+  "description": "Report on and manage Google, Meta, TikTok, LinkedIn, and Microsoft ads and Instagram through Windsor.ai.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://windsor.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "windsor.ai",
+    "windsor",
+    "marketing analytics",
+    "google ads",
+    "meta ads",
+    "instagram",
+    "reporting",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

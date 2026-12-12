@@ -1,0 +1,33 @@
+{
+  "name": "rocketreach",
+  "description": "Find people and companies, get verified emails and phone numbers, and enrich accounts with RocketReach.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://rocketreach.co",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "rocketreach",
+    "prospecting",
+    "contact data",
+    "email finder",
+    "sales",
+    "enrichment",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "RocketReach",
+        "shortDescription": "Find people and companies, get verified emails and phone numbers, and enrich accounts with RocketReach.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "raindrop",
+  "displayName": "Raindrop.io",
+  "version": "1.0.0+claude.f7a9c5df",
+  "description": "Search, save, and organize your bookmarks in Raindrop.io.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://raindrop.io",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "raindrop",
+    "raindrop.io",
+    "bookmarks",
+    "read later",
+    "collections",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

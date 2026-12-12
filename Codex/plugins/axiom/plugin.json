@@ -1,0 +1,34 @@
+{
+  "name": "axiom",
+  "description": "Search logs, query metrics, follow traces, and build dashboards and alerts in Axiom.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://axiom.co/docs/console/intelligence/mcp-server",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "axiom",
+    "observability",
+    "logs",
+    "metrics",
+    "traces",
+    "monitoring",
+    "alerts",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Axiom",
+        "shortDescription": "Search logs, query metrics, follow traces, and build dashboards and alerts in Axiom.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

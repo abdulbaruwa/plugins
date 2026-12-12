@@ -1,0 +1,26 @@
+{
+  "name": "orion-sleep",
+  "displayName": "Orion Sleep",
+  "version": "1.0.0+claude.e7fbe89c",
+  "description": "Control your Orion Sleep System temperature, schedule, and settings. Set yourself away, add a guest, and even read your sleep insights.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://orionsleep.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "orion sleep",
+    "orion",
+    "sleep",
+    "sleep system",
+    "sleep tracking",
+    "sleep insights",
+    "temperature",
+    "sleep schedule",
+    "away mode",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

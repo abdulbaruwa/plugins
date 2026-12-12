@@ -2,6 +2,7 @@
 
 import importlib.util
 import json
+import os
 import re
 from pathlib import Path
 import shutil
@@ -31,6 +32,33 @@ class ClaudeRendererTests(unittest.TestCase):
 
     def test_documented_example_renders_its_actual_file(self):
         subprocess.run(["node", str(ROOT / "Claude/scripts/test_examples.cjs")], check=True)
+
+
+class ClaudeStatechartTests(unittest.TestCase):
+    def test_complete_compiler_resources_match_reviewed_source_and_codex(self):
+        # Installed packages resolve Extract.lean and other resources beside
+        # run.ts. Runtime tests against the source alone cannot catch omissions
+        # or transformations in a generated package.
+        source = ROOT / "pstack/skills/statechart/scripts"
+        tracked = subprocess.check_output(
+            ["git", "ls-files", "pstack/skills/statechart/scripts/"],
+            cwd=ROOT, text=True).splitlines()
+        expected = {Path(name).relative_to(source.relative_to(ROOT)) for name in tracked}
+        self.assertIn(Path("lean/Extract.lean"), expected)
+        for prefix in ("Codex", "Claude"):
+            with self.subTest(port=prefix):
+                package = ROOT / prefix / "plugins/pstack/skills/statechart/scripts"
+                actual = set()
+                for directory, dirs, files in os.walk(package):
+                    dirs[:] = [d for d in dirs if d not in ("node_modules", "__pycache__", ".lake")]
+                    actual.update((Path(directory) / f).relative_to(package) for f in files
+                                  if not f.endswith((".pyc", ".pyo")) and f != ".DS_Store")
+                self.assertEqual(actual, expected)
+                for relative in sorted(expected):
+                    original, target = source / relative, package / relative
+                    self.assertEqual(target.read_bytes(), original.read_bytes(), str(target))
+                    self.assertEqual(target.stat().st_mode & 0o111,
+                                     original.stat().st_mode & 0o111, str(target))
 
 
 class ClaudeOverrideTests(unittest.TestCase):

@@ -1,0 +1,33 @@
+{
+  "name": "seatgeek",
+  "description": "Search SeatGeek for concerts, sports, and other live events, with dates, venues, and starting ticket prices.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://seatgeek.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "seatgeek",
+    "tickets",
+    "events",
+    "concerts",
+    "sports",
+    "live events",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SeatGeek",
+        "shortDescription": "Search SeatGeek for concerts, sports, and other live events, with dates, venues, and starting ticket prices.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

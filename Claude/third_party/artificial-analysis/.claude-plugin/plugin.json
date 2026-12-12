@@ -1,0 +1,23 @@
+{
+  "name": "artificial-analysis",
+  "displayName": "Artificial Analysis",
+  "version": "1.0.0+claude.9e5937dd",
+  "description": "Compare AI models and API providers on intelligence, price, speed, and latency with Artificial Analysis benchmarks.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://artificialanalysis.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "artificial analysis",
+    "benchmarks",
+    "llm",
+    "ai models",
+    "pricing",
+    "latency",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

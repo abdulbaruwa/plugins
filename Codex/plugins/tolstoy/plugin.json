@@ -1,0 +1,33 @@
+{
+  "name": "tolstoy",
+  "description": "Create images and videos from your store's products, manage your media library, and read store analytics with Tolstoy.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.gotolstoy.com/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "tolstoy",
+    "ecommerce",
+    "shoppable video",
+    "product images",
+    "shopify",
+    "store analytics",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Tolstoy",
+        "shortDescription": "Create images and videos from your store's products, manage your media library, and read store analytics with Tolstoy.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

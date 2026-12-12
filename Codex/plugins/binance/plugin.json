@@ -1,0 +1,34 @@
+{
+  "name": "binance",
+  "description": "Read live Binance market data, such as futures price tickers.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.binance.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "binance",
+    "crypto",
+    "cryptocurrency",
+    "market data",
+    "futures",
+    "prices",
+    "bitcoin",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Binance",
+        "shortDescription": "Read live Binance market data, such as futures price tickers.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

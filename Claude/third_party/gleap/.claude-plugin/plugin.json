@@ -1,0 +1,23 @@
+{
+  "name": "gleap",
+  "displayName": "Gleap",
+  "version": "1.0.0+claude.591a756a",
+  "description": "Triage Gleap support tickets, reply to customers, manage contacts and CRM pipelines, and write help center articles.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.gleap.ai/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "gleap",
+    "customer support",
+    "tickets",
+    "help center",
+    "crm",
+    "live chat",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "templated",
+  "displayName": "Templated",
+  "version": "1.0.0+claude.addd35d4",
+  "description": "Render images, PDFs, and MP4 videos from your Templated templates.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://templated.io/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "templated",
+    "image generation",
+    "pdf generation",
+    "video rendering",
+    "templates",
+    "open graph",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

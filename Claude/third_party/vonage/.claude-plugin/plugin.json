@@ -1,0 +1,26 @@
+{
+  "name": "vonage",
+  "displayName": "Vonage",
+  "version": "1.0.0+claude.1efeb787",
+  "description": "Search the Vonage developer docs and get API references, SDK details, code samples, tutorials, and troubleshooting help for Vonage APIs.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://developer.vonage.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "vonage",
+    "documentation",
+    "sms",
+    "voice",
+    "messages api",
+    "video",
+    "verify",
+    "sdk",
+    "code samples",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

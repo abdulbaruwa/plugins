@@ -1,0 +1,32 @@
+{
+  "name": "subbly",
+  "description": "Manage products, subscriptions, customers, orders, and coupons in your Subbly store.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://docs.subbly.dev",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "subbly",
+    "ecommerce",
+    "subscriptions",
+    "orders",
+    "storefront",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Subbly",
+        "shortDescription": "Manage products, subscriptions, customers, orders, and coupons in your Subbly store.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

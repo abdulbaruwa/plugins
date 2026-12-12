@@ -1,0 +1,35 @@
+{
+  "name": "alchemy",
+  "description": "Read token prices, NFTs, transfers, and other blockchain data across 100+ chains, and manage your Alchemy apps.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://docs.alchemy.com/docs/alchemy-mcp-server",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "alchemy",
+    "blockchain",
+    "web3",
+    "crypto",
+    "nft",
+    "ethereum",
+    "solana",
+    "tokens",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Alchemy",
+        "shortDescription": "Read token prices, NFTs, transfers, and other blockchain data across 100+ chains, and manage your Alchemy apps.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

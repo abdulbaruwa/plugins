@@ -1,0 +1,23 @@
+{
+  "name": "ambrook",
+  "displayName": "Ambrook",
+  "version": "1.0.0+claude.12ee06b2",
+  "description": "Read your Ambrook transactions, invoices, bills, and financial reports.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://ambrook.com/mcp-server",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "ambrook",
+    "accounting",
+    "agriculture",
+    "farm finance",
+    "financial reports",
+    "bookkeeping",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

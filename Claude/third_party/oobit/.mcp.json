@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "oobit": {
+      "type": "http",
+      "url": "https://mcp.oobit.co/"
+    }
+  }
+}

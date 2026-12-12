@@ -1,0 +1,34 @@
+{
+  "name": "artlist",
+  "description": "Generate images, videos, music, and voice-overs with AI, and find licensed music and sound effects in the Artlist catalog.",
+  "author": {
+    "name": "Artlist",
+    "email": "raphael.c@artlist.io"
+  },
+  "homepage": "https://artlist.io/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "artlist",
+    "ai video",
+    "ai image",
+    "music",
+    "sound effects",
+    "voice-over",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Artlist",
+        "shortDescription": "Generate images, videos, music, and voice-overs with AI, and find licensed music and sound effects in the Artlist catalog.",
+        "developerName": "Artlist (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/setup-artlist/SKILL.md"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "convirza",
+  "displayName": "Convirza",
+  "version": "1.0.0+claude.31785ec7",
+  "description": "Work with Convirza call tracking, conversation analytics, phone numbers, SMS outreach, and AI voice agent reviews.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.convirza.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "convirza",
+    "call tracking",
+    "conversation analytics",
+    "phone numbers",
+    "sms",
+    "voice agents",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}
