@@ -1,0 +1,25 @@
+{
+  "name": "buildy",
+  "displayName": "Buildy",
+  "version": "1.0.0+claude.daa90c9b",
+  "description": "Create, edit, preview, and publish websites, web apps, online stores, and sales funnels with Buildy.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.buildy.ai/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "buildy",
+    "website builder",
+    "app builder",
+    "online store",
+    "sales funnel",
+    "landing page",
+    "ai builder",
+    "publishing",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

@@ -1,0 +1,35 @@
+{
+  "name": "whatsable",
+  "description": "Send WhatsApp messages and templates, manage chats, contacts, broadcasts, and AI agents, and read analytics with Whatsable.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://docs.whatsable.app/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "whatsable",
+    "whatsapp",
+    "whatsapp business",
+    "messaging",
+    "templates",
+    "broadcasts",
+    "inbox",
+    "ai agents",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Whatsable",
+        "shortDescription": "Send WhatsApp messages and templates, manage chats, contacts, broadcasts, and AI agents, and read analytics with Whatsable.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

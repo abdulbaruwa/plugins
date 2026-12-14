@@ -1,0 +1,33 @@
+{
+  "name": "humetric",
+  "description": "HuMetric connects opted-in professionals with recruiters, starting with semiconductor and tech talent in Taiwan.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://humetric.net",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "humetric",
+    "recruiting",
+    "talent",
+    "profiles",
+    "semiconductor",
+    "taiwan",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "HuMetric",
+        "shortDescription": "HuMetric connects opted-in professionals with recruiters, starting with semiconductor and tech talent in Taiwan.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

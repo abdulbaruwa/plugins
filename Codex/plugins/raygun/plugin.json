@@ -1,0 +1,35 @@
+{
+  "name": "raygun",
+  "description": "Investigate errors, traces, and slow pages in Raygun, tie them to deployments, and look at customer sessions.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://raygun.com/documentation/product-guides/raygun-mcp-server/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "raygun",
+    "crash reporting",
+    "error monitoring",
+    "apm",
+    "real user monitoring",
+    "rum",
+    "deployments",
+    "performance",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Raygun",
+        "shortDescription": "Investigate errors, traces, and slow pages in Raygun, tie them to deployments, and look at customer sessions.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

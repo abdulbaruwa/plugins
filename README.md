@@ -350,6 +350,8 @@ plugins/
 
 ## Auto-merging new third-party plugins
 
+> In the maintained `abdulbaruwa/plugins` fork, every merge remains manual. The inherited workflow is restricted to `cursor/plugins` and cannot merge a pull request here, including through manual dispatch. The section below describes the upstream repository only.
+
 The [Auto-merge new plugins](.github/workflows/auto-merge-new-plugins.yml) workflow merges a pull request without a human reviewer when all of these are true for its head commit:
 
 - It only adds files inside one new `third_party/<name>/` folder, adds that plugin's entry to `.cursor-plugin/marketplace.json`, and adds its row to the table above. It doesn't edit or remove anything, and it doesn't touch any other plugin, workflow, or file.

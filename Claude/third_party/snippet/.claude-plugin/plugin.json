@@ -1,0 +1,21 @@
+{
+  "name": "snippet",
+  "displayName": "Snippet",
+  "version": "1.0.0+claude.55023f65",
+  "description": "Snippet helps creators review brand deals, sponsorship rates, and brand email through their connected Snippet account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://usesnippet.app",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "snippet",
+    "creators",
+    "brand-deals",
+    "sponsorships",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

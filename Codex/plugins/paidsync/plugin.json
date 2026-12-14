@@ -1,6 +1,6 @@
 {
   "name": "paidsync",
-  "description": "Manage your Google, Meta, LinkedIn, and TikTok ads with the PaidSync.ai agent.",
+  "description": "Connect ad accounts, run audits, read performance and wasted spend, and build or change campaigns across Google, Meta, LinkedIn, TikTok, Microsoft, and other platforms with PaidSync.ai.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,16 +14,20 @@
     "paid ads",
     "google ads",
     "meta ads",
+    "linkedin ads",
     "tiktok ads",
+    "microsoft ads",
+    "ad audits",
+    "google analytics",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "PaidSync.ai",
-        "shortDescription": "Manage your Google, Meta, LinkedIn, and TikTok ads with the PaidSync.ai agent.",
+        "shortDescription": "Connect ad accounts, run audits, read performance and wasted spend, and build or change campaigns across Google, Meta, LinkedIn, TikTok, Mic",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

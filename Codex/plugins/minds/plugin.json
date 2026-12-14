@@ -1,0 +1,33 @@
+{
+  "name": "minds",
+  "description": "Build synthetic Audiences and run Studies for concept testing, message testing, and segment comparison with Minds.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://getminds.ai/mcp/setup",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "minds",
+    "synthetic-audiences",
+    "studies",
+    "concept-testing",
+    "message-testing",
+    "segments",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Minds",
+        "shortDescription": "Build synthetic Audiences and run Studies for concept testing, message testing, and segment comparison with Minds.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

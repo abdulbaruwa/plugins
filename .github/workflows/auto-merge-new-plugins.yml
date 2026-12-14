@@ -36,7 +36,10 @@ concurrency:
 
 jobs:
   auto-merge:
+    # The maintained Codex/Claude fork leaves every merge manual, including
+    # workflow_dispatch. Keep this upstream workflow inactive on all forks.
     if: >-
+      github.repository == 'cursor/plugins' &&
       (github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success')) &&
       (github.event_name != 'status' || (github.event.context == 'plugin-review/tests' && github.event.state == 'success'))
     runs-on: ubuntu-latest

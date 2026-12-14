@@ -1,8 +1,8 @@
 {
   "name": "rocketreach",
   "displayName": "RocketReach",
-  "version": "1.0.0+claude.ccd2108c",
-  "description": "Find people and companies, get verified emails and phone numbers, and enrich accounts with RocketReach.",
+  "version": "1.0.0+claude.8b587cac",
+  "description": "Search people and companies with buyer signals, look up verified emails and phone numbers, enrich companies, and verify email addresses with RocketReach.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -15,7 +15,11 @@
     "prospecting",
     "contact data",
     "email finder",
+    "email verification",
+    "company data",
+    "buyer signals",
     "sales",
+    "recruiting",
     "enrichment",
     "mcp"
   ],

@@ -1,0 +1,36 @@
+{
+  "name": "prosocial",
+  "description": "Check and rewrite messages for warmth and competence, audit first impressions, and pull people skills tactics.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://app.tryprosocial.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "prosocial",
+    "science-of-people",
+    "people-skills",
+    "communication",
+    "coaching",
+    "writing-voice",
+    "first-impressions",
+    "conversation-starters",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ProSocial",
+        "shortDescription": "Check and rewrite messages for warmth and competence, audit first impressions, and pull people skills tactics.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/setup-prosocial/SKILL.md"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "linqsender",
-  "description": "Check your LinqSender LinkedIn campaigns, read results and replies, and prepare new campaigns.",
+  "description": "Check LinkedIn campaign status and skipped actions, read results and replies, manage people and the do-not-contact list, and prepare campaigns in LinqSender.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,16 +13,19 @@
     "linkedin",
     "outreach",
     "campaigns",
+    "replies",
+    "inbox",
+    "do-not-contact",
     "sales",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "LinqSender",
-        "shortDescription": "Check your LinqSender LinkedIn campaigns, read results and replies, and prepare new campaigns.",
+        "shortDescription": "Check LinkedIn campaign status and skipped actions, read results and replies, manage people and the do-not-contact list, and prepare campaig",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

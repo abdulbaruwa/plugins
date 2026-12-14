@@ -1,6 +1,6 @@
 {
   "name": "leadspicker",
-  "description": "Find B2B prospects in Leadspicker, build prospect lists, and draft outreach sequences without sending them.",
+  "description": "Search and count B2B companies and people, import them into private prospect lists, and create draft outreach sequences in Leadspicker, without sending anything.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,16 +13,20 @@
     "lead generation",
     "prospecting",
     "b2b",
+    "lead database",
+    "prospect lists",
     "outreach",
+    "sequences",
+    "sales",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Leadspicker",
-        "shortDescription": "Find B2B prospects in Leadspicker, build prospect lists, and draft outreach sequences without sending them.",
+        "shortDescription": "Search and count B2B companies and people, import them into private prospect lists, and create draft outreach sequences in Leadspicker, with",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.svg"

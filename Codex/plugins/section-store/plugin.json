@@ -1,0 +1,32 @@
+{
+  "name": "section-store",
+  "description": "Build Shopify bundles and cart drawers in Section Store from chat.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://section.store",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "section-store",
+    "shopify",
+    "bundles",
+    "cart-drawer",
+    "upsells",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Section Store",
+        "shortDescription": "Build Shopify bundles and cart drawers in Section Store from chat.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

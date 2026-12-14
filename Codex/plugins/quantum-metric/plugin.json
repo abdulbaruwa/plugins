@@ -1,6 +1,6 @@
 {
   "name": "quantum-metric",
-  "description": "Analyze funnels, errors, friction, and session replays in Quantum Metric to fix digital experience issues.",
+  "description": "Run analytics queries, funnels, and dashboard cards, analyze drop-off, and summarize sessions and replays in Quantum Metric.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,17 +13,19 @@
     "analytics",
     "session replay",
     "funnels",
+    "dashboards",
+    "conversion",
     "digital experience",
     "errors",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Quantum Metric",
-        "shortDescription": "Analyze funnels, errors, friction, and session replays in Quantum Metric to fix digital experience issues.",
+        "shortDescription": "Run analytics queries, funnels, and dashboard cards, analyze drop-off, and summarize sessions and replays in Quantum Metric.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

@@ -1,0 +1,32 @@
+{
+  "name": "leapio",
+  "description": "Go-to-market analytics that drive revenue and action, not just insights.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.leapio.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "leapio",
+    "analytics",
+    "go-to-market",
+    "funnels",
+    "attribution",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Leapio",
+        "shortDescription": "Go-to-market analytics that drive revenue and action, not just insights.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

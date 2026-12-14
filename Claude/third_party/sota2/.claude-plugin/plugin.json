@@ -1,0 +1,22 @@
+{
+  "name": "sota2",
+  "displayName": "SOTA2",
+  "version": "1.0.0+claude.a7c37200",
+  "description": "Find and compare AI solutions by industry and task.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.sota2.com/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "sota2",
+    "ai-companies",
+    "ai-solutions",
+    "vendor-comparison",
+    "rankings",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

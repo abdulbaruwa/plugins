@@ -1,8 +1,8 @@
 {
   "name": "linqsender",
   "displayName": "LinqSender",
-  "version": "1.0.0+claude.b1eedbe3",
-  "description": "Check your LinqSender LinkedIn campaigns, read results and replies, and prepare new campaigns.",
+  "version": "1.0.0+claude.fc5ef84e",
+  "description": "Check LinkedIn campaign status and skipped actions, read results and replies, manage people and the do-not-contact list, and prepare campaigns in LinqSender.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -15,6 +15,9 @@
     "linkedin",
     "outreach",
     "campaigns",
+    "replies",
+    "inbox",
+    "do-not-contact",
     "sales",
     "mcp"
   ],

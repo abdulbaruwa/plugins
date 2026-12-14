@@ -1,6 +1,6 @@
 {
   "name": "magic-hour",
-  "description": "Create and edit images and video with Magic Hour, such as text-to-image, image-to-video, face swap, and lip sync.",
+  "description": "Generate and edit images and video, including face swap, lip sync, talking photos, and translation, and create music and speech with Magic Hour.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,18 +12,22 @@
     "magic hour",
     "ai video",
     "image generation",
+    "image editing",
+    "image to video",
     "face swap",
     "lip sync",
-    "image to video",
+    "video translation",
+    "music generation",
+    "text to speech",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Magic Hour",
-        "shortDescription": "Create and edit images and video with Magic Hour, such as text-to-image, image-to-video, face swap, and lip sync.",
+        "shortDescription": "Generate and edit images and video, including face swap, lip sync, talking photos, and translation, and create music and speech with Magic H",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

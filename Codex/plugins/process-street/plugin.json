@@ -1,6 +1,6 @@
 {
   "name": "process-street",
-  "description": "Work with Process Street workflows, workflow runs, tasks, users, and data sets.",
+  "description": "Start and manage workflow runs, assign and update tasks, fill in form fields, record approvals, and edit data set records in Process Street.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -11,19 +11,23 @@
   "keywords": [
     "process street",
     "workflows",
+    "workflow runs",
     "checklists",
     "sop",
     "operations",
     "tasks",
+    "form fields",
+    "approvals",
+    "data sets",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Process Street",
-        "shortDescription": "Work with Process Street workflows, workflow runs, tasks, users, and data sets.",
+        "shortDescription": "Start and manage workflow runs, assign and update tasks, fill in form fields, record approvals, and edit data set records in Process Street.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.svg"

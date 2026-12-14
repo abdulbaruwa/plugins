@@ -1,8 +1,8 @@
 {
   "name": "leadspicker",
   "displayName": "Leadspicker",
-  "version": "1.0.0+claude.df8406cc",
-  "description": "Find B2B prospects in Leadspicker, build prospect lists, and draft outreach sequences without sending them.",
+  "version": "1.0.0+claude.51645634",
+  "description": "Search and count B2B companies and people, import them into private prospect lists, and create draft outreach sequences in Leadspicker, without sending anything.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -15,7 +15,11 @@
     "lead generation",
     "prospecting",
     "b2b",
+    "lead database",
+    "prospect lists",
     "outreach",
+    "sequences",
+    "sales",
     "mcp"
   ],
   "icon": "./assets/logo.svg"

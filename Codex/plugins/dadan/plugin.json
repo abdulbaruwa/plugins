@@ -1,6 +1,6 @@
 {
   "name": "dadan",
-  "description": "Record, edit, transcribe, translate, and share videos with Dadan.",
+  "description": "Search, edit, transcribe, translate, and share videos, generate meeting notes, track viewer analytics, and manage playlists, folders, and recording requests in Dadan.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,16 +13,21 @@
     "video",
     "screen recording",
     "transcription",
+    "translation",
+    "meeting notes",
+    "video editing",
+    "video analytics",
     "video sharing",
+    "playlists",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Dadan",
-        "shortDescription": "Record, edit, transcribe, translate, and share videos with Dadan.",
+        "shortDescription": "Search, edit, transcribe, translate, and share videos, generate meeting notes, track viewer analytics, and manage playlists, folders, and re",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

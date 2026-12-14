@@ -1,6 +1,6 @@
 {
   "name": "phrase",
-  "description": "Work with the Phrase language platform for translation, terminology, and quality checks.",
+  "description": "Read, search, and update Phrase Strings, TMS, Language AI, Quality Evaluator, style guides, and Connectors data, and look up Phrase guides and knowledge base articles in Phrase.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,18 +12,22 @@
     "phrase",
     "translation",
     "localization",
-    "terminology",
     "i18n",
-    "language",
+    "strings",
+    "tms",
+    "translation memory",
+    "term bases",
+    "quality evaluation",
+    "style guides",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Phrase",
-        "shortDescription": "Work with the Phrase language platform for translation, terminology, and quality checks.",
+        "shortDescription": "Read, search, and update Phrase Strings, TMS, Language AI, Quality Evaluator, style guides, and Connectors data, and look up Phrase guides a",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

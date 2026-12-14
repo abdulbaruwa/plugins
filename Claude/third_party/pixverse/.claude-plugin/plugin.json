@@ -1,8 +1,8 @@
 {
   "name": "pixverse",
   "displayName": "PixVerse",
-  "version": "1.0.0+claude.117b9484",
-  "description": "Create and edit videos and images with PixVerse through conversation.",
+  "version": "1.0.0+claude.33edd7c9",
+  "description": "Generate and edit videos and images, create speech and music, use templates and effects, and finish footage with timeline edits in PixVerse.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -15,7 +15,10 @@
     "ai video",
     "video generation",
     "image generation",
-    "creative",
+    "video editing",
+    "voice generation",
+    "music generation",
+    "templates",
     "mcp"
   ],
   "icon": "./assets/logo.png"

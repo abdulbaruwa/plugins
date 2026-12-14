@@ -1,6 +1,6 @@
 {
   "name": "gleap",
-  "description": "Triage Gleap support tickets, reply to customers, manage contacts and CRM pipelines, and write help center articles.",
+  "description": "Triage tickets and reply to customers, manage contacts and CRM pipelines, write help center articles, and run surveys, emails, and outbound messages in Gleap.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,18 +12,22 @@
     "gleap",
     "customer support",
     "tickets",
+    "live chat",
     "help center",
     "crm",
-    "live chat",
+    "surveys",
+    "email campaigns",
+    "outbound messages",
+    "statistics",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Gleap",
-        "shortDescription": "Triage Gleap support tickets, reply to customers, manage contacts and CRM pipelines, and write help center articles.",
+        "shortDescription": "Triage tickets and reply to customers, manage contacts and CRM pipelines, write help center articles, and run surveys, emails, and outbound ",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.svg"

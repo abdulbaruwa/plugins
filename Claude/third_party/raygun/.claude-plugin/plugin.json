@@ -1,0 +1,25 @@
+{
+  "name": "raygun",
+  "displayName": "Raygun",
+  "version": "1.0.0+claude.5a09ce0e",
+  "description": "Investigate errors, traces, and slow pages in Raygun, tie them to deployments, and look at customer sessions.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://raygun.com/documentation/product-guides/raygun-mcp-server/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "raygun",
+    "crash reporting",
+    "error monitoring",
+    "apm",
+    "real user monitoring",
+    "rum",
+    "deployments",
+    "performance",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

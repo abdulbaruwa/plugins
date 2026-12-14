@@ -1,22 +1,26 @@
 {
   "name": "fish-audio",
   "displayName": "Fish Audio",
-  "version": "1.0.0+claude.04034c15",
-  "description": "Generate lifelike speech, clone voices, and transcribe audio with Fish Audio.",
+  "version": "1.0.0+claude.ad4ada39",
+  "description": "Generate speech, clone and design voices, transcribe audio, make sound effects, images, and video, and build Story Studio audiobooks and podcasts with Fish Audio.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
   },
-  "homepage": "https://docs.fish.audio",
+  "homepage": "https://docs.fish.audio/overview/mcp",
   "repository": "https://github.com/cursor/plugins",
   "license": "MIT",
   "keywords": [
     "fish audio",
     "text to speech",
-    "voice cloning",
     "tts",
+    "voice cloning",
     "transcription",
-    "audio",
+    "audiobooks",
+    "podcasts",
+    "sound effects",
+    "image generation",
+    "video generation",
     "mcp"
   ],
   "icon": "./assets/logo.png"

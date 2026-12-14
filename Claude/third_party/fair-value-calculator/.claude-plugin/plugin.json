@@ -1,8 +1,8 @@
 {
   "name": "fair-value-calculator",
   "displayName": "Fair Value Calculator",
-  "version": "1.0.0+claude.74953519",
-  "description": "Look up fair value, quality scores, and buy rules for 40,000+ stocks, screen them, and check your portfolio.",
+  "version": "1.0.0+claude.7856dba5",
+  "description": "Look up fair value, quality scores, and buy rules for 40,000+ stocks, compare and screen them, check your portfolio and market valuation, and manage a watchlist.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,9 +14,12 @@
     "fair value calculator",
     "stocks",
     "valuation",
+    "fair value",
     "investing",
+    "stock screener",
     "portfolio",
-    "screener",
+    "market valuation",
+    "watchlist",
     "mcp"
   ],
   "icon": "./assets/logo.png"

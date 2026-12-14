@@ -1665,8 +1665,8 @@
     {
       "name": "lmty",
       "source": "./third_party/lmty",
-      "description": "Read tracked competitors, competitive intelligence reports, change logs, evidence, social mentions, and market feeds for your products, and browse LMTY's public Markets, event timelines, and company, product, and person profiles.",
-      "version": "1.0.0+claude.1dd65dad",
+      "description": "Read tracked competitors, competitive intelligence reports, change logs, evidence, social mentions, and market feeds for your products, and browse LMTY's public company, product, and person profiles, with their event calendars and connections.",
+      "version": "1.0.1+claude.bb882e1a",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -1853,8 +1853,8 @@
     {
       "name": "esky",
       "source": "./third_party/esky",
-      "description": "Get travel information from eSky, the online travel agency, such as the destination countries eSky covers.",
-      "version": "1.0.0+claude.80cebc90",
+      "description": "List eSky destination countries and search and compare flight-and-hotel holiday packages, with prices, hotel details, and booking links.",
+      "version": "1.0.0+claude.db88720f",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -1869,8 +1869,8 @@
     {
       "name": "newegg",
       "source": "./third_party/newegg",
-      "description": "Browse Newegg deals on computer hardware and electronics, with item names, images, and prices.",
-      "version": "1.0.0+claude.d51868e6",
+      "description": "Search Newegg products and deals on computer hardware and electronics, compare prices and ratings, and read product details before buying on newegg.com.",
+      "version": "1.0.0+claude.fd189b42",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -1886,7 +1886,7 @@
       "name": "vonage",
       "source": "./third_party/vonage",
       "description": "Search the Vonage developer docs and get API references, SDK details, code samples, tutorials, and troubleshooting help for Vonage APIs.",
-      "version": "1.0.0+claude.1efeb787",
+      "version": "1.0.0+claude.fa6bfc4f",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -1903,7 +1903,7 @@
       "name": "wego",
       "source": "./third_party/wego",
       "description": "Search and compare live flights and hotels on Wego, find airports and cities, look up public holidays, and get checkout links to book.",
-      "version": "1.0.0+claude.51bb2c67",
+      "version": "1.0.0+claude.dcd55dc2",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -1918,8 +1918,8 @@
     {
       "name": "binance",
       "source": "./third_party/binance",
-      "description": "Read live Binance market data, such as futures price tickers.",
-      "version": "1.0.0+claude.12f58ad2",
+      "description": "Read live Binance market data with no sign-in, including USDⓈ-M futures prices, price tickers, order books, candlesticks, and funding rates.",
+      "version": "1.0.0+claude.7c63e126",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -1935,8 +1935,8 @@
     {
       "name": "glassnode",
       "source": "./third_party/glassnode",
-      "description": "Look up the crypto assets Glassnode covers and its on-chain and market data for Bitcoin, Ethereum, and more.",
-      "version": "1.0.0+claude.2629723c",
+      "description": "Look up the crypto assets and metrics Glassnode covers, read metric metadata, and fetch on-chain and market metrics for one or many assets.",
+      "version": "1.0.0+claude.76ad40a0",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -1952,8 +1952,8 @@
     {
       "name": "seatgeek",
       "source": "./third_party/seatgeek",
-      "description": "Search SeatGeek for concerts, sports, and other live events, with dates, venues, and starting ticket prices.",
-      "version": "1.0.0+claude.4ed4de55",
+      "description": "Search SeatGeek for concerts, sports, theater, and other live events, browse dates, venues, and starting prices, and see ticket listings by section and row.",
+      "version": "1.0.0+claude.dafc4ca9",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -1969,8 +1969,8 @@
     {
       "name": "luxury-escapes",
       "source": "./third_party/luxury-escapes",
-      "description": "Search Luxury Escapes hotel offers by name, with guest ratings and links to the offer on Luxury Escapes.",
-      "version": "1.0.0+claude.d29ffbda",
+      "description": "Search Luxury Escapes hotel offers, compare pricing, ratings, and included amenities, and get links to book each offer on Luxury Escapes.",
+      "version": "1.0.0+claude.6f6e908b",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -1986,7 +1986,7 @@
       "name": "wolfram",
       "source": "./third_party/wolfram",
       "description": "Get computed answers from Wolfram|Alpha, run Wolfram Language code, and search Wolfram documentation.",
-      "version": "1.0.0+claude.7f00c59b",
+      "version": "1.0.0+claude.cfb172a2",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2002,8 +2002,8 @@
     {
       "name": "dewa",
       "source": "./third_party/dewa",
-      "description": "Read the latest news from Dubai Electricity and Water Authority (DEWA).",
-      "version": "1.0.0+claude.5351a2db",
+      "description": "Check DEWA bill balances, browse DEWA services, find EV chargers and Customer Happiness Centers, get support options, and read news from Dubai Electricity and Water Authority.",
+      "version": "1.0.0+claude.3eb92701",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2019,7 +2019,7 @@
       "name": "morpho",
       "source": "./third_party/morpho",
       "description": "Read live Morpho vault, market, position, and docs data, and prepare unsigned transactions for your own wallet to sign. Never signs or sends.",
-      "version": "1.0.0+claude.d820e52e",
+      "version": "1.0.0+claude.ff2810dd",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2036,7 +2036,7 @@
       "name": "redocly",
       "source": "./third_party/redocly",
       "description": "Write, lint, and document APIs with Redocly. Skills for Redocly CLI, lint rules, and Redocly docs projects, plus live search across the Redocly docs.",
-      "version": "1.0.0+claude.fa4f0ca7",
+      "version": "1.0.0+claude.a01538b3",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2052,8 +2052,8 @@
     {
       "name": "airtasker",
       "source": "./third_party/airtasker",
-      "description": "Browse the Airtasker marketplace, post tasks, and accept offers.",
-      "version": "1.0.0+claude.f7196159",
+      "description": "Browse and post Airtasker tasks, review the offers on your tasks, hire a Tasker by accepting an offer, and look up user profiles.",
+      "version": "1.0.0+claude.42f87313",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2068,8 +2068,8 @@
     {
       "name": "tactiq",
       "source": "./third_party/tactiq",
-      "description": "Search your Tactiq meetings and read their summaries, action items, and transcripts.",
-      "version": "1.0.0+claude.8f8c6490",
+      "description": "Search your Tactiq meetings and read their details, summaries, action items, AI artifacts, transcripts, and transcript excerpts.",
+      "version": "1.0.0+claude.651cf6e1",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2084,8 +2084,8 @@
     {
       "name": "phrase",
       "source": "./third_party/phrase",
-      "description": "Work with the Phrase language platform for translation, terminology, and quality checks.",
-      "version": "1.0.0+claude.c4d75103",
+      "description": "Read, search, and update Phrase Strings, TMS, Language AI, Quality Evaluator, style guides, and Connectors data, and look up Phrase guides and knowledge base articles in Phrase.",
+      "version": "1.0.0+claude.1af77fcc",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2100,8 +2100,8 @@
     {
       "name": "stack-overflow",
       "source": "./third_party/stack-overflow",
-      "description": "Search trusted answers and knowledge from your company's Stack Overflow Internal site.",
-      "version": "1.0.0+claude.39ab9462",
+      "description": "Search your company's Stack Overflow Internal knowledge base and read the full answers, with links back to each source.",
+      "version": "1.0.0+claude.65328cb5",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2116,8 +2116,8 @@
     {
       "name": "alchemy",
       "source": "./third_party/alchemy",
-      "description": "Read token prices, NFTs, transfers, and other blockchain data across 100+ chains, and manage your Alchemy apps.",
-      "version": "1.0.0+claude.d45ba3b7",
+      "description": "Read balances, prices, NFTs, transfers, and other on-chain data across 100+ chains, simulate and trace transactions, and manage apps and gas policies with Alchemy.",
+      "version": "1.0.0+claude.16a99f97",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2133,8 +2133,8 @@
     {
       "name": "canny",
       "source": "./third_party/canny",
-      "description": "See what customers ask for in Canny, what each request is worth, and what to build next.",
-      "version": "1.0.0+claude.40d7bc85",
+      "description": "Search, create, and organize ideas and insights, see the revenue behind each request, manage companies, users, and the public portal, and write changelog entries in Canny.",
+      "version": "1.0.0+claude.7ccf9bf0",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2150,8 +2150,8 @@
     {
       "name": "assemblyai",
       "source": "./third_party/assemblyai",
-      "description": "Transcribe audio and video, identify speakers, and summarize, translate, or redact transcripts with AssemblyAI.",
-      "version": "1.0.0+claude.b0046d84",
+      "description": "Transcribe audio and video, label speakers, translate and summarize transcripts, pull out action items, and redact PII with AssemblyAI.",
+      "version": "1.0.0+claude.49702351",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2167,8 +2167,8 @@
     {
       "name": "quantum-metric",
       "source": "./third_party/quantum-metric",
-      "description": "Analyze funnels, errors, friction, and session replays in Quantum Metric to fix digital experience issues.",
-      "version": "1.0.0+claude.f93d4c8b",
+      "description": "Run analytics queries, funnels, and dashboard cards, analyze drop-off, and summarize sessions and replays in Quantum Metric.",
+      "version": "1.0.0+claude.5cdfeba3",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2183,8 +2183,8 @@
     {
       "name": "taskade",
       "source": "./third_party/taskade",
-      "description": "Work with your Taskade projects, tasks, AI agents, automations, and Taskade Genesis apps.",
-      "version": "1.0.0+claude.5c544db0",
+      "description": "Manage projects, tasks, AI agents, and automations, edit and build Taskade Genesis apps, and copy App Kits in Taskade.",
+      "version": "1.0.0+claude.d6407ce0",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2199,8 +2199,8 @@
     {
       "name": "axiom",
       "source": "./third_party/axiom",
-      "description": "Search logs, query metrics, follow traces, and build dashboards and alerts in Axiom.",
-      "version": "1.0.0+claude.1a1770ad",
+      "description": "Query logs, traces, and metrics, explore service maps, and create and manage dashboards, monitors, and notifiers in Axiom.",
+      "version": "1.0.0+claude.6aae5f48",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2215,8 +2215,8 @@
     {
       "name": "plivo",
       "source": "./third_party/plivo",
-      "description": "Send SMS and WhatsApp messages, make calls, and manage phone numbers on your Plivo account.",
-      "version": "1.0.0+claude.4158d303",
+      "description": "Send SMS, make calls, buy and manage phone numbers, diagnose failed calls and messages, and call any Plivo API operation with Plivo.",
+      "version": "1.0.0+claude.fc2369ef",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2231,8 +2231,8 @@
     {
       "name": "pinata",
       "source": "./third_party/pinata",
-      "description": "Upload, share, and manage files on Pinata.",
-      "version": "1.0.0+claude.e2eca12a",
+      "description": "Upload files to public or private IPFS, organize them into groups, create gateway links, pin by CID, and vectorize files with Pinata.",
+      "version": "1.0.0+claude.6571540c",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2247,8 +2247,8 @@
     {
       "name": "artificial-analysis",
       "source": "./third_party/artificial-analysis",
-      "description": "Compare AI models and API providers on intelligence, price, speed, and latency with Artificial Analysis benchmarks.",
-      "version": "1.0.0+claude.9e5937dd",
+      "description": "Compare AI models and API providers on intelligence, price, speed, and latency, and rank image, video, speech, and music models with Artificial Analysis benchmarks.",
+      "version": "1.0.0+claude.a276e55e",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2264,8 +2264,8 @@
     {
       "name": "magic-hour",
       "source": "./third_party/magic-hour",
-      "description": "Create and edit images and video with Magic Hour, such as text-to-image, image-to-video, face swap, and lip sync.",
-      "version": "1.0.0+claude.777f10b4",
+      "description": "Generate and edit images and video, including face swap, lip sync, talking photos, and translation, and create music and speech with Magic Hour.",
+      "version": "1.0.0+claude.a2b23092",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2281,8 +2281,8 @@
     {
       "name": "pixverse",
       "source": "./third_party/pixverse",
-      "description": "Create and edit videos and images with PixVerse through conversation.",
-      "version": "1.0.0+claude.117b9484",
+      "description": "Generate and edit videos and images, create speech and music, use templates and effects, and finish footage with timeline edits in PixVerse.",
+      "version": "1.0.0+claude.33edd7c9",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2298,8 +2298,8 @@
     {
       "name": "ipinfo",
       "source": "./third_party/ipinfo",
-      "description": "Look up IP address geolocation, network ownership, and VPN, proxy, and Tor detection with IPinfo.",
-      "version": "1.0.0+claude.0865bed8",
+      "description": "Look up IP address data, geolocation, and network ownership, detect VPNs, proxies, Tor, and residential proxies, and check your quota with IPinfo.",
+      "version": "1.0.0+claude.ac268b60",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2314,8 +2314,8 @@
     {
       "name": "deliverect",
       "source": "./third_party/deliverect",
-      "description": "Ask about your restaurant's sales, orders, menus, and opening hours across locations and channels in Deliverect.",
-      "version": "1.0.0+claude.042bd4f1",
+      "description": "Read orders, sales and billing reports, stores and opening hours, menus and schedules, and operational issues such as paused channels and failed orders in Deliverect.",
+      "version": "1.0.0+claude.0f1a71d8",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2330,8 +2330,8 @@
     {
       "name": "paperform",
       "source": "./third_party/paperform",
-      "description": "Create Paperform forms that take payments, bookings, and signatures, and analyze the results.",
-      "version": "1.0.0+claude.0c7ca131",
+      "description": "Build and publish forms that take payments and bookings, summarize submissions, build and test Stepper workflows, and send Papersign documents in Paperform.",
+      "version": "1.0.0+claude.3fa345c5",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2346,8 +2346,8 @@
     {
       "name": "raindrop",
       "source": "./third_party/raindrop",
-      "description": "Search, save, and organize your bookmarks in Raindrop.io.",
-      "version": "1.0.0+claude.f7a9c5df",
+      "description": "Search, save, and organize bookmarks, collections, tags, and highlights, and find misplaced, mistagged, duplicate, or broken bookmarks in Raindrop.io.",
+      "version": "1.0.0+claude.e7076451",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2362,8 +2362,8 @@
     {
       "name": "rocketreach",
       "source": "./third_party/rocketreach",
-      "description": "Find people and companies, get verified emails and phone numbers, and enrich accounts with RocketReach.",
-      "version": "1.0.0+claude.ccd2108c",
+      "description": "Search people and companies with buyer signals, look up verified emails and phone numbers, enrich companies, and verify email addresses with RocketReach.",
+      "version": "1.0.0+claude.8b587cac",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2378,8 +2378,8 @@
     {
       "name": "pollo",
       "source": "./third_party/pollo",
-      "description": "Generate and edit images and video with leading models through one Pollo AI sign-in, with credit estimates.",
-      "version": "1.0.0+claude.6d072772",
+      "description": "Generate and edit images, video, speech, and music with many models, estimate credits, transcribe and translate video, and assemble cuts in Pollo AI.",
+      "version": "1.0.0+claude.d75dd69c",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2395,8 +2395,8 @@
     {
       "name": "tolstoy",
       "source": "./third_party/tolstoy",
-      "description": "Create images and videos from your store's products, manage your media library, and read store analytics with Tolstoy.",
-      "version": "1.0.0+claude.7b27fcfb",
+      "description": "Search products and media, upload and analyze media, run the Tolstoy Agent to create images and videos or work in connected platforms, and read store analytics in Tolstoy.",
+      "version": "1.0.0+claude.50e1ae78",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2412,8 +2412,8 @@
     {
       "name": "fish-audio",
       "source": "./third_party/fish-audio",
-      "description": "Generate lifelike speech, clone voices, and transcribe audio with Fish Audio.",
-      "version": "1.0.0+claude.04034c15",
+      "description": "Generate speech, clone and design voices, transcribe audio, make sound effects, images, and video, and build Story Studio audiobooks and podcasts with Fish Audio.",
+      "version": "1.0.0+claude.ad4ada39",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2429,8 +2429,8 @@
     {
       "name": "gleap",
       "source": "./third_party/gleap",
-      "description": "Triage Gleap support tickets, reply to customers, manage contacts and CRM pipelines, and write help center articles.",
-      "version": "1.0.0+claude.591a756a",
+      "description": "Triage tickets and reply to customers, manage contacts and CRM pipelines, write help center articles, and run surveys, emails, and outbound messages in Gleap.",
+      "version": "1.0.0+claude.d5c04159",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2445,8 +2445,8 @@
     {
       "name": "shipbook",
       "source": "./third_party/shipbook",
-      "description": "Investigate app issues with Shipbook's classified errors and log search.",
-      "version": "1.0.0+claude.c161c963",
+      "description": "Search app logs, read Loglytics classified errors and fired alerts, and check daily stats and release health in Shipbook.",
+      "version": "1.0.0+claude.3ac46afc",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2461,8 +2461,8 @@
     {
       "name": "process-street",
       "source": "./third_party/process-street",
-      "description": "Work with Process Street workflows, workflow runs, tasks, users, and data sets.",
-      "version": "1.0.0+claude.d685f020",
+      "description": "Start and manage workflow runs, assign and update tasks, fill in form fields, record approvals, and edit data set records in Process Street.",
+      "version": "1.0.0+claude.c1fc709f",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2477,8 +2477,8 @@
     {
       "name": "oobit",
       "source": "./third_party/oobit",
-      "description": "Pay online with single-use Oobit virtual cards, confirming each purchase in chat.",
-      "version": "1.0.0+claude.07e8ce66",
+      "description": "Pay online with single-use Oobit virtual cards: check your balance and confirm each purchase in chat before a card is issued.",
+      "version": "1.0.0+claude.6426c299",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2493,8 +2493,8 @@
     {
       "name": "tomba",
       "source": "./third_party/tomba",
-      "description": "Find, verify, and enrich B2B email contacts with Tomba.",
-      "version": "1.0.0+claude.35b642cb",
+      "description": "Find, verify, and enrich B2B email contacts, look up phone numbers and company data, and manage leads and credits with Tomba.",
+      "version": "1.0.0+claude.f0116f96",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2509,8 +2509,8 @@
     {
       "name": "fair-value-calculator",
       "source": "./third_party/fair-value-calculator",
-      "description": "Look up fair value, quality scores, and buy rules for 40,000+ stocks, screen them, and check your portfolio.",
-      "version": "1.0.0+claude.74953519",
+      "description": "Look up fair value, quality scores, and buy rules for 40,000+ stocks, compare and screen them, check your portfolio and market valuation, and manage a watchlist.",
+      "version": "1.0.0+claude.7856dba5",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2525,8 +2525,8 @@
     {
       "name": "emailit",
       "source": "./third_party/emailit",
-      "description": "Send email, verify domains, and manage campaigns and webhooks in Emailit.",
-      "version": "1.0.0+claude.d7158237",
+      "description": "Send transactional email, verify domains and DMARC, manage contacts, audiences, and segments, and run campaigns, automations, forms, and webhooks in Emailit.",
+      "version": "1.0.0+claude.80f2ebc9",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2541,8 +2541,8 @@
     {
       "name": "formaloo",
       "source": "./third_party/formaloo",
-      "description": "Build and manage Formaloo forms, submissions, apps, and integrations.",
-      "version": "1.0.0+claude.7ef45eb9",
+      "description": "Build forms with fields, logic, and themes, work with submissions, build apps and dashboards, and set up integrations in Formaloo.",
+      "version": "1.0.0+claude.2e4266e7",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2557,8 +2557,8 @@
     {
       "name": "templated",
       "source": "./third_party/templated",
-      "description": "Render images, PDFs, and MP4 videos from your Templated templates.",
-      "version": "1.0.0+claude.addd35d4",
+      "description": "Render images, PDFs, and MP4 videos from Templated templates, and manage templates, folders, uploads, and fonts.",
+      "version": "1.0.0+claude.244a4163",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2573,8 +2573,8 @@
     {
       "name": "redirhub",
       "source": "./third_party/redirhub",
-      "description": "Set up domain redirects, branded short links, and dynamic QR codes, and fix domain DNS with RedirHub.",
-      "version": "1.0.0+claude.e74b97ea",
+      "description": "Create redirects, branded short links, QR codes, and site migrations, connect domains and check DNS, and read click stats and access logs with RedirHub.",
+      "version": "1.0.0+claude.16c2c781",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2589,8 +2589,8 @@
     {
       "name": "convirza",
       "source": "./third_party/convirza",
-      "description": "Work with Convirza call tracking, conversation analytics, phone numbers, SMS outreach, and AI voice agent reviews.",
-      "version": "1.0.0+claude.31785ec7",
+      "description": "Report on calls and attribution, score agents, provision and route tracking numbers, send SMS broadcasts, and manage webhooks, users, and AI voice agents in Convirza.",
+      "version": "1.0.0+claude.ef019f86",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2605,8 +2605,8 @@
     {
       "name": "leadspicker",
       "source": "./third_party/leadspicker",
-      "description": "Find B2B prospects in Leadspicker, build prospect lists, and draft outreach sequences without sending them.",
-      "version": "1.0.0+claude.df8406cc",
+      "description": "Search and count B2B companies and people, import them into private prospect lists, and create draft outreach sequences in Leadspicker, without sending anything.",
+      "version": "1.0.0+claude.51645634",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2621,8 +2621,8 @@
     {
       "name": "jepto",
       "source": "./third_party/jepto",
-      "description": "Ask about live Google Ads, GA4, Search Console, Meta Ads, and Google Business Profile data for your Jepto clients.",
-      "version": "1.0.0+claude.3c4e0e87",
+      "description": "Query live ads, analytics, and search data for your clients, track KPIs and budgets, pause or enable Google Ads campaigns, and build reports in Jepto.",
+      "version": "1.0.0+claude.7341bc8d",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2637,8 +2637,8 @@
     {
       "name": "shortsintel",
       "source": "./third_party/shortsintel",
-      "description": "Research short-form video and ads on TikTok, Instagram Reels, YouTube Shorts, and Facebook with ShortsIntel.",
-      "version": "1.0.0+claude.c2f7393a",
+      "description": "Research short-form video niches, look up videos, creators, hashtags, and sounds, search Meta and TikTok ad libraries, and track what changes with ShortsIntel.",
+      "version": "1.0.0+claude.dd2e0530",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2653,8 +2653,8 @@
     {
       "name": "italic",
       "source": "./third_party/italic",
-      "description": "Search, recap, and save your Italic voice notes, and review what your workflows drafted.",
-      "version": "1.0.0+claude.12191eeb",
+      "description": "Search, recap, save, and edit your voice notes, manage settings and workflows, and approve or discard the drafts your workflows prepared in Italic.",
+      "version": "1.0.0+claude.e5317279",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2669,8 +2669,8 @@
     {
       "name": "evaboot",
       "source": "./third_party/evaboot",
-      "description": "Build LinkedIn Sales Navigator searches, export leads, find and verify emails, and push results to your CRM with Evaboot.",
-      "version": "1.0.0+claude.cbfde9ba",
+      "description": "Build Sales Navigator searches from a prompt, export leads and lists, find and verify emails, schedule recurring exports, and push leads to your CRM with Evaboot.",
+      "version": "1.0.0+claude.3310d0f8",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2685,8 +2685,8 @@
     {
       "name": "windsor-ai",
       "source": "./third_party/windsor-ai",
-      "description": "Report on and manage Google, Meta, TikTok, LinkedIn, and Microsoft ads and Instagram through Windsor.ai.",
-      "version": "1.0.0+claude.a0be9421",
+      "description": "Query data from Google, Meta, TikTok, LinkedIn, and Microsoft ads, GA4, CRMs, and 350+ sources, run confirmed ad and social changes, and schedule exports with Windsor.ai.",
+      "version": "1.0.0+claude.f4266ccd",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2701,8 +2701,8 @@
     {
       "name": "adplug",
       "source": "./third_party/adplug",
-      "description": "Check Google, LinkedIn, Microsoft, and Meta ad campaigns, flag what needs attention, and make changes you approve with AdPlug.",
-      "version": "1.0.0+claude.1a2b5d48",
+      "description": "Read Google, Meta, LinkedIn, and Microsoft Ads performance, research keywords and competitor ads, and preview and apply campaign changes with AdPlug.",
+      "version": "1.0.0+claude.7f02be1f",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2717,8 +2717,8 @@
     {
       "name": "the-drive-ai",
       "source": "./third_party/the-drive-ai",
-      "description": "Find, read, and reorganize files across Google Drive, OneDrive, SharePoint, and Dropbox, with changes previewed and undoable.",
-      "version": "1.0.0+claude.4e8a6485",
+      "description": "Find, read, and reorganize files across Google Drive, OneDrive, SharePoint, and Dropbox with undoable changesets, and share, request, and sign files in The Drive AI.",
+      "version": "1.0.0+claude.b292b1ce",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2733,8 +2733,8 @@
     {
       "name": "easypdf",
       "source": "./third_party/easypdf",
-      "description": "Edit, compress, merge, split, translate, and convert PDF files with easyPDF.",
-      "version": "1.0.0+claude.e67fa1de",
+      "description": "Edit PDF text with original fonts, compress, merge, split, rotate, protect, watermark, translate, and convert PDFs to Word, Excel, or PowerPoint with easyPDF.",
+      "version": "1.0.0+claude.704e51ce",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2749,8 +2749,8 @@
     {
       "name": "keboola",
       "source": "./third_party/keboola",
-      "description": "Explore and query your Keboola projects, build SQL transformations and flows, and debug failed jobs.",
-      "version": "1.0.0+claude.3a0c6e09",
+      "description": "Explore and query project data, build and run SQL transformations and flows, debug jobs, and manage Data Streams, data apps, and semantic models in Keboola.",
+      "version": "1.0.0+claude.a2efd2dd",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2765,8 +2765,8 @@
     {
       "name": "phare",
       "source": "./third_party/phare",
-      "description": "Check and manage your Phare uptime monitors, incidents, maintenance windows, and status pages.",
-      "version": "1.0.0+claude.f8af7ead",
+      "description": "Check and manage uptime monitors, heartbeats, incidents, maintenance windows, status pages, and alert rules in Phare.",
+      "version": "1.0.0+claude.53877903",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2781,8 +2781,8 @@
     {
       "name": "grain",
       "source": "./third_party/grain",
-      "description": "Search your Grain meeting recordings and transcripts for cited answers, follow-ups, and meeting prep.",
-      "version": "1.0.0+claude.4ee12568",
+      "description": "Search meetings, notes, action items, and transcripts, pull company dossiers, deals, and coaching feedback, and create clips and stories in Grain.",
+      "version": "1.0.0+claude.eef46f74",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2797,8 +2797,8 @@
     {
       "name": "facturadirecta",
       "source": "./third_party/facturadirecta",
-      "description": "Manage invoicing and accounting for freelancers and small businesses in Spain in your FacturaDirecta account.",
-      "version": "1.0.0+claude.52c80c91",
+      "description": "Find invoices and expenses, create draft invoices and estimates, record payments, reconcile bank transactions, and read payroll, tax forms, and reports in FacturaDirecta.",
+      "version": "1.0.0+claude.6567469c",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2813,8 +2813,8 @@
     {
       "name": "ambrook",
       "source": "./third_party/ambrook",
-      "description": "Read your Ambrook transactions, invoices, bills, and financial reports.",
-      "version": "1.0.0+claude.12ee06b2",
+      "description": "Read profit and loss, balance sheets, transactions, invoices, bills, and attachments, export reports, and search help articles in Ambrook. Read-only.",
+      "version": "1.0.0+claude.5052f3e9",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2829,8 +2829,8 @@
     {
       "name": "insertchat",
       "source": "./third_party/insertchat",
-      "description": "Review the calls and chats your InsertChat AI receptionist and chatbot handled, look up leads, and train your assistant.",
-      "version": "1.0.0+claude.30df8025",
+      "description": "Triage the calls and chats your AI receptionist and chatbot handled, draft replies, look up leads, read reports, and add knowledge pages in InsertChat.",
+      "version": "1.0.0+claude.6f71643c",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2845,8 +2845,8 @@
     {
       "name": "zarla",
       "source": "./third_party/zarla",
-      "description": "Build, edit, and publish websites hosted by Zarla.",
-      "version": "1.0.0+claude.c92b88ec",
+      "description": "Build, edit, design, preview, and publish websites hosted by Zarla, from page blocks and SEO to logos and photos.",
+      "version": "1.0.0+claude.cb42adb9",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2861,8 +2861,8 @@
     {
       "name": "dadan",
       "source": "./third_party/dadan",
-      "description": "Record, edit, transcribe, translate, and share videos with Dadan.",
-      "version": "1.0.0+claude.3dde3516",
+      "description": "Search, edit, transcribe, translate, and share videos, generate meeting notes, track viewer analytics, and manage playlists, folders, and recording requests in Dadan.",
+      "version": "1.0.0+claude.63ad826a",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2877,8 +2877,8 @@
     {
       "name": "contextqa",
       "source": "./third_party/contextqa",
-      "description": "Author, run, and debug ContextQA test cases.",
-      "version": "1.0.0+claude.f1ad4846",
+      "description": "Write, generate, and run browser, mobile, and API tests, investigate failures, analyze pull request impact, and reproduce bugs with ContextQA.",
+      "version": "1.0.0+claude.e8fecbb2",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2893,8 +2893,8 @@
     {
       "name": "subbly",
       "source": "./third_party/subbly",
-      "description": "Manage products, subscriptions, customers, orders, and coupons in your Subbly store.",
-      "version": "1.0.0+claude.87626632",
+      "description": "Manage products, bundles, subscriptions, customers, orders, invoices, coupons, inventory, and webhooks in your Subbly store.",
+      "version": "1.0.0+claude.ea68096d",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2909,8 +2909,8 @@
     {
       "name": "mailslurp",
       "source": "./third_party/mailslurp",
-      "description": "Send, receive, and test email and SMS with MailSlurp.",
-      "version": "1.0.0+claude.be91dde9",
+      "description": "Render emails on real clients, run inbox placement tests, manage sending connections and sender warmup, and look up API references with MailSlurp.",
+      "version": "1.0.0+claude.f4335829",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2926,8 +2926,8 @@
     {
       "name": "buzzfy",
       "source": "./third_party/buzzfy",
-      "description": "Audit your Instagram account, find what goes viral in your niche, answer comments and DMs, and schedule posts with Buzzfy.",
-      "version": "1.0.0+claude.4ba3a2d5",
+      "description": "Read Instagram stats, comments, and DMs, research what goes viral in your niche, and publish, schedule, and reply after you approve, with Buzzfy.",
+      "version": "1.0.0+claude.cc0eaefd",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2942,8 +2942,8 @@
     {
       "name": "signal-house",
       "source": "./third_party/signal-house",
-      "description": "Send and track business SMS and MMS, manage phone numbers, and register 10DLC brands and campaigns in Signal House.",
-      "version": "1.0.0+claude.aec774d9",
+      "description": "Send and track SMS and MMS, buy and release phone numbers, register and appeal 10DLC brands and campaigns, and check wallet spend in Signal House.",
+      "version": "1.0.0+claude.5260300a",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2958,8 +2958,8 @@
     {
       "name": "linqsender",
       "source": "./third_party/linqsender",
-      "description": "Check your LinqSender LinkedIn campaigns, read results and replies, and prepare new campaigns.",
-      "version": "1.0.0+claude.b1eedbe3",
+      "description": "Check LinkedIn campaign status and skipped actions, read results and replies, manage people and the do-not-contact list, and prepare campaigns in LinqSender.",
+      "version": "1.0.0+claude.fc5ef84e",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2974,8 +2974,8 @@
     {
       "name": "submagic",
       "source": "./third_party/submagic",
-      "description": "Edit videos with Submagic's AI editor, add captions, cut short clips, and publish to your socials.",
-      "version": "1.0.0+claude.0e2f7de6",
+      "description": "Caption and edit videos with Iris, cut YouTube videos into short clips, publish to social accounts, and read post performance with Submagic.",
+      "version": "1.0.0+claude.15a240f9",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -2990,8 +2990,8 @@
     {
       "name": "creative-claw",
       "source": "./third_party/creative-claw",
-      "description": "Generate and edit on-brand images, videos, speech, and branded graphics with Creative Claw.",
-      "version": "1.0.0+claude.0473cfb1",
+      "description": "Generate and edit images, videos, and speech, edit media, manage brand themes, Characters, assets, and multi-shot films, and track credits with Creative Claw.",
+      "version": "1.0.0+claude.ae3a2db7",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -3007,8 +3007,8 @@
     {
       "name": "paidsync",
       "source": "./third_party/paidsync",
-      "description": "Manage your Google, Meta, LinkedIn, and TikTok ads with the PaidSync.ai agent.",
-      "version": "1.0.0+claude.8fffaa1d",
+      "description": "Connect ad accounts, run audits, read performance and wasted spend, and build or change campaigns across Google, Meta, LinkedIn, TikTok, Microsoft, and other platforms with PaidSync.ai.",
+      "version": "1.0.0+claude.8aa34930",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -3023,8 +3023,8 @@
     {
       "name": "dealmachine",
       "source": "./third_party/dealmachine",
-      "description": "Search properties, research owners, and build real estate lead lists with DealMachine.",
-      "version": "1.0.0+claude.bfa29080",
+      "description": "Search and export US properties, find owners and comparable sales, look up people, and enrich properties and contacts by address, APN, phone, email, or name with DealMachine.",
+      "version": "1.0.0+claude.820d008d",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -3033,6 +3033,1379 @@
       "tags": [
         "dealmachine",
         "real-estate",
+        "mcp"
+      ]
+    },
+    {
+      "name": "pylon",
+      "source": "./third_party/pylon",
+      "description": "Work with issues, accounts, contacts, knowledge base articles, and tasks in Pylon.",
+      "version": "1.0.0+claude.d32538c8",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "pylon",
+        "support",
+        "mcp",
+        "crm"
+      ]
+    },
+    {
+      "name": "beacons",
+      "source": "./third_party/beacons",
+      "description": "Work with your Beacons creator account: link in bio, store, media kit, email, affiliate links, analytics, and brand deals.",
+      "version": "1.0.0+claude.8931668e",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "beacons",
+        "creators",
+        "marketing",
+        "mcp"
+      ]
+    },
+    {
+      "name": "parcellab",
+      "source": "./third_party/parcellab",
+      "description": "Configure parcelLab journeys, tracking pages, returns portals, and campaigns, look into orders, and query delivery analytics.",
+      "version": "1.0.0+claude.e8aff045",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "parcellab",
+        "ecommerce",
+        "logistics",
+        "mcp"
+      ]
+    },
+    {
+      "name": "anydo",
+      "source": "./third_party/anydo",
+      "description": "Find and create Any.do tasks, lists, and boards, set reminders, and check your connected calendars.",
+      "version": "1.0.0+claude.d2fcd2a1",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "anydo",
+        "tasks",
+        "productivity",
+        "mcp"
+      ]
+    },
+    {
+      "name": "leadpages",
+      "source": "./third_party/leadpages",
+      "description": "Create, edit, and publish Leadpages landing pages, sites, blogs, and ad campaigns.",
+      "version": "1.0.0+claude.5d46086a",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "leadpages",
+        "marketing",
+        "websites",
+        "mcp"
+      ]
+    },
+    {
+      "name": "reap",
+      "source": "./third_party/reap",
+      "description": "Turn long videos into short clips with captions, reframing, and dubbing, then schedule or publish them with reap.",
+      "version": "1.0.0+claude.ff0805be",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "reap",
+        "video",
+        "social",
+        "mcp"
+      ]
+    },
+    {
+      "name": "raygun",
+      "source": "./third_party/raygun",
+      "description": "Investigate errors, traces, and slow pages in Raygun, tie them to deployments, and look at customer sessions.",
+      "version": "1.0.0+claude.5a09ce0e",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "raygun",
+        "monitoring",
+        "debugging",
+        "mcp"
+      ]
+    },
+    {
+      "name": "takeprofit",
+      "source": "./third_party/takeprofit",
+      "description": "Write and validate Indie indicator scripts, manage alerts and watchlists, and run strategy backtests on TakeProfit (Charting.com).",
+      "version": "1.0.0+claude.8d583fb0",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "takeprofit",
+        "trading",
+        "finance",
+        "mcp"
+      ]
+    },
+    {
+      "name": "officina",
+      "source": "./third_party/officina",
+      "description": "Read your officina.it workshop data: customers, vehicles, worksheets, quotes, invoices, and the calendar. Read-only.",
+      "version": "1.0.0+claude.75111cda",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "officina",
+        "automotive",
+        "business",
+        "mcp"
+      ]
+    },
+    {
+      "name": "buildy",
+      "source": "./third_party/buildy",
+      "description": "Create, edit, preview, and publish websites, web apps, online stores, and sales funnels with Buildy.",
+      "version": "1.0.0+claude.daa90c9b",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "buildy",
+        "websites",
+        "builder",
+        "mcp"
+      ]
+    },
+    {
+      "name": "reachkit",
+      "source": "./third_party/reachkit",
+      "description": "Find B2B leads with verified emails, write sequences, launch and track cold email campaigns, and answer replies with Reachkit.",
+      "version": "1.0.0+claude.b8b14e67",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "reachkit",
+        "sales",
+        "outreach",
+        "mcp"
+      ]
+    },
+    {
+      "name": "getimg",
+      "source": "./third_party/getimg",
+      "description": "Generate and edit images, video, music, speech, and sound effects with your getimg.ai account.",
+      "version": "1.0.0+claude.64988fc0",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "getimg",
+        "images",
+        "video",
+        "mcp"
+      ]
+    },
+    {
+      "name": "bilance",
+      "source": "./third_party/bilance",
+      "description": "Ask about your Bilance spending, budgets, recurring payments, and net worth, and tidy up your records. Never moves money.",
+      "version": "1.0.0+claude.31ecd7ab",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "bilance",
+        "finance",
+        "budgeting",
+        "mcp"
+      ]
+    },
+    {
+      "name": "apogee",
+      "source": "./third_party/apogee",
+      "description": "Bulk-launch, manage, and analyze ads across many Meta, TikTok, and Snapchat ad accounts with Apogee.",
+      "version": "1.0.0+claude.546ed9ce",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "apogee",
+        "advertising",
+        "marketing",
+        "mcp"
+      ]
+    },
+    {
+      "name": "cobl",
+      "source": "./third_party/cobl",
+      "description": "Answer RFPs from your past bids, get deal and account context, prepare proposals and follow-ups, and keep the CRM current with Cobl.",
+      "version": "1.0.0+claude.1f14a0f8",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "cobl",
+        "sales",
+        "rfp",
+        "mcp"
+      ]
+    },
+    {
+      "name": "loot",
+      "source": "./third_party/loot",
+      "description": "See your Loot line of credit: available credit, upcoming payments, and recent activity. Read-only.",
+      "version": "1.0.0+claude.2cd43399",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "loot",
+        "finance",
+        "small business",
+        "mcp"
+      ]
+    },
+    {
+      "name": "smartlead",
+      "source": "./third_party/smartlead",
+      "description": "Manage Smartlead cold email campaigns, leads, mailboxes, inbox replies, and analytics.",
+      "version": "1.0.0+claude.0dfcbb55",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "smartlead",
+        "sales",
+        "outreach",
+        "mcp"
+      ]
+    },
+    {
+      "name": "whatsable",
+      "source": "./third_party/whatsable",
+      "description": "Send WhatsApp messages and templates, manage chats, contacts, broadcasts, and AI agents, and read analytics with Whatsable.",
+      "version": "1.0.0+claude.308a2fb8",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "whatsable",
+        "whatsapp",
+        "messaging",
+        "mcp"
+      ]
+    },
+    {
+      "name": "acquisity",
+      "source": "./third_party/acquisity",
+      "description": "Run Acquisity cold email campaigns, the AI SDR inbox, lead search, and CRM.",
+      "version": "1.0.0+claude.84743478",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "acquisity",
+        "sales",
+        "outreach",
+        "mcp"
+      ]
+    },
+    {
+      "name": "premierecopilot",
+      "source": "./third_party/premierecopilot",
+      "description": "Edit your open Premiere Pro or DaVinci Resolve timeline: cuts, captions, reframing, effects, titles, rough cuts, and viral clips.",
+      "version": "1.0.0+claude.46577f1c",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "premierecopilot",
+        "video",
+        "editing",
+        "mcp"
+      ]
+    },
+    {
+      "name": "planoly",
+      "source": "./third_party/planoly",
+      "description": "Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly.",
+      "version": "1.0.0+claude.d1e852cd",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "planoly",
+        "social media",
+        "marketing",
+        "mcp"
+      ]
+    },
+    {
+      "name": "parloa",
+      "source": "./third_party/parloa",
+      "description": "Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge.",
+      "version": "1.0.0+claude.3fe90da3",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "parloa",
+        "agents",
+        "mcp",
+        "customer-service"
+      ]
+    },
+    {
+      "name": "prosocial",
+      "source": "./third_party/prosocial",
+      "description": "Check and rewrite messages for warmth and competence, audit first impressions, and pull people skills tactics.",
+      "version": "1.0.0+claude.a24a94c5",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "prosocial",
+        "communication",
+        "coaching",
+        "mcp"
+      ]
+    },
+    {
+      "name": "usercall",
+      "source": "./third_party/usercall",
+      "description": "Run voice and text interviews with real users from Cursor, and get themes and real quotes back.",
+      "version": "1.0.0+claude.2f51dba8",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "usercall",
+        "research",
+        "product",
+        "mcp"
+      ]
+    },
+    {
+      "name": "twelfth",
+      "source": "./third_party/twelfth",
+      "description": "Ask about the products, suppliers, sales, inventory, pricing, projects and actions you are allowed to see in your Twelfth workspace.",
+      "version": "1.0.0+claude.98ffe419",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "twelfth",
+        "retail",
+        "analytics",
+        "mcp"
+      ]
+    },
+    {
+      "name": "fyn",
+      "source": "./third_party/fyn",
+      "description": "Read-only personal finance for AI agents: budgets, receipts, net worth, and bills.",
+      "version": "1.0.0+claude.4ecaf802",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "fyn",
+        "finance",
+        "productivity",
+        "mcp"
+      ]
+    },
+    {
+      "name": "sitewarming",
+      "source": "./third_party/sitewarming",
+      "description": "Manage your SiteWarming domain portfolio in plain language: domain reports, warming status, guided launches, tracked domains, and DNS setup.",
+      "version": "1.0.0+claude.832cf9d6",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "sitewarming",
+        "domains",
+        "websites",
+        "mcp"
+      ]
+    },
+    {
+      "name": "veriacta",
+      "source": "./third_party/veriacta",
+      "description": "Get the official text of EU and national law, read from each government's own source, quoted in full with its citation.",
+      "version": "1.0.0+claude.9de353be",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "veriacta",
+        "legal",
+        "compliance",
+        "mcp"
+      ]
+    },
+    {
+      "name": "spiderlook",
+      "source": "./third_party/spiderlook",
+      "description": "Research rivals using your Spiderlook projects, stored posts, ads, website evidence, metrics, signals, and sales battlecards.",
+      "version": "1.0.0+claude.906a60b8",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "spiderlook",
+        "research",
+        "sales",
+        "mcp"
+      ]
+    },
+    {
+      "name": "lufthaven",
+      "source": "./third_party/lufthaven",
+      "description": "Live flight status, airport security wait times, Starlink Wi-Fi checks, and Google Flights fare search.",
+      "version": "1.0.0+claude.003df056",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "lufthaven",
+        "travel",
+        "flights",
+        "mcp"
+      ]
+    },
+    {
+      "name": "planewx",
+      "source": "./third_party/planewx",
+      "description": "Weather decision support for general aviation pilots: WX Scores and briefings for your flights, scored against your own aircraft and personal minimums.",
+      "version": "1.0.0+claude.ad72dbf8",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "planewx",
+        "aviation",
+        "weather",
+        "mcp"
+      ]
+    },
+    {
+      "name": "repslog",
+      "source": "./third_party/repslog",
+      "description": "Log and review work hours for Real Estate Professional Status (REPS) and short-term rental material participation.",
+      "version": "1.0.0+claude.27a0903e",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "repslog",
+        "real-estate",
+        "productivity",
+        "mcp"
+      ]
+    },
+    {
+      "name": "publora",
+      "source": "./third_party/publora",
+      "description": "Draft, schedule and publish social media posts on LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram.",
+      "version": "1.0.0+claude.91e6591a",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "publora",
+        "social-media",
+        "marketing",
+        "mcp"
+      ]
+    },
+    {
+      "name": "fitnito",
+      "source": "./third_party/fitnito",
+      "description": "Gym software for independent gyms and studios. Run your schedule, members and bookings from chat.",
+      "version": "1.0.0+claude.5fad4dd2",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "fitnito",
+        "fitness",
+        "scheduling",
+        "mcp"
+      ]
+    },
+    {
+      "name": "juicer",
+      "source": "./third_party/juicer",
+      "description": "Find social posts across networks, create and moderate social feeds, read feed analytics, and schedule posts on your connected channels.",
+      "version": "1.0.0+claude.f519a5c1",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "juicer",
+        "social-media",
+        "marketing",
+        "mcp"
+      ]
+    },
+    {
+      "name": "masonry",
+      "source": "./third_party/masonry",
+      "description": "Make AI videos in your own Masonry workspace: short reels, UGC-style product ads, captioned shorts, voiceovers and music, plus images.",
+      "version": "1.0.0+claude.e6439d57",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "masonry",
+        "video",
+        "creative",
+        "mcp"
+      ]
+    },
+    {
+      "name": "instafill",
+      "source": "./third_party/instafill",
+      "description": "Fill any PDF form from your files, saved profiles, or a few lines of text, search your form library, and download the finished document.",
+      "version": "1.0.0+claude.db84d215",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "instafill",
+        "documents",
+        "productivity",
+        "mcp"
+      ]
+    },
+    {
+      "name": "perigon",
+      "source": "./third_party/perigon",
+      "description": "Search, monitor, and analyze the world's news in real time.",
+      "version": "1.0.0+claude.52e5d404",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "perigon",
+        "news",
+        "research",
+        "mcp"
+      ]
+    },
+    {
+      "name": "leanscaper",
+      "source": "./third_party/leanscaper",
+      "description": "Ask about your huddles, LeanBoards, LeanDocs, customers, and jobs in LeanScaper, and create, update, or move cards.",
+      "version": "1.0.0+claude.db082f43",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "leanscaper",
+        "operations",
+        "productivity",
+        "mcp"
+      ]
+    },
+    {
+      "name": "17track",
+      "source": "./third_party/17track",
+      "description": "Track a package by number and see its latest carrier scan, including the time and location when available.",
+      "version": "1.0.0+claude.01090733",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "17track",
+        "logistics",
+        "tracking",
+        "mcp"
+      ]
+    },
+    {
+      "name": "receiptor-ai",
+      "source": "./third_party/receiptor-ai",
+      "description": "Get your receipts and invoices ready for your accountant.",
+      "version": "1.0.0+claude.a1b5d5be",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "receiptor-ai",
+        "finance",
+        "accounting",
+        "mcp"
+      ]
+    },
+    {
+      "name": "ppc-io",
+      "source": "./third_party/ppc-io",
+      "description": "Postclick audits the landing page your ads send people to and tells you what to change on it.",
+      "version": "1.0.0+claude.bc519f31",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "ppc-io",
+        "marketing",
+        "ads",
+        "mcp"
+      ]
+    },
+    {
+      "name": "tripsy",
+      "source": "./third_party/tripsy",
+      "description": "Tripsy connects AI assistants to your travel plans.",
+      "version": "1.0.0+claude.7ac9f54b",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "tripsy",
+        "travel",
+        "productivity",
+        "mcp"
+      ]
+    },
+    {
+      "name": "proofsource",
+      "source": "./third_party/proofsource",
+      "description": "Proofsource shows how AI answer engines (ChatGPT, Claude, Perplexity, Google AI Overviews and more) answer your buyers' questions: whether they name your brand, which competitors they recommend instead, which sources they cite, and whether the fixes you ship move those numbers.",
+      "version": "1.0.0+claude.af804c11",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "proofsource",
+        "marketing",
+        "seo",
+        "mcp"
+      ]
+    },
+    {
+      "name": "sleek",
+      "source": "./third_party/sleek",
+      "description": "Sleek designs real, editable mobile app screens from a plain-language brief.",
+      "version": "1.0.0+claude.98e25e2a",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "sleek",
+        "design",
+        "mobile",
+        "mcp"
+      ]
+    },
+    {
+      "name": "gloriads",
+      "source": "./third_party/gloriads",
+      "description": "Ask Grok about your Amazon Ads: spend, sales, ACOS, campaigns, keywords, search terms and rules across every marketplace.",
+      "version": "1.0.0+claude.549d07aa",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "gloriads",
+        "marketing",
+        "advertising",
+        "mcp"
+      ]
+    },
+    {
+      "name": "jet",
+      "source": "./third_party/jet",
+      "description": "JET city mobility: ask how to get from A to B and get a door-to-door route with a JET shared e-scooter on a live map, with time and price.",
+      "version": "1.0.0+claude.d1e07bfa",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "jet",
+        "mobility",
+        "travel",
+        "mcp"
+      ]
+    },
+    {
+      "name": "trendwidget",
+      "source": "./third_party/trendwidget",
+      "description": "Live trending searches for Korea, the US and Japan, refreshed about every 10 minutes, with a short summary of why each keyword is trending, related news and breaking headlines.",
+      "version": "1.0.0+claude.5f2553ed",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "trendwidget",
+        "trends",
+        "news",
+        "mcp"
+      ]
+    },
+    {
+      "name": "connecteam",
+      "source": "./third_party/connecteam",
+      "description": "Connecteam is the employee management app built for deskless teams. More than 100,000 businesses of all sizes worldwide use it to schedule shifts, track hours, communicate with employees, and much more, all in one app.\n\nConnect your account and ask Grok about your team in your own words. See who's off next week, get a breakdown of hours by employee, or find out who clocked out today without submitting their daily checklist. Grok can combine several reads in one answer.\n\nOnly Connecteam account owners can connect the plugin. It's read-only and can't create, change, or delete anything in Connecteam. It uses your existing Connecteam permissions, so it can only access information you already see.\n\nSign in with your Connecteam account and approve access. You can disconnect at any time.",
+      "version": "1.0.1+claude.86a73da6",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "connecteam",
+        "hr",
+        "operations",
+        "mcp"
+      ]
+    },
+    {
+      "name": "ordalie",
+      "source": "./third_party/ordalie",
+      "description": "Free global legal-entity, person, IP and real-estate KYC/KYB intelligence across 28 national company registries (24 instant-search + 4 on-demand) and global GLEIF LEI (200+ countries), 8 global sanctions and cross-debarment lists (including World Bank & Canada SEMA), EU ESMA financial licenses and sanctions, US SEC EDGAR/Form D/FDA recalls, EU TED & FR BOAMP procurement, official PEPs and ICIJ Offshore Leaks.",
+      "version": "1.0.0+claude.07ae2b28",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "ordalie",
+        "kyc",
+        "legal",
+        "mcp"
+      ]
+    },
+    {
+      "name": "checkmyads",
+      "source": "./third_party/checkmyads",
+      "description": "Audit Google Ads accounts, find wasted spend and make changes from chat.",
+      "version": "1.0.0+claude.3dae0c67",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "checkmyads",
+        "marketing",
+        "advertising",
+        "mcp"
+      ]
+    },
+    {
+      "name": "hexby",
+      "source": "./third_party/hexby",
+      "description": "Describe an app, page, or component, and Hexby turns your ideas into interactive designs you can explore and refine.",
+      "version": "1.0.0+claude.74dcd5be",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "hexby",
+        "design",
+        "productivity",
+        "mcp"
+      ]
+    },
+    {
+      "name": "dotsy",
+      "source": "./third_party/dotsy",
+      "description": "Build and publish websites from chat.",
+      "version": "1.0.0+claude.f7867891",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "dotsy",
+        "design",
+        "productivity",
+        "mcp"
+      ]
+    },
+    {
+      "name": "leapio",
+      "source": "./third_party/leapio",
+      "description": "Go-to-market analytics that drive revenue and action, not just insights.",
+      "version": "1.0.0+claude.b43c80d9",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "leapio",
+        "analytics",
+        "sales",
+        "mcp"
+      ]
+    },
+    {
+      "name": "humetric",
+      "source": "./third_party/humetric",
+      "description": "HuMetric connects opted-in professionals with recruiters, starting with semiconductor and tech talent in Taiwan.",
+      "version": "1.0.0+claude.eda8fc9c",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "humetric",
+        "hr",
+        "recruiting",
+        "mcp"
+      ]
+    },
+    {
+      "name": "simpledock",
+      "source": "./third_party/simpledock",
+      "description": "SimpleDock is dock appointment scheduling for warehouses, distribution centers, and 3PLs.",
+      "version": "1.0.0+claude.a4fdacc1",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "simpledock",
+        "logistics",
+        "scheduling",
+        "mcp"
+      ]
+    },
+    {
+      "name": "eclincher",
+      "source": "./third_party/eclincher",
+      "description": "Eclincher connects Grok to your full social media stack: publishing, unified inbox, and analytics across all major networks, including Facebook, Instagram, LinkedIn, X, and YouTube.",
+      "version": "1.0.0+claude.d727df0f",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "eclincher",
+        "marketing",
+        "social-media",
+        "mcp"
+      ]
+    },
+    {
+      "name": "minds",
+      "source": "./third_party/minds",
+      "description": "Build synthetic Audiences and run Studies for concept testing, message testing, and segment comparison with Minds.",
+      "version": "1.0.0+claude.037dc745",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "minds",
+        "research",
+        "marketing",
+        "mcp"
+      ]
+    },
+    {
+      "name": "aiapply",
+      "source": "./third_party/aiapply",
+      "description": "Job search with AiApply: find jobs, review matches, track applications, and set up Auto Apply from chat.",
+      "version": "1.0.0+claude.5efa7741",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "aiapply",
+        "careers",
+        "productivity",
+        "mcp"
+      ]
+    },
+    {
+      "name": "snippet",
+      "source": "./third_party/snippet",
+      "description": "Snippet helps creators review brand deals, sponsorship rates, and brand email through their connected Snippet account.",
+      "version": "1.0.0+claude.55023f65",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "snippet",
+        "creators",
+        "marketing",
+        "mcp"
+      ]
+    },
+    {
+      "name": "oneup",
+      "source": "./third_party/oneup",
+      "description": "OneUp is a social media scheduling tool.",
+      "version": "1.0.0+claude.e6e04157",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "oneup",
+        "social",
+        "marketing",
+        "mcp"
+      ]
+    },
+    {
+      "name": "helpdesky",
+      "source": "./third_party/helpdesky",
+      "description": "A helpdesk app for customer support and software documentation for apps and sites.",
+      "version": "1.0.0+claude.784deb99",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "helpdesky",
+        "support",
+        "productivity",
+        "mcp"
+      ]
+    },
+    {
+      "name": "revensi",
+      "source": "./third_party/revensi",
+      "description": "Build your next AI agent from a blueprint.",
+      "version": "1.0.0+claude.57f8032c",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "revensi",
+        "ai",
+        "workflows",
+        "mcp"
+      ]
+    },
+    {
+      "name": "agentmash",
+      "source": "./third_party/agentmash",
+      "description": "AgentMash lets a person search the posts they saved on X, LinkedIn, Instagram, Reddit, YouTube, and Facebook.",
+      "version": "1.0.0+claude.0d1af16f",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "agentmash",
+        "productivity",
+        "social",
+        "mcp"
+      ]
+    },
+    {
+      "name": "memoket",
+      "source": "./third_party/memoket",
+      "description": "Memoket is an AI voice recorder and companion app that turns meetings and conversations into transcripts, summaries, briefs, and action items.",
+      "version": "1.0.0+claude.c9fd5962",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "memoket",
+        "meetings",
+        "productivity",
+        "mcp"
+      ]
+    },
+    {
+      "name": "daydream",
+      "source": "./third_party/daydream",
+      "description": "Describe a song and Daydream makes it: an original instrumental, up to two minutes, in the genre, mood, tempo and key you ask for, or a seamless loop for a game level.",
+      "version": "1.0.0+claude.aec8e337",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "daydream",
+        "music",
+        "media",
+        "mcp"
+      ]
+    },
+    {
+      "name": "section-store",
+      "source": "./third_party/section-store",
+      "description": "Build Shopify bundles and cart drawers in Section Store from chat.",
+      "version": "1.0.0+claude.4339e94a",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "section-store",
+        "ecommerce",
+        "shopify",
+        "mcp"
+      ]
+    },
+    {
+      "name": "morel",
+      "source": "./third_party/morel",
+      "description": "Morel is a social food app (morel.app).",
+      "version": "1.0.0+claude.47f6e0bb",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "morel",
+        "food",
+        "social",
+        "mcp"
+      ]
+    },
+    {
+      "name": "nonito",
+      "source": "./third_party/nonito",
+      "description": "Nonito is a customer engagement platform for e-commerce brands (WhatsApp, SMS and email).",
+      "version": "1.0.0+claude.de5881e3",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "nonito",
+        "marketing",
+        "ecommerce",
+        "mcp"
+      ]
+    },
+    {
+      "name": "noticed",
+      "source": "./third_party/noticed",
+      "description": "noticed brings together who you know, your relationship history, and who on your team can make an introduction.",
+      "version": "1.0.0+claude.c5fcd4e4",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "noticed",
+        "crm",
+        "productivity",
+        "mcp"
+      ]
+    },
+    {
+      "name": "versatly",
+      "source": "./third_party/versatly",
+      "description": "Trustline Sign is e-signature for AI agents and people.",
+      "version": "1.0.0+claude.e4c6f5d3",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "versatly",
+        "legal",
+        "productivity",
+        "mcp"
+      ]
+    },
+    {
+      "name": "sota2",
+      "source": "./third_party/sota2",
+      "description": "Find and compare AI solutions by industry and task.",
+      "version": "1.0.0+claude.a7c37200",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "sota2",
+        "research",
+        "mcp"
+      ]
+    },
+    {
+      "name": "asinrating",
+      "source": "./third_party/asinrating",
+      "description": "ASINRating is a read-only MCP connector that gives AI agents structured Amazon shopping intelligence: Top-100 BSR rankings, product profiles, price and price-change history, category briefs, and side-by-side comparisons across core subcategories.",
+      "version": "1.0.0+claude.0cdcae6d",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "asinrating",
+        "shopping",
+        "mcp"
+      ]
+    },
+    {
+      "name": "grocerypulse",
+      "source": "./third_party/grocerypulse",
+      "description": "Compares a grocery list across Canadian chains in 16 cities (all 10 provincial capitals), with dated prices, coverage and links to each store's own product pages.",
+      "version": "1.0.0+claude.d470e42e",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "grocerypulse",
+        "shopping",
+        "mcp"
+      ]
+    },
+    {
+      "name": "salsmart",
+      "source": "./third_party/salsmart",
+      "description": "Search Israeli supermarket prices by Hebrew or English name, manufacturer or exact barcode.",
+      "version": "1.0.0+claude.dd74bf00",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "salsmart",
+        "shopping",
+        "mcp"
+      ]
+    },
+    {
+      "name": "podtyper",
+      "source": "./third_party/podtyper",
+      "description": "Turn a Spotify, Apple Podcasts, YouTube, or direct audio link into a transcript. Podtyper labels who spoke when and infers speaker names. Track progress, search transcripts and read timestamped excerpts and saved insights.",
+      "version": "1.0.0+claude.7c605345",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "podtyper",
+        "podcast",
+        "transcription",
+        "mcp"
+      ]
+    },
+    {
+      "name": "runneth",
+      "source": "./third_party/runneth",
+      "description": "Runneth is Motion's creative strategy teammate. Connect it and your assistant hands off any question that depends on your brand's ads, so you get answers from your real results instead of general advice.",
+      "version": "1.0.0+claude.cef24dd6",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "runneth",
+        "marketing",
+        "advertising",
+        "mcp"
+      ]
+    },
+    {
+      "name": "polymarket",
+      "source": "./third_party/polymarket",
+      "description": "Live Polymarket data in your agent: search markets and events, check current odds, order books, price history, trades, top holders, leaderboards and comments. Read-only, no account needed, and it never places trades.",
+      "version": "1.0.0+claude.d32ce07f",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "polymarket",
+        "data",
+        "markets",
+        "mcp"
+      ]
+    },
+    {
+      "name": "snaplii",
+      "source": "./third_party/snaplii",
+      "description": "Pay and save with Snaplii, a pre-funded account with user-controlled permissions and spending limits. Authorize AI spending without sharing your credit card and save an extra 5-10% through gift cards from 500+ brands in Canada and the US.",
+      "version": "1.0.0+claude.75f6f272",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "snaplii",
+        "payments",
+        "finance",
+        "mcp"
+      ]
+    },
+    {
+      "name": "agentline",
+      "source": "./third_party/agentline",
+      "description": "AgentLine gives your AI agent a real phone number. From Grok Bot or Cursor, the agent can create voice agents with custom prompts and voices, buy and release numbers, place outbound calls, answer inbound calls automatically, read transcripts and inbound SMS, and receive call events by webhook or polling. Docs: https://docs.agentline.cloud",
+      "version": "1.0.0+claude.c30c1120",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "agentline",
+        "communication",
+        "voice",
+        "mcp"
+      ]
+    },
+    {
+      "name": "askedith",
+      "source": "./third_party/askedith",
+      "description": "AskEdith helps families find care for an aging parent. Tell it a city and what you need, and it shows nearby assisted living, memory care, nursing homes, home care agencies, rehab after a hospital stay, elder law attorneys, hospice and other senior care services. Each result has ratings, an address, a phone number and a website. It covers more than 1 million providers across the US, is free, and needs no sign-up.",
+      "version": "1.0.0+claude.e0aa04cb",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "askedith",
+        "senior-care",
+        "search",
         "mcp"
       ]
     }

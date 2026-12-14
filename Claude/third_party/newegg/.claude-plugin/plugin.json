@@ -1,8 +1,8 @@
 {
   "name": "newegg",
   "displayName": "Newegg",
-  "version": "1.0.0+claude.d51868e6",
-  "description": "Browse Newegg deals on computer hardware and electronics, with item names, images, and prices.",
+  "version": "1.0.0+claude.fd189b42",
+  "description": "Search Newegg products and deals on computer hardware and electronics, compare prices and ratings, and read product details before buying on newegg.com.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,11 +12,13 @@
   "license": "MIT",
   "keywords": [
     "newegg",
-    "deals",
     "shopping",
+    "products",
+    "deals",
     "computer hardware",
     "electronics",
     "pc parts",
+    "prices",
     "mcp"
   ],
   "icon": "./assets/logo.png"

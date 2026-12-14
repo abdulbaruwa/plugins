@@ -1,0 +1,24 @@
+{
+  "name": "twelfth",
+  "displayName": "Twelfth",
+  "version": "1.0.0+claude.98ffe419",
+  "description": "Ask about the products, suppliers, sales, inventory, pricing, projects and actions you are allowed to see in your Twelfth workspace.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://twelfth.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "twelfth",
+    "retail",
+    "products",
+    "suppliers",
+    "sales",
+    "inventory",
+    "pricing",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

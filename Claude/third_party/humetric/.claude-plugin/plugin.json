@@ -1,0 +1,23 @@
+{
+  "name": "humetric",
+  "displayName": "HuMetric",
+  "version": "1.0.0+claude.eda8fc9c",
+  "description": "HuMetric connects opted-in professionals with recruiters, starting with semiconductor and tech talent in Taiwan.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://humetric.net",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "humetric",
+    "recruiting",
+    "talent",
+    "profiles",
+    "semiconductor",
+    "taiwan",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

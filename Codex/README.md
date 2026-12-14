@@ -1,8 +1,8 @@
 # Codex plugin port
 
-A standalone Codex marketplace adapted from this repository's 243 Cursor plugin entries. Packages and tooling live under `Codex/`, with validation in `.github/workflows/codex-ci.yml`. The original plugin folders retain the upstream implementation.
+A standalone Codex marketplace adapted from this repository's 331 Cursor plugin entries. Packages and tooling live under `Codex/`, with validation in `.github/workflows/codex-ci.yml`. The original plugin folders retain the upstream implementation.
 
-The port exposes **214 packages**: 17 adapted workflow plugins, 160 provider MCP bundles, and 37 setup workflows requiring provider qualification. 29 host-specific or unimplemented entries are excluded. Read the [full compatibility review](COMPATIBILITY.md) before assuming feature parity or a connected service.
+The port exposes **300 packages**: 17 adapted workflow plugins, 240 provider MCP bundles, and 43 qualification/setup workflows. 31 host-specific or unimplemented entries are excluded. Read the [full compatibility review](COMPATIBILITY.md) before assuming feature parity or a connected service.
 
 This is a community port. Original author metadata and each plugin's MIT license are preserved. It is not an official Cursor or OpenAI release.
 
@@ -62,4 +62,4 @@ When updating a port, compare it with the named source version, preserve attribu
 
 See [Keeping the Codex port current](UPDATING.md) for the fork/remotes, read-only source-diff checker, reconciliation checkpoints, and Codex CI workflow.
 
-The 7 December catalog retires Jobber and Salesforce Headless 360 and changes Xero to remote, read-only, native qualification. See [migration notes](../PORT-MIGRATIONS.md); this repository update does not uninstall existing packages or change saved client configuration.
+The 14 December catalog adds qualified provider packages, preserves ProSocial's skill without an enabled connection, updates BILL/LMTY production endpoints and X media scopes, and refreshes versionless capability changes. See [migration notes](../PORT-MIGRATIONS.md), including prior retirements; this repository update does not uninstall existing packages or change saved client configuration. Every merge remains manual.

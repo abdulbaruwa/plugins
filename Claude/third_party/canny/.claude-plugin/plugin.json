@@ -1,8 +1,8 @@
 {
   "name": "canny",
   "displayName": "Canny",
-  "version": "1.0.0+claude.40d7bc85",
-  "description": "See what customers ask for in Canny, what each request is worth, and what to build next.",
+  "version": "1.0.0+claude.7ccf9bf0",
+  "description": "Search, create, and organize ideas and insights, see the revenue behind each request, manage companies, users, and the public portal, and write changelog entries in Canny.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,7 +14,12 @@
     "canny",
     "customer feedback",
     "feature requests",
+    "ideas",
+    "insights",
+    "opportunities",
     "roadmap",
+    "changelog",
+    "feedback portal",
     "product management",
     "mcp"
   ],

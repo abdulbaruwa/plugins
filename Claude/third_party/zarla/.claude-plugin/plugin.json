@@ -1,8 +1,8 @@
 {
   "name": "zarla",
   "displayName": "Zarla",
-  "version": "1.0.0+claude.c92b88ec",
-  "description": "Build, edit, and publish websites hosted by Zarla.",
+  "version": "1.0.0+claude.cb42adb9",
+  "description": "Build, edit, design, preview, and publish websites hosted by Zarla, from page blocks and SEO to logos and photos.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,6 +14,9 @@
     "zarla",
     "website builder",
     "websites",
+    "web design",
+    "landing pages",
+    "seo",
     "hosting",
     "small business",
     "mcp"

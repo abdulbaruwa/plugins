@@ -1,6 +1,6 @@
 {
   "name": "canny",
-  "description": "See what customers ask for in Canny, what each request is worth, and what to build next.",
+  "description": "Search, create, and organize ideas and insights, see the revenue behind each request, manage companies, users, and the public portal, and write changelog entries in Canny.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,17 +12,22 @@
     "canny",
     "customer feedback",
     "feature requests",
+    "ideas",
+    "insights",
+    "opportunities",
     "roadmap",
+    "changelog",
+    "feedback portal",
     "product management",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Canny",
-        "shortDescription": "See what customers ask for in Canny, what each request is worth, and what to build next.",
+        "shortDescription": "Search, create, and organize ideas and insights, see the revenue behind each request, manage companies, users, and the public portal, and wr",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.svg"

@@ -1,0 +1,23 @@
+{
+  "name": "pylon",
+  "displayName": "Pylon",
+  "version": "1.0.0+claude.d32538c8",
+  "description": "Work with issues, accounts, contacts, knowledge base articles, and tasks in Pylon.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "pylon",
+    "mcp",
+    "support",
+    "customer-support",
+    "issues",
+    "accounts",
+    "knowledge-base"
+  ],
+  "icon": "./assets/logo.png"
+}

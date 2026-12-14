@@ -1,8 +1,8 @@
 {
   "name": "binance",
   "displayName": "Binance",
-  "version": "1.0.0+claude.12f58ad2",
-  "description": "Read live Binance market data, such as futures price tickers.",
+  "version": "1.0.0+claude.7c63e126",
+  "description": "Read live Binance market data with no sign-in, including USDⓈ-M futures prices, price tickers, order books, candlesticks, and funding rates.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -17,6 +17,10 @@
     "market data",
     "futures",
     "prices",
+    "tickers",
+    "order book",
+    "candlesticks",
+    "funding rates",
     "bitcoin",
     "mcp"
   ],
