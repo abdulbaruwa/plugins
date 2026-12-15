@@ -1,7 +1,7 @@
 {
   "name": "advisor",
   "displayName": "Advisor",
-  "version": "1.0.0+antigravity.daffb5c2",
+  "version": "1.0.0+antigravity.a777fb30",
   "description": "Consult a stronger model at key checkpoints: before major decisions, when stuck on an error, and before declaring a task done. The advisor gets a full briefing plus the conversation transcript, returns guidance, and the main model keeps doing the work.",
   "logo": "assets/avatar.png",
   "author": {

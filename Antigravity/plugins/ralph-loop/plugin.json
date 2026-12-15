@@ -1,7 +1,7 @@
 {
   "name": "ralph-loop",
   "displayName": "Ralph Loop",
-  "version": "1.0.0+antigravity.6d18c14b",
+  "version": "1.0.0+antigravity.1a1085f2",
   "description": "Continuous self-referential AI loops for iterative development, implementing the Ralph Wiggum technique. Run the agent in a while-true loop with the same prompt until task completion.",
   "logo": "assets/avatar.png",
   "author": {

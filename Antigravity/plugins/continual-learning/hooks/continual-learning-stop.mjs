@@ -91,7 +91,11 @@ async function main() {
   }
 
   const projectDir =
-    (Array.isArray(input.workspacePaths) && input.workspacePaths[0]) || input.cwd || process.cwd();
+    (Array.isArray(input.workspacePaths) && input.workspacePaths[0]) || input.cwd || "";
+  if (!projectDir || (process.env.PLUGIN_ROOT && path.resolve(projectDir) === path.resolve(process.env.PLUGIN_ROOT))) {
+    console.log("{}");
+    return;
+  }
   const dataDir = process.env.PLUGIN_DATA;
   const statePath = dataDir
     ? path.resolve(dataDir, "state", `${projectDir.replace(/[^A-Za-z0-9]/g, "-")}.json`)

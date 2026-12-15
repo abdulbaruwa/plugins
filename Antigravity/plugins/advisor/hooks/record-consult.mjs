@@ -11,6 +11,7 @@ async function main() {
   if (input.error) return;
 
   const paths = advisorPaths(input);
+  if (!paths) return;
   const state = loadState(paths.stateFile);
   if (!state) return;
   if (!bindConversation(input, paths, state)) return;

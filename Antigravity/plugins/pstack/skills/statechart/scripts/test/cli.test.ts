@@ -164,7 +164,9 @@ const launcherTools = () => {
 };
 
 const linkedLauncher = () => {
-  const links = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-links-"));
+  // Relative targets must be computed from the physical directory: macOS's
+  // /var alias adds a /private component during symlink resolution.
+  const links = fs.mkdtempSync(path.join(fs.realpathSync(os.tmpdir()), "statechart-links-"));
   const [first, second] = [path.join(links, "a"), path.join(links, "b")];
   fs.mkdirSync(first);
   fs.mkdirSync(second);

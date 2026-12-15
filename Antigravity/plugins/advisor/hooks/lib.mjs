@@ -15,11 +15,15 @@ export async function readHookInput() {
 }
 
 export function resolveWorkspace(input) {
-  return (Array.isArray(input.workspacePaths) && input.workspacePaths[0]) || input.cwd || process.cwd();
+  const dir = (Array.isArray(input.workspacePaths) && input.workspacePaths[0]) || input.cwd || "";
+  if (!dir) return null;
+  if (process.env.PLUGIN_ROOT && path.resolve(dir) === path.resolve(process.env.PLUGIN_ROOT)) return null;
+  return dir;
 }
 
 export function advisorPaths(input) {
   const root = resolveWorkspace(input);
+  if (!root) return null;
   const dir = path.join(root, ".agents", "advisor");
   return {
     root,

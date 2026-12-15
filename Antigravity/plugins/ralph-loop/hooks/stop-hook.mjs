@@ -78,7 +78,10 @@ function cleanup(stateFile, doneFlag) {
 async function main() {
   const input = await readStdin();
   const projectDir =
-    (Array.isArray(input.workspacePaths) && input.workspacePaths[0]) || input.cwd || process.cwd();
+    (Array.isArray(input.workspacePaths) && input.workspacePaths[0]) || input.cwd || "";
+  if (!projectDir || (process.env.PLUGIN_ROOT && path.resolve(projectDir) === path.resolve(process.env.PLUGIN_ROOT))) {
+    return console.log("{}");
+  }
   const ralphDir = path.join(projectDir, ".agents", "ralph");
   const stateFile = path.join(ralphDir, "scratchpad.md");
   const doneFlag = path.join(ralphDir, "done");

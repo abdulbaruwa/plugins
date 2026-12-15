@@ -8,6 +8,7 @@ import { advisorPaths, bindConversation, lastAssistantText, loadState, readHookI
 async function main() {
   const input = await readHookInput();
   const paths = advisorPaths(input);
+  if (!paths) return console.log("{}");
   const state = loadState(paths.stateFile);
   if (!state) return console.log("{}");
   if (!bindConversation(input, paths, state)) return console.log("{}");

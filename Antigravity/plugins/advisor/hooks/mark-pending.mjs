@@ -8,6 +8,7 @@ import { advisorPaths, bindConversation, loadState, readHookInput } from "./lib.
 async function main() {
   const input = await readHookInput();
   const paths = advisorPaths(input);
+  if (!paths) return;
   const state = loadState(paths.stateFile);
   if (!state) return;
   if (!bindConversation(input, paths, state)) return;
