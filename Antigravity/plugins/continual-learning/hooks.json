@@ -1,0 +1,11 @@
+{
+  "continual-learning": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./hooks/continual-learning-stop.mjs",
+        "timeout": 10
+      }
+    ]
+  }
+}

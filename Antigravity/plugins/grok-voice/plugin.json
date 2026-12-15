@@ -1,0 +1,12 @@
+{
+  "name": "grok-voice",
+  "displayName": "Grok Voice",
+  "version": "0.1.0+antigravity.3039a12e",
+  "description": "Add Grok voice to an app: realtime speech-to-speech, speech-to-text dictation, text-to-speech read-aloud, and a log-driven fix loop for voice sessions.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Eric Zakariasson"
+  },
+  "homepage": "https://github.com/cursor/plugins/tree/main/grok-voice",
+  "repository": "https://github.com/cursor/plugins"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "create-plugin",
+  "displayName": "Create Plugin",
+  "version": "1.0.0+antigravity.55c14374",
+  "description": "Scaffold and validate new agent plugins. Handles directory setup, manifest generation, and pre-submission quality checks for the marketplace.",
+  "logo": "assets/avatar.png",
+  "author": {
+    "name": "Cursor"
+  },
+  "homepage": "https://github.com/cursor/plugins",
+  "repository": "https://github.com/cursor/plugins"
+}
