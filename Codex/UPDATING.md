@@ -70,4 +70,6 @@ Commit the adaptations, provenance, and validation together, push explicitly to 
 
 The workflow uses full Git history, read-only permissions, pinned actions, and no provider credentials. It does not merge upstream, regenerate packages, install plugins, or authenticate services.
 
+The inherited `auto-merge-new-plugins.yml` workflow is restricted to the original `cursor/plugins` repository. Preserve that repository guard during upstream merges: it must never merge or activate automatic merging in this maintained fork, including through manual dispatch. All port updates remain subject to manual merging.
+
 Claude has a separate [update guide](../Claude/UPDATING.md) and `Claude CI` workflow. The weekly automation reconciles both ports: check Claude's generated output and override locks even when the Codex report is clean, then run both regression suites and strict package validation. Adaptations live in Claude's configuration and overrides; regenerate its packages after review. The automation only prepares PRs; all merging remains manual.

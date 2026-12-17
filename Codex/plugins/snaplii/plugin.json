@@ -1,0 +1,32 @@
+{
+  "name": "snaplii",
+  "description": "Pay and save with Snaplii, a pre-funded account with user-controlled permissions and spending limits. Authorize AI spending without sharing your credit card and save an extra 5-10% through gift cards from 500+ brands in Canada and the US.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.snaplii.com/a2m/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "snaplii",
+    "payments",
+    "gift-cards",
+    "cashback",
+    "wallet",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Snaplii",
+        "shortDescription": "Pay and save with Snaplii, a pre-funded account with user-controlled permissions and spending limits. Authorize AI spending without sharing ",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "salsmart",
+  "displayName": "Salsmart",
+  "version": "1.0.0+claude.dd74bf00",
+  "description": "Search Israeli supermarket prices by Hebrew or English name, manufacturer or exact barcode.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://salsmart.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "salsmart",
+    "groceries",
+    "supermarket-prices",
+    "israel",
+    "shopping",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

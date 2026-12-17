@@ -1,13 +1,13 @@
 {
   "name": "stack-overflow",
   "displayName": "Stack Overflow",
-  "version": "1.0.0+claude.39ab9462",
-  "description": "Search trusted answers and knowledge from your company's Stack Overflow Internal site.",
+  "version": "1.0.0+claude.65328cb5",
+  "description": "Search your company's Stack Overflow Internal knowledge base and read the full answers, with links back to each source.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
   },
-  "homepage": "https://stackoverflow.co/internal/",
+  "homepage": "https://support.stackinternal.com/support/solutions/articles/22000295773-mcp-server-overview",
   "repository": "https://github.com/cursor/plugins",
   "license": "MIT",
   "keywords": [
@@ -15,6 +15,8 @@
     "stack internal",
     "knowledge base",
     "q&a",
+    "internal docs",
+    "search",
     "developer knowledge",
     "mcp"
   ],

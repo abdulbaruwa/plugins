@@ -61,6 +61,16 @@ class ClaudeStatechartTests(unittest.TestCase):
                                      original.stat().st_mode & 0o111, str(target))
 
 
+class ManualSkillPackageTests(unittest.TestCase):
+    def test_prosocial_keeps_its_skill_without_an_unqualified_connection(self):
+        for prefix in ("Codex/plugins", "Claude/third_party"):
+            with self.subTest(port=prefix):
+                package = ROOT / prefix / "prosocial"
+                self.assertTrue((package / "skills/personalize-with-prosocial/SKILL.md").is_file())
+                self.assertFalse((package / "mcp.json").exists())
+                self.assertFalse((package / ".mcp.json").exists())
+
+
 class ClaudeOverrideTests(unittest.TestCase):
     def test_versionless_source_change_behind_renderer_override_is_rejected(self):
         # A source fix must not be hidden merely because the generated file is

@@ -1,0 +1,32 @@
+{
+  "name": "memoket",
+  "description": "Memoket is an AI voice recorder and companion app that turns meetings and conversations into transcripts, summaries, briefs, and action items.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://memoket.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "memoket",
+    "voice-recorder",
+    "meetings",
+    "transcripts",
+    "summaries",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Memoket",
+        "shortDescription": "Memoket is an AI voice recorder and companion app that turns meetings and conversations into transcripts, summaries, briefs, and action item",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

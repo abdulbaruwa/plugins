@@ -1,0 +1,22 @@
+{
+  "name": "sleek",
+  "displayName": "Sleek",
+  "version": "1.0.0+claude.98e25e2a",
+  "description": "Sleek designs real, editable mobile app screens from a plain-language brief.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://sleek.design",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "sleek",
+    "mobile-app",
+    "design",
+    "screens",
+    "ui",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

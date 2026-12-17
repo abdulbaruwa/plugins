@@ -1,8 +1,8 @@
 {
   "name": "redirhub",
   "displayName": "RedirHub",
-  "version": "1.0.0+claude.e74b97ea",
-  "description": "Set up domain redirects, branded short links, and dynamic QR codes, and fix domain DNS with RedirHub.",
+  "version": "1.0.0+claude.16c2c781",
+  "description": "Create redirects, branded short links, QR codes, and site migrations, connect domains and check DNS, and read click stats and access logs with RedirHub.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -16,7 +16,10 @@
     "301",
     "short links",
     "qr codes",
+    "website migration",
+    "domains",
     "dns",
+    "link analytics",
     "mcp"
   ],
   "icon": "./assets/logo.svg"

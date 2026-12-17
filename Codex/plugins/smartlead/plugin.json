@@ -1,0 +1,36 @@
+{
+  "name": "smartlead",
+  "description": "Manage Smartlead cold email campaigns, leads, mailboxes, inbox replies, and analytics.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://api.smartlead.ai/mcp/overview",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "smartlead",
+    "cold email",
+    "outreach",
+    "campaigns",
+    "leads",
+    "mailboxes",
+    "warmup",
+    "deliverability",
+    "sales",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Smartlead",
+        "shortDescription": "Manage Smartlead cold email campaigns, leads, mailboxes, inbox replies, and analytics.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

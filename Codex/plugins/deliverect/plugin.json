@@ -1,6 +1,6 @@
 {
   "name": "deliverect",
-  "description": "Ask about your restaurant's sales, orders, menus, and opening hours across locations and channels in Deliverect.",
+  "description": "Read orders, sales and billing reports, stores and opening hours, menus and schedules, and operational issues such as paused channels and failed orders in Deliverect.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,18 +12,22 @@
     "deliverect",
     "restaurants",
     "orders",
+    "sales reports",
     "menus",
+    "opening hours",
     "food delivery",
-    "sales",
+    "ordering channels",
+    "reviews",
+    "read-only",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Deliverect",
-        "shortDescription": "Ask about your restaurant's sales, orders, menus, and opening hours across locations and channels in Deliverect.",
+        "shortDescription": "Read orders, sales and billing reports, stores and opening hours, menus and schedules, and operational issues such as paused channels and fa",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.svg"

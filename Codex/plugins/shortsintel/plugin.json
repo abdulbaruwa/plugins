@@ -1,11 +1,11 @@
 {
   "name": "shortsintel",
-  "description": "Research short-form video and ads on TikTok, Instagram Reels, YouTube Shorts, and Facebook with ShortsIntel.",
+  "description": "Research short-form video niches, look up videos, creators, hashtags, and sounds, search Meta and TikTok ad libraries, and track what changes with ShortsIntel.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
   },
-  "homepage": "https://www.shortsintel.com",
+  "homepage": "https://www.shortsintel.com/docs/mcp",
   "repository": "https://github.com/cursor/plugins",
   "license": "MIT",
   "keywords": [
@@ -13,17 +13,20 @@
     "tiktok",
     "instagram reels",
     "youtube shorts",
+    "short-form video",
+    "creators",
     "ad library",
     "social media research",
+    "trend tracking",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "ShortsIntel",
-        "shortDescription": "Research short-form video and ads on TikTok, Instagram Reels, YouTube Shorts, and Facebook with ShortsIntel.",
+        "shortDescription": "Research short-form video niches, look up videos, creators, hashtags, and sounds, search Meta and TikTok ad libraries, and track what change",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

@@ -1,6 +1,6 @@
 {
   "name": "evaboot",
-  "description": "Build LinkedIn Sales Navigator searches, export leads, find and verify emails, and push results to your CRM with Evaboot.",
+  "description": "Build Sales Navigator searches from a prompt, export leads and lists, find and verify emails, schedule recurring exports, and push leads to your CRM with Evaboot.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,16 +14,20 @@
     "sales navigator",
     "lead export",
     "email finder",
+    "email verification",
+    "lead lists",
+    "recurring exports",
     "crm",
+    "prospecting",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Evaboot",
-        "shortDescription": "Build LinkedIn Sales Navigator searches, export leads, find and verify emails, and push results to your CRM with Evaboot.",
+        "shortDescription": "Build Sales Navigator searches from a prompt, export leads and lists, find and verify emails, schedule recurring exports, and push leads to ",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.svg"

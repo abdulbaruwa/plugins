@@ -1,6 +1,6 @@
 {
   "name": "dealmachine",
-  "description": "Search properties, research owners, and build real estate lead lists with DealMachine.",
+  "description": "Search and export US properties, find owners and comparable sales, look up people, and enrich properties and contacts by address, APN, phone, email, or name with DealMachine.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,17 +12,22 @@
     "dealmachine",
     "real estate",
     "property search",
-    "lead lists",
+    "property owners",
+    "comps",
+    "people search",
+    "contact enrichment",
+    "owner contacts",
+    "lead generation",
     "investors",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "DealMachine",
-        "shortDescription": "Search properties, research owners, and build real estate lead lists with DealMachine.",
+        "shortDescription": "Search and export US properties, find owners and comparable sales, look up people, and enrich properties and contacts by address, APN, phone",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

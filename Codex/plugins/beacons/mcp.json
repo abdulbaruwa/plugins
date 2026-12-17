@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "beacons": {
+      "type": "streamable-http",
+      "url": "https://beacons.ai/api/v001/creator/mcp"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "getimg",
+  "description": "Generate and edit images, video, music, speech, and sound effects with your getimg.ai account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://getimg.ai/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "getimg",
+    "getimg.ai",
+    "image generation",
+    "image editing",
+    "video generation",
+    "text to speech",
+    "music",
+    "sound effects",
+    "ai art",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "getimg.ai",
+        "shortDescription": "Generate and edit images, video, music, speech, and sound effects with your getimg.ai account.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "dotsy",
+  "displayName": "Dotsy",
+  "version": "1.0.0+claude.f7867891",
+  "description": "Build and publish websites from chat.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://dotsy.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "dotsy",
+    "website-builder",
+    "websites",
+    "publishing",
+    "cms",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

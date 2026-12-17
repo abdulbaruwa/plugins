@@ -1,6 +1,6 @@
 {
   "name": "submagic",
-  "description": "Edit videos with Submagic's AI editor, add captions, cut short clips, and publish to your socials.",
+  "description": "Caption and edit videos with Iris, cut YouTube videos into short clips, publish to social accounts, and read post performance with Submagic.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,17 +12,21 @@
     "submagic",
     "video editing",
     "captions",
+    "ai video editor",
     "short clips",
+    "magic clips",
+    "b-roll",
     "social media",
+    "publishing",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Submagic",
-        "shortDescription": "Edit videos with Submagic's AI editor, add captions, cut short clips, and publish to your socials.",
+        "shortDescription": "Caption and edit videos with Iris, cut YouTube videos into short clips, publish to social accounts, and read post performance with Submagic.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.svg"

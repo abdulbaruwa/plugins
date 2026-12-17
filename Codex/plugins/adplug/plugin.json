@@ -1,6 +1,6 @@
 {
   "name": "adplug",
-  "description": "Check Google, LinkedIn, Microsoft, and Meta ad campaigns, flag what needs attention, and make changes you approve with AdPlug.",
+  "description": "Read Google, Meta, LinkedIn, and Microsoft Ads performance, research keywords and competitor ads, and preview and apply campaign changes with AdPlug.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -15,15 +15,19 @@
     "meta ads",
     "linkedin ads",
     "microsoft ads",
+    "campaigns",
+    "ad reporting",
+    "keyword research",
+    "ad library",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "AdPlug",
-        "shortDescription": "Check Google, LinkedIn, Microsoft, and Meta ad campaigns, flag what needs attention, and make changes you approve with AdPlug.",
+        "shortDescription": "Read Google, Meta, LinkedIn, and Microsoft Ads performance, research keywords and competitor ads, and preview and apply campaign changes wit",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

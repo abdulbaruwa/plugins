@@ -1,13 +1,13 @@
 {
   "name": "shipbook",
   "displayName": "Shipbook",
-  "version": "1.0.0+claude.c161c963",
-  "description": "Investigate app issues with Shipbook's classified errors and log search.",
+  "version": "1.0.0+claude.3ac46afc",
+  "description": "Search app logs, read Loglytics classified errors and fired alerts, and check daily stats and release health in Shipbook.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
   },
-  "homepage": "https://shipbook.io",
+  "homepage": "https://www.shipbook.io/docs/mcp",
   "repository": "https://github.com/cursor/plugins",
   "license": "MIT",
   "keywords": [
@@ -17,6 +17,9 @@
     "errors",
     "debugging",
     "loglytics",
+    "alerts",
+    "release health",
+    "crash-free",
     "mcp"
   ],
   "icon": "./assets/logo.png"

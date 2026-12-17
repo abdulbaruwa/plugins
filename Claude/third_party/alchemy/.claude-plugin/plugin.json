@@ -1,8 +1,8 @@
 {
   "name": "alchemy",
   "displayName": "Alchemy",
-  "version": "1.0.0+claude.d45ba3b7",
-  "description": "Read token prices, NFTs, transfers, and other blockchain data across 100+ chains, and manage your Alchemy apps.",
+  "version": "1.0.0+claude.16a99f97",
+  "description": "Read balances, prices, NFTs, transfers, and other on-chain data across 100+ chains, simulate and trace transactions, and manage apps and gas policies with Alchemy.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,11 +14,13 @@
     "alchemy",
     "blockchain",
     "web3",
-    "crypto",
-    "nft",
     "ethereum",
     "solana",
+    "nft",
     "tokens",
+    "json-rpc",
+    "transaction simulation",
+    "crypto",
     "mcp"
   ],
   "icon": "./assets/logo.png"

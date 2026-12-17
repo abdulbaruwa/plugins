@@ -1,6 +1,6 @@
 {
   "name": "fair-value-calculator",
-  "description": "Look up fair value, quality scores, and buy rules for 40,000+ stocks, screen them, and check your portfolio.",
+  "description": "Look up fair value, quality scores, and buy rules for 40,000+ stocks, compare and screen them, check your portfolio and market valuation, and manage a watchlist.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,18 +12,21 @@
     "fair value calculator",
     "stocks",
     "valuation",
+    "fair value",
     "investing",
+    "stock screener",
     "portfolio",
-    "screener",
+    "market valuation",
+    "watchlist",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Fair Value Calculator",
-        "shortDescription": "Look up fair value, quality scores, and buy rules for 40,000+ stocks, screen them, and check your portfolio.",
+        "shortDescription": "Look up fair value, quality scores, and buy rules for 40,000+ stocks, compare and screen them, check your portfolio and market valuation, an",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

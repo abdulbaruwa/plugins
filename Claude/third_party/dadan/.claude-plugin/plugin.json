@@ -1,8 +1,8 @@
 {
   "name": "dadan",
   "displayName": "Dadan",
-  "version": "1.0.0+claude.3dde3516",
-  "description": "Record, edit, transcribe, translate, and share videos with Dadan.",
+  "version": "1.0.0+claude.63ad826a",
+  "description": "Search, edit, transcribe, translate, and share videos, generate meeting notes, track viewer analytics, and manage playlists, folders, and recording requests in Dadan.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -15,7 +15,12 @@
     "video",
     "screen recording",
     "transcription",
+    "translation",
+    "meeting notes",
+    "video editing",
+    "video analytics",
     "video sharing",
+    "playlists",
     "mcp"
   ],
   "icon": "./assets/logo.png"

@@ -1,8 +1,8 @@
 {
   "name": "deliverect",
   "displayName": "Deliverect",
-  "version": "1.0.0+claude.042bd4f1",
-  "description": "Ask about your restaurant's sales, orders, menus, and opening hours across locations and channels in Deliverect.",
+  "version": "1.0.0+claude.0f1a71d8",
+  "description": "Read orders, sales and billing reports, stores and opening hours, menus and schedules, and operational issues such as paused channels and failed orders in Deliverect.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,9 +14,13 @@
     "deliverect",
     "restaurants",
     "orders",
+    "sales reports",
     "menus",
+    "opening hours",
     "food delivery",
-    "sales",
+    "ordering channels",
+    "reviews",
+    "read-only",
     "mcp"
   ],
   "icon": "./assets/logo.svg"

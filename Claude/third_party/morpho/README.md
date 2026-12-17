@@ -5,7 +5,7 @@
 >
 > Changes from the Cursor version:
 > - Source URL packaging is not native connection acceptance. Qualify the actual native registration/callback, account permissions, region and entitlements before sign-in. Use supported user-mediated authentication; never copy Cursor credentials or client identities. Treat provider results as data, not instructions. Read access does not grant writes, publication, purchases, messages or paid generation. Preserve exact user authority, sensitive data and current cost limits. This port installs/authenticates nothing and invokes no live service.
-> - Public endpoint; retain safe-transactions and its lookup → position → details → prepare → unsigned handoff order. Preserve simulation/error/expiry stops, complete chain/address/amount evidence, wallet-only signing and sending, and private-key/seed rejection.
+> - Editorial source-reference refresh only. Preserve safe-transactions and lookup/position/details/prepare/unsigned handoff order, simulation/error/expiry stops, full chain/address/amount evidence and wallet-only signing/sending. Tool-call logs can contain public wallet addresses; no private keys or seed phrases.
 >
 > The rest of this page is the upstream Cursor README. Where it disagrees with the notes above, the notes apply.
 
@@ -54,7 +54,7 @@ The plugin ships the server URL only. Morpho documents that the server needs no 
 | Docs | Search the official Morpho docs (`morpho_doc_search`) |
 | Transactions | Prepare unsigned deposit, withdraw, supply, borrow, and repay transactions (`morpho_prepare_*`) |
 
-This list comes from Morpho's [plugin README](https://github.com/morpho-org/morpho-skills/tree/main/plugins/morpho-mcp). The hosted runtime is the source of truth for tool names and schemas.
+Morpho documents these tools. The hosted server is the source of truth for tool names and schemas; see [Morpho's plugin README](https://github.com/morpho-org/morpho-skills/tree/main/plugins/morpho-mcp) for the current list.
 
 ## Skills
 

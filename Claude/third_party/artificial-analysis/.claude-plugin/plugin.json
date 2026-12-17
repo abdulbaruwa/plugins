@@ -1,8 +1,8 @@
 {
   "name": "artificial-analysis",
   "displayName": "Artificial Analysis",
-  "version": "1.0.0+claude.9e5937dd",
-  "description": "Compare AI models and API providers on intelligence, price, speed, and latency with Artificial Analysis benchmarks.",
+  "version": "1.0.0+claude.a276e55e",
+  "description": "Compare AI models and API providers on intelligence, price, speed, and latency, and rank image, video, speech, and music models with Artificial Analysis benchmarks.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -15,8 +15,11 @@
     "benchmarks",
     "llm",
     "ai models",
+    "api providers",
     "pricing",
+    "speed",
     "latency",
+    "leaderboard",
     "mcp"
   ],
   "icon": "./assets/logo.svg"

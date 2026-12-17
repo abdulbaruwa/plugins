@@ -1,6 +1,6 @@
 {
   "name": "seatgeek",
-  "description": "Search SeatGeek for concerts, sports, and other live events, with dates, venues, and starting ticket prices.",
+  "description": "Search SeatGeek for concerts, sports, theater, and other live events, browse dates, venues, and starting prices, and see ticket listings by section and row.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,16 +14,18 @@
     "events",
     "concerts",
     "sports",
+    "theater",
     "live events",
+    "ticket listings",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "SeatGeek",
-        "shortDescription": "Search SeatGeek for concerts, sports, and other live events, with dates, venues, and starting ticket prices.",
+        "shortDescription": "Search SeatGeek for concerts, sports, theater, and other live events, browse dates, venues, and starting prices, and see ticket listings by ",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

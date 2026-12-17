@@ -1,7 +1,7 @@
 {
   "name": "vonage",
   "displayName": "Vonage",
-  "version": "1.0.0+claude.1efeb787",
+  "version": "1.0.0+claude.fa6bfc4f",
   "description": "Search the Vonage developer docs and get API references, SDK details, code samples, tutorials, and troubleshooting help for Vonage APIs.",
   "author": {
     "name": "Cursor",

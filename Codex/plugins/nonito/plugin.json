@@ -1,0 +1,33 @@
+{
+  "name": "nonito",
+  "description": "Nonito is a customer engagement platform for e-commerce brands (WhatsApp, SMS and email).",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://nonito.io",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "nonito",
+    "whatsapp",
+    "sms",
+    "email-marketing",
+    "ecommerce",
+    "shopify",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Nonito",
+        "shortDescription": "Nonito is a customer engagement platform for e-commerce brands (WhatsApp, SMS and email).",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

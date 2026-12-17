@@ -1,0 +1,24 @@
+{
+  "name": "loot",
+  "displayName": "Loot",
+  "version": "1.0.0+claude.2cd43399",
+  "description": "See your Loot line of credit: available credit, upcoming payments, and recent activity. Read-only.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.getloot.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "loot",
+    "line of credit",
+    "small business",
+    "working capital",
+    "business funding",
+    "payments",
+    "fintech",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

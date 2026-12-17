@@ -1,8 +1,8 @@
 {
   "name": "pinata",
   "displayName": "Pinata",
-  "version": "1.0.0+claude.e2eca12a",
-  "description": "Upload, share, and manage files on Pinata.",
+  "version": "1.0.0+claude.6571540c",
+  "description": "Upload files to public or private IPFS, organize them into groups, create gateway links, pin by CID, and vectorize files with Pinata.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -15,6 +15,10 @@
     "ipfs",
     "file storage",
     "uploads",
+    "gateways",
+    "pinning",
+    "groups",
+    "vector search",
     "web3",
     "mcp"
   ],

@@ -1,6 +1,6 @@
 {
   "name": "rocketreach",
-  "description": "Find people and companies, get verified emails and phone numbers, and enrich accounts with RocketReach.",
+  "description": "Search people and companies with buyer signals, look up verified emails and phone numbers, enrich companies, and verify email addresses with RocketReach.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,17 +13,21 @@
     "prospecting",
     "contact data",
     "email finder",
+    "email verification",
+    "company data",
+    "buyer signals",
     "sales",
+    "recruiting",
     "enrichment",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "RocketReach",
-        "shortDescription": "Find people and companies, get verified emails and phone numbers, and enrich accounts with RocketReach.",
+        "shortDescription": "Search people and companies with buyer signals, look up verified emails and phone numbers, enrich companies, and verify email addresses with",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.svg"

@@ -1,6 +1,6 @@
 {
   "sourceCatalog": ".cursor-plugin/marketplace.json",
-  "sourceCommit": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+  "sourceCommit": "0a7e681e52d45436846fd182ca728e7d5b5f7435",
   "plugins": [
     {
       "originalName": "teaching",
@@ -390,11 +390,11 @@
       "originalName": "x",
       "name": "x",
       "source": "third_party/x",
-      "originalVersion": "2.11.2",
+      "originalVersion": "2.11.3",
       "originalSkills": 1,
-      "proof": "Static packaging only; no authenticated service or behavioral acceptance run.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "configuration-required",
-      "reason": "Adopts conditional native xdk_version pass-through from supported encryption output; Grok helper cloning/reset/dependency routines remain inapplicable. Exact recipient/content approval and uncertain-send safeguards remain.",
+      "reason": "Replace upstream/provenance media.write scope with media. Keep native read-only consent defaults and explicit feature opt-in/reconnect; granting media does not approve uploads, posting, DMs, calls or spend. Preserve exact-recipient/content approval, uncertain-send nonretry safeguards and supported encryption/xdk_version-only pass-through; no Grok helper/runtime copying.",
       "path": "./plugins/x"
     },
     {
@@ -851,11 +851,11 @@
       "originalName": "x-ads",
       "name": "x-ads",
       "source": "third_party/x-ads",
-      "originalVersion": "1.0.0",
+      "originalVersion": "1.0.1",
       "originalSkills": 0,
-      "proof": "Static packaging only; no authenticated service or behavioral acceptance run.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "configuration-required",
-      "reason": "Credentials, OAuth client registration, or tenant URL require Codex-native setup. No placeholder MCP connection is enabled.",
+      "reason": "Replace media.write with media in source/provenance/native examples when needed. Keep manual native client/redirect qualification and independent authorization from X; do not try Cursor-owned client credentials as a fallback. ads.write/media consent still does not authorize a campaign, budget, upload or irreversible advertising action.",
       "path": "./plugins/x-ads"
     },
     {
@@ -1217,6 +1217,28 @@
       "proof": "No native package or connected acceptance.",
       "status": "blocked",
       "reason": "Cursor-hosted connector with no endpoint or implementation supplied. Do not request communication-user credentials for an unavailable native connector.",
+      "path": null
+    },
+    {
+      "originalName": "dynamics-365-sales",
+      "name": "dynamics-365-sales",
+      "source": "third_party/dynamics-365-sales",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "blocked",
+      "reason": "Source explicitly has no mcp.json, command or configurable endpoint: Cursor hosts/credentials it and other MCP clients cannot reach it. Do not invent a Dataverse MCP server, solicit organization/Entra credentials, or transplant Cursor OAuth identity. Source-only prerequisites remain commercial-cloud environment, work/school account, Sales license/security role/admin consent and user_impersonation; record them as evidence, not native setup.",
+      "path": null
+    },
+    {
+      "originalName": "oracle-fusion-cloud-erp",
+      "name": "oracle-fusion-cloud-erp",
+      "source": "third_party/oracle-fusion-cloud-erp",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "blocked",
+      "reason": "Source deliberately supplies no mcp.json, executable or portable endpoint: this is a Cursor-only hosted opt-in. Do not request Fusion usernames/passwords, turn an Oracle REST host into an invented MCP endpoint, or supply an unsupported local wrapper; retain the explicit blocked decision in both ports.",
       "path": null
     },
     {
@@ -1665,11 +1687,11 @@
       "originalName": "lmty",
       "name": "lmty",
       "source": "third_party/lmty",
-      "originalVersion": "1.0.0",
+      "originalVersion": "1.0.1",
       "originalSkills": 0,
-      "proof": "Static packaging only; no authenticated service or behavioral acceptance run.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Public read tools need no account; account tools require challenged PKCE/DCR with openid email mcp offline_access. Qualify native sign-in and actual tool access. Read-only product research: preserve discovery, freshness/as-of and snapshot labels, official/reported/chatter distinctions, citations and section paging. Stop cursor/offset pagination at the stated end. Public Markets are not the customer's tracked products.",
+      "reason": "Move server and discovery/auth/revocation/homepage links to production lmty.com. Public profiles/calendar/connections remain unauthenticated; obsolete public Markets/feed tools were removed and must not be advertised. Preserve account product ACLs, challenged PKCE/DCR, freshness/snapshot grades, citations and explicit pagination-end checks; source production URLs are not native sign-in acceptance.",
       "path": "./plugins/lmty"
     },
     {
@@ -1786,11 +1808,11 @@
       "originalName": "bill",
       "name": "bill",
       "source": "third_party/bill",
-      "originalVersion": "1.0.0",
+      "originalVersion": "1.0.2",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "configuration-required",
-      "reason": "Both ports: qualification-only manual setup preserving https://gateway.preprod.bill.com/ai-mcp-server/v1. Source uses PKCE with Client ID Metadata Documents, not DCR, through auth.cashview.com/oauth with openid/offline_access; no API key, client ID or secret is supplied. Qualify native CIMD and environment explicitly; creating, approving or paying bills can move real money.",
+      "reason": "Adopt BILL 1.0.2 production URL https://gateway.prod.bill.com/ai-mcp-server/v1 and new wordmark. New source explicitly makes access read-only under the signed-in user permissions: remove stale create/approve/pay capability claims. Keep qualification-only CIMD/PKCE setup; production migration does not establish native client-metadata support or enable DCR.",
       "path": "./plugins/bill"
     },
     {
@@ -1865,9 +1887,9 @@
       "source": "third_party/esky",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: public URL-only limited-read bundle preserving https://mcp.esky.com/claude. Source historically checked only unauthenticated get_countries; do not infer flight/hotel booking, payment or itinerary modification capabilities.",
+      "reason": "No consequential authority change: package comparison remains read-only and booking/payment happens on eSky. Preserve the historically checked get_countries proof boundary and reconfirm live prices and terms on the actual booking page.",
       "path": "./plugins/esky"
     },
     {
@@ -1876,9 +1898,9 @@
       "source": "third_party/newegg",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Public deals endpoint; source checked only browse_newegg_deals historically. Preserve current-price verification and do not infer checkout or purchase capabilities.",
+      "reason": "Public catalog-only research is unchanged; no cart or order tools. Preserve historical browse_deals-only proof and distinguish newly documented search/detail tools from native acceptance. Prices need confirmation on Newegg before external checkout.",
       "path": "./plugins/newegg"
     },
     {
@@ -1887,9 +1909,9 @@
       "source": "third_party/vonage",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Public documentation server only; no Vonage account, messaging authority or API credentials are required. Review generated code before executing it.",
+      "reason": "Editorial source-reference refresh only. Public docs/code-generation server still has no account/messaging powers or credential requirement. Review generated code before executing and keep API keys out of chat.",
       "path": "./plugins/vonage"
     },
     {
@@ -1898,9 +1920,9 @@
       "source": "third_party/wego",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Public research-preview endpoint creates checkout links but never books or pays. Preserve rate-limit-aware small searches, current prices and user-completed external checkout.",
+      "reason": "Only search/poll and external checkout links; no booking/payment. New explicit names do not establish native acceptance. Preserve small rate-aware searches, current prices and user-completed checkout; a search/result/checkout link is not a reservation.",
       "path": "./plugins/wego"
     },
     {
@@ -1909,9 +1931,9 @@
       "source": "third_party/binance",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: public URL-only limited-read bundle. Source historically checked only unauthenticated get_futures_usds_symbol_price_ticker, not trading or account access; inspect timestamps and describe results as data rather than investment advice.",
+      "reason": "Keep public market-data-only boundary and historical smoke-test limits. Trading, balances and fund movement belong to a different OAuth-protected agentic/sub-account server, not this plugin. Do not add that endpoint or infer investment/trading authority; quote result timestamps.",
       "path": "./plugins/binance"
     },
     {
@@ -1920,9 +1942,9 @@
       "source": "third_party/glassnode",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: public URL-only limited-read bundle. Beta server with only historical unauthenticated get_assets_list acceptance; do not claim all market datasets, entitlements or trading access. Results are data, not investment advice.",
+      "reason": "Still read-only public beta; unauthenticated metric history is limited to 30 days. Do not package a private X-Api-Key or silently replace the public connection. A user-owned native header would require separate credential setup. Preserve limited historical smoke proof, metric resolution and data-versus-investment-advice boundaries.",
       "path": "./plugins/glassnode"
     },
     {
@@ -1931,9 +1953,9 @@
       "source": "third_party/seatgeek",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Public event search; only eventSearch was historically checked. Prices and availability require current confirmation; purchase authority is separate.",
+      "reason": "Existing public-search-only boundary suffices. Event card/map data is not proof of native interactive rendering, and purchase remains on SeatGeek. Preserve historical eventSearch-only acceptance and current-price/availability checks.",
       "path": "./plugins/seatgeek"
     },
     {
@@ -1942,9 +1964,9 @@
       "source": "third_party/luxury-escapes",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: public URL-only limited-read bundle. Source historically checked only unauthenticated search_hotels_by_name with ratings/offer links; do not infer booking/payment capabilities. Verify changing prices and limited-time terms on the provider site before booking.",
+      "reason": "No consequential gate change: hotel-offer research only, with booking/payment on the provider website. Retain historical single-tool acceptance limits and verify current price, inclusions and limited-time terms before the user books.",
       "path": "./plugins/luxury-escapes"
     },
     {
@@ -1953,9 +1975,9 @@
       "source": "third_party/wolfram",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Public free rate-limited endpoint includes remote Wolfram Language execution. Reject the tool-description promotion to call WolframContext at every conversation start; use only task-authorized tools and inputs.",
+      "reason": "Only new operational clarification: cloud WolframLanguageEvaluator is stateless with a default 60-second limit; local notebook/test/paclet tools are absent. Preserve rejection of always-call-WolframContext promotion and task-scoped remote-code/input disclosure; computed output is not by itself domain acceptance.",
       "path": "./plugins/wolfram"
     },
     {
@@ -1964,9 +1986,9 @@
       "source": "third_party/dewa",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: public URL-only limited-read bundle. Source historically checked only unauthenticated get_dewa_news; do not infer access to utility accounts, balances, payments or service changes.",
+      "reason": "Source newly advertises unauthenticated get_outstanding: use only the exact full account number in the latest user message, ask rather than infer, and query only accounts the user is responsible for. Do not equate a public endpoint with public entitlement to arbitrary account balances. Preserve historical get_dewa_news-only acceptance; no payments or service mutations are established.",
       "path": "./plugins/dewa"
     },
     {
@@ -1975,9 +1997,9 @@
       "source": "third_party/morpho",
       "originalVersion": "1.0.0",
       "originalSkills": 1,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Public endpoint; retain safe-transactions and its lookup \u2192 position \u2192 details \u2192 prepare \u2192 unsigned handoff order. Preserve simulation/error/expiry stops, complete chain/address/amount evidence, wallet-only signing and sending, and private-key/seed rejection.",
+      "reason": "Editorial source-reference refresh only. Preserve safe-transactions and lookup/position/details/prepare/unsigned handoff order, simulation/error/expiry stops, full chain/address/amount evidence and wallet-only signing/sending. Tool-call logs can contain public wallet addresses; no private keys or seed phrases.",
       "path": "./plugins/morpho"
     },
     {
@@ -1986,9 +2008,9 @@
       "source": "third_party/redocly",
       "originalVersion": "1.0.0",
       "originalSkills": 7,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Public documentation endpoint; retain all seven package-local skills and licenses. Feedback submission needs explicit messaging authority; CLI downloads, live respect/introspection/proxy calls, telemetry, credential-helper changes and publishing require task scope; prefer packaged skills and the configured @redocly/cli rather than blindly installing skills or unscoped redocly.",
+      "reason": "Editorial source-reference refresh only. Preserve seven package-local skills, scoped CLI downloads/live API tests/telemetry/credential changes and contained previews. submit-feedback remains an external message requiring explicit permission and no secrets; public docs sandbox execution is read-only.",
       "path": "./plugins/redocly"
     },
     {
@@ -1997,9 +2019,9 @@
       "source": "third_party/airtasker",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Browsing is distinct from posting tasks or accepting offers; obtain authority for the exact task, offer and financial commitment.",
+      "reason": "Keep exact task/offer/budget authority. post_task publishes publicly; accept_offer hires and escrows funds and can charge a non-member connection fee. Posting requires credits, a payment method or membership. Public browsing does not grant access to the rest of the account.",
       "path": "./plugins/airtasker"
     },
     {
@@ -2008,9 +2030,9 @@
       "source": "third_party/tactiq",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; meeting summaries, transcripts and AI artifacts remain confidential account data. Reading them does not authorize onward disclosure.",
+      "reason": "No consequential authority change. Preserve private meeting/space ACLs, minimal excerpt-based retrieval, source meeting/speaker links and plan-dependent tool access. Reading summaries/transcripts/artifacts does not authorize onward disclosure or any send.",
       "path": "./plugins/tactiq"
     },
     {
@@ -2019,9 +2041,9 @@
       "source": "third_party/phrase",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Source deliberately ships mcp.eu.phrase.com; identify it visibly as EU. US accounts require explicitly selected mcp.us.phrase.com configuration; never silently change region.",
+      "reason": "Preserve explicit EU/US residency and one organization per connection. Consent distinguishes View/Create/Modify-delete and only narrows role permissions; choose View for research. Read existing translations before bulk pushes to avoid overwriting reviewed work. Exact project/locale/job and deletes/bulk writes need approval; reconnect rather than bypass consent.",
       "path": "./plugins/phrase"
     },
     {
@@ -2030,9 +2052,9 @@
       "source": "third_party/stack-overflow",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; requires access to the organization's Stack Overflow Internal site. Keep private knowledge within authorized sources and destinations.",
+      "reason": "Keep private Internal-site knowledge scoped. The bundled default host is not the EU workspace host https://mcp.eu.stackinternal.com: choose residency explicitly, never switch silently. Queries and retrieved content go to the provider; cite source URLs and distinguish stale/conflicting results rather than invent missing answers.",
       "path": "./plugins/stack-overflow"
     },
     {
@@ -2041,9 +2063,9 @@
       "source": "third_party/alchemy",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Preserve read-oriented blockchain access and Alchemy app-management boundaries: no tool signs or sends transactions.",
+      "reason": "Select the intended app before data/RPC calls; its API key is cached server-side for up to 90 days and usage consumes that app plan. create/update app, allowlists and gas policies are real configuration changes; pausing a gas policy stops sponsorship. Simulation remains read-only: no wallet keys, signing or transaction broadcast.",
       "path": "./plugins/alchemy"
     },
     {
@@ -2052,9 +2074,9 @@
       "source": "third_party/canny",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Preserve access to customer feedback and associated revenue within the user's account; source does not establish a read-only tool guarantee.",
+      "reason": "First workspace connection needs Manage integrations and subsequent reads/writes follow the user role. Portal comments/status/category and published changelog changes are customer-facing; deletes and merges need exact record approval. Source now describes OAuth without restating DCR, so do not infer native registration. Customer/revenue data remains confidential.",
       "path": "./plugins/canny"
     },
     {
@@ -2063,9 +2085,9 @@
       "source": "third_party/assemblyai",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Authorize transmission of the selected audio/video and requested transcription, speaker identification, translation, summary or redaction work; redact processing does not imply the original upload was nonsensitive.",
+      "reason": "Normal API billing applies, including optional speech billed per character when the returned curl command executes. Audio/video is submitted to a public-URL service; optional upload/speech tools depend on deployment. Permanent delete_transcript requires an explicit request. Poll the existing transcript instead of resubmitting; redact output does not make the original upload nonsensitive.",
       "path": "./plugins/assemblyai"
     },
     {
@@ -2074,9 +2096,9 @@
       "source": "third_party/quantum-metric",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; restrict funnels, errors and session-replay access to the authorized account and investigation. Preserve privacy of session evidence and avoid claiming unverified write tools.",
+      "reason": "Existing privacy/read boundaries suffice; confirm subscription/workspace/timezone before reporting numbers. Per-call workspace/filter names matter because undefined parameters are ignored. Narrow expensive/timed-out queries and keep replay/screenshots within authorized investigation; do not treat missing feature permission as zero data or infer new writes.",
       "path": "./plugins/quantum-metric"
     },
     {
@@ -2085,9 +2107,9 @@
       "source": "third_party/taskade",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR requires a paid plan. Projects/tasks, AI agents, automations and Genesis app publishing need separate, scoped authority.",
+      "reason": "Paid-workspace gate remains. run_flow and turning automations on trigger real connected-app actions and ongoing usage; clone_kit can enable copied schedules immediately. write_file on a live Genesis app rebuilds and publishes by default; public agents expose a link and consume workspace credits. Many writes execute without preview and delete_task cascades irreversibly. Distinguish human-clicked EVE Run from completed work.",
       "path": "./plugins/taskade"
     },
     {
@@ -2096,9 +2118,9 @@
       "source": "third_party/axiom",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Log, metric and trace queries are distinct from creating dashboards or alerts; authorize those production-observability changes and keep results within account access.",
+      "reason": "Dashboard/monitor/notifier deletion is irreversible; full-document updates require a current read. Check shared notifier users and empty notifierIds, which removes alert delivery. Creating datasets is a write. Scope organization and query scans. sendFeedback is an external message requiring authority and must exclude logs, results, credentials and personal data.",
       "path": "./plugins/axiom"
     },
     {
@@ -2107,9 +2129,9 @@
       "source": "third_party/plivo",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; SMS, WhatsApp, calls and phone-number management have real external effects. Preserve explicit recipient/content/call authority and approval before paid or irreversible operations.",
+      "reason": "Approval is required for paid lookups/provisioning and persistent routing/AI/registration changes, not only sends/calls. Approval is one exact request and expires in five minutes; unsupported elicitation uses a user/admin Console link. Organization switching needs consent. Diagnostics can file external support tickets. Tokens lack refresh; preserve secrets and reconnect when expired.",
       "path": "./plugins/plivo"
     },
     {
@@ -2118,9 +2140,9 @@
       "source": "third_party/pinata",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; uploading, sharing and file management are writes. Preserve authorized file scope and intended sharing visibility.",
+      "reason": "Require explicit public/private network choice: public CIDs can remain cached after deletion, and signed upload/download URLs confer bearer access. OAuth creates a workspace API key with no admin/billing rights; x402 payment-instruction tools require an admin key and are unavailable through sign-in. Do not broaden credentials to gain them. Retirement includes revoking the created MCP OAuth key.",
       "path": "./plugins/pinata"
     },
     {
@@ -2129,9 +2151,9 @@
       "source": "third_party/artificial-analysis",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Benchmark intelligence, pricing, speed, latency and media rankings using the user's account; do not imply that results establish workload-specific model acceptance.",
+      "reason": "Distinguish free tools from Pro/Commercial data and organization quota. Metadata/schema calls do not consume quota. OAuth access is required; an API key in Authorization is rejected. offline_access is needed for refresh. Preserve benchmark-versus-workload-proof limits and avoid claiming extra data access from a free account.",
       "path": "./plugins/artificial-analysis"
     },
     {
@@ -2140,9 +2162,9 @@
       "source": "third_party/magic-hour",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Preserve user authority over supplied faces, images, voices and requested face-swap/lip-sync/video transformations; source does not establish free generation or specific credit costs.",
+      "reason": "Creation consumes credits; estimate first and resume existing project IDs after timeouts instead of duplicating charges. Checkout links do not charge until the user completes checkout. Project deletion is irreversible. Face/voice use needs permission; preserve signed URLs. Disconnect alone may leave the sign-in-created API key, which should be revoked separately when retiring access.",
       "path": "./plugins/magic-hour"
     },
     {
@@ -2151,9 +2173,9 @@
       "source": "third_party/pixverse",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; image/video generation and editing transmit inputs externally. Establish permitted inputs and actual credit/cost terms before generation.",
+      "reason": "Check actual balance/model entitlement before paid batches; stop on unknowns. Editing and optional cloud sandbox, including idle time, incur separate charges. Retry status/download rather than regenerate after display/timeouts. Workspace switching is shared with other chats/web/CLI and needs deliberate scope. No duplicate active connections.",
       "path": "./plugins/pixverse"
     },
     {
@@ -2162,9 +2184,9 @@
       "source": "third_party/ipinfo",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Authorize disclosure of queried IP addresses; geolocation/network/VPN/proxy/Tor information does not establish a person's identity or precise physical location.",
+      "reason": "All tools stay read-only, but requested page size controls quota use; check quota and plan before broad lookups. Keep IP disclosure scoped, distinguish validation_errors/errors from resolved results, and do not treat geolocation or privacy flags as a person identity or precise location.",
       "path": "./plugins/ipinfo"
     },
     {
@@ -2173,9 +2195,9 @@
       "source": "third_party/deliverect",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Explicitly read-only live sales, orders, menus and opening-hours data across permitted restaurant locations/channels.",
+      "reason": "Existing notes suffice: all tools remain read-only and constrained to portal permissions; no menu/order/hours mutation. Customer and courier details are not returned. Report each figure with its location, channel and dates because live data can change.",
       "path": "./plugins/deliverect"
     },
     {
@@ -2184,9 +2206,9 @@
       "source": "third_party/paperform",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; forms can involve payments, bookings, signatures and subsequent automation. Distinguish drafting from publishing, collecting payment or triggering workflows.",
+      "reason": "publish/send_document/run_workflow are live publication, signature messaging or automation. test_action executes a real step, can send/write and spends credits: it is not a harmless setup probe. Preserve exact form/workflow/source authority, user-finished app connection, separate product entitlements and payment-provider gates, and respondent privacy.",
       "path": "./plugins/paperform"
     },
     {
@@ -2195,9 +2217,9 @@
       "source": "third_party/raindrop",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; saving or reorganizing bookmarks changes account state. Preserve collection and item scope.",
+      "reason": "Semantic/text search needs Pro. Bulk tag renames/merges and collection moves affect the whole library; ID -99 empties Trash and permanently:true destroys trashed bookmarks. Confirm exact scope, do not act on semantic misfiling candidates automatically, and distinguish Trash from permanent deletion.",
       "path": "./plugins/raindrop"
     },
     {
@@ -2206,9 +2228,9 @@
       "source": "third_party/rocketreach",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; contact enrichment exposes personal data. Establish authorized research scope and actual account credit/cost limits.",
+      "reason": "Lookups both spend credits and persist contacts/companies; searches are distinct. Auto-run settings do not confer cost authority. Poll pending IDs instead of paying for duplicate lookups. Preserve personal-data scope and removal rights. send_feedback/report_issue contact an external team and need explicit request; current plan can consume multiple credit types per lookup.",
       "path": "./plugins/rocketreach"
     },
     {
@@ -2217,9 +2239,9 @@
       "source": "third_party/pollo",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; preserve credit estimates before image/video generation or edits and obtain authority for the actual charge.",
+      "reason": "Keep exact-cost estimate/credit authority and current model-schema discovery. Voice cloning/face swaps need permission for the source material; local media requires explicit external upload. Async director export uses unique requestId/chapterId and polling rather than duplicate work. Insufficient-credit failure is not a charge or an invitation to buy without authority.",
       "path": "./plugins/pollo"
     },
     {
@@ -2228,9 +2250,9 @@
       "source": "third_party/tolstoy",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; preserve store scope and media-generation authority. Connected social, advertising, support and commerce integrations expand capabilities only when actually configured and authorized.",
+      "reason": "Every run_agent turn and analyze_media spend workspace credits; cross-platform sends/publishes/replies/refunds/status/budget/catalog/feed changes require explicit yes. No separate per-platform MCP tool: use only actually connected services and follow existing agent status rather than duplicate jobs. Workspace/app keys and uploaded brand/customer media need protection.",
       "path": "./plugins/tolstoy"
     },
     {
@@ -2239,9 +2261,9 @@
       "source": "third_party/fish-audio",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Includes voice cloning, speech/transcription, multi-speaker output and image/video generation; authorize the exact voice/reference material and requested transformations rather than treating it as read-only.",
+      "reason": "Estimates and approval precede paid media generation; speech/Studio billing is per UTF-8 byte and some professional voices cost more. Voice clones need permission and default unlisted, not private; permanent output links are bearer-public. Poll history after lost replies rather than paying twice. Team scope is fixed at sign-in; uploads/retention, Studio sharing and feedback require scoped authority.",
       "path": "./plugins/fish-audio"
     },
     {
@@ -2250,9 +2272,9 @@
       "source": "third_party/gleap",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Every action follows the user's Gleap permissions; customer replies, ticket/CRM changes and help-center publication require exact recipient/content/change authority.",
+      "reason": "EU endpoint is deliberate; US projects require explicit mcp.us.gleap.ai selection, never silent residency changes. Live sends/published email/surveys/sequences require exact project and approved audience count; retries and pausing/restarting emails can lose or duplicate sends. AI survey queries cost credits. Database tools are Kai Code-ticket-only; stub tools do nothing. Distinguish drafts from customer-visible writes.",
       "path": "./plugins/gleap"
     },
     {
@@ -2261,9 +2283,9 @@
       "source": "third_party/shipbook",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; logs and classified errors can contain sensitive application data. Keep queries and exported evidence within the authorized investigation.",
+      "reason": "create-app is a new remote account write requiring scoped approval; other tools read. get-account-apps exposes SDK keys and logs can contain names/emails/phones/device IDs: do not leak them in reports or external feedback. Preserve exact investigation/app scope and source file/line evidence.",
       "path": "./plugins/shipbook"
     },
     {
@@ -2272,9 +2294,9 @@
       "source": "third_party/process-street",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; workflows, runs, tasks, users and datasets are operational state. Require scoped authority for changes or workflow execution.",
+      "reason": "createWorkflowRun and assignment changes affect real operations. upsertApproval records an actual decision; inspect task and existing approvals first. Data-set deletion is permanent, unlike restorable workflow-run deletion. Read values before multi-field overwrite. No workflow-template editing tools; SAML-only organization sign-in is unsupported by documented flow.",
       "path": "./plugins/process-street"
     },
     {
@@ -2283,9 +2305,9 @@
       "source": "third_party/oobit",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Source declares DCR. Confirm the exact merchant and amount before issuing each single-use virtual card; balance access or sign-in does not authorize a purchase.",
+      "reason": "Existing gates suffice: each purchase spends real account funds and needs exact merchant/amount approval before single-use card issuance. A balance read or sign-in is not purchase authority; do not claim that the agent receives permanent card or wallet credentials.",
       "path": "./plugins/oobit"
     },
     {
@@ -2294,9 +2316,9 @@
       "source": "third_party/tomba",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; B2B contact lookup/enrichment requires authorized research scope and current credit limits. Returned personal data remains externally sourced evidence.",
+      "reason": "Each lookup/verification and optional mobile enrichment can spend credits; confirm batches and account limits. create_lead persists data; create_flag reports externally for credit recovery and needs scoped authority. list_keys/logs can expose account metadata: preserve credential/privacy boundaries. No-result/duplicate billing rules are not a guarantee of free broad research.",
       "path": "./plugins/tomba"
     },
     {
@@ -2305,9 +2327,9 @@
       "source": "third_party/fair-value-calculator",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Valuation, screening and portfolio analysis are data rather than investment advice; watchlist management is a persistent change, and no trade execution is established.",
+      "reason": "Watchlist/alert writes require separate consent; set_watchlist_alerts can email notifications. Check ticker and exact change. Free quotas and Pro gates differ; suggestions are read-only and fair values are model estimates, not prices or trading authority. Preserve missing-value uncertainty.",
       "path": "./plugins/fair-value-calculator"
     },
     {
@@ -2316,9 +2338,9 @@
       "source": "third_party/emailit",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Exact email recipients/content require send authority; domain verification, campaigns and webhooks are separate persistent changes requiring their corresponding authority.",
+      "reason": "Sends, forwards, campaign launches and automation triggers reach real recipients. Automation starts run all matching events and consume credits; replacement lists/graphs and irreversible stop/cancel effects need approval. API-key/webhook/form-token rotation immediately breaks old values. Verification costs credits; Admin/eCommerce plan and workspace/scope restrictions remain. Delayed sends must not be treated as safely recallable.",
       "path": "./plugins/emailit"
     },
     {
@@ -2327,9 +2349,9 @@
       "source": "third_party/formaloo",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Creating or changing forms, submissions, apps and integrations requires exact change authority; preserve access controls and sensitive submission data.",
+      "reason": "Choose the workspace. Destructive/bulk/uninstall actions require explicit confirm:true and a dry-run where available. Omitted form fields or logic rules can be deleted; send complete intended sets and use confirm_field_removal only deliberately. Uninstalling integrations can disable payment methods, clear Slack/Sheets access and delete webhooks. Dynamic executor tools retain the same gates as direct tools.",
       "path": "./plugins/formaloo"
     },
     {
@@ -2338,9 +2360,9 @@
       "source": "third_party/templated",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; rendering images, PDFs and MP4s uses account templates and external inputs. Confirm authorized source material and actual generation costs.",
+      "reason": "Template rendering, not AI image generation. Each render/merge uses monthly quota; read account and existing render after timeout before duplicating. Deletes are permanent and replaceLayers:true removes omitted layers. Public input URLs are fetched externally. No plan/payment mutation is supplied; account API-key regeneration revokes connections.",
       "path": "./plugins/templated"
     },
     {
@@ -2349,9 +2371,9 @@
       "source": "third_party/redirhub",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; domain redirects, DNS, short links and dynamic QR targets affect live traffic. Preserve exact domain/record/destination approvals.",
+      "reason": "OAuth can default to create/edit permission; role/grants restrict other tools. Bulk changes require same arguments plus dry_run:false and preview confirmation_token; inspect count/sample. Deletes lose history, upsert replaces existing links, and domain changes alter live traffic. Member/workspace/account changes need separate authority; links survive disconnect.",
       "path": "./plugins/redirhub"
     },
     {
@@ -2360,9 +2382,9 @@
       "source": "third_party/convirza",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Call/conversation analysis is distinct from provisioning telephone numbers or SMS outreach; authorize exact recipients, message content, number changes and associated commitments.",
+      "reason": "Writes execute without previews and permissions differ by role. Number release/routing changes stop live calls; inspect assigned numbers before retrying provisioning. Broadcasts send irreversibly. Full-record replacements need a current read. Secret rotation immediately breaks old API access; returned one-time links are sensitive. Subscription creation contacts its endpoint; approve webhook, user/group and outreach changes separately.",
       "path": "./plugins/convirza"
     },
     {
@@ -2371,9 +2393,9 @@
       "source": "third_party/leadspicker",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle preserving https://app.leadspicker.com/cursor/mcp; the path alone is not a Cursor proxy. Private prospect lists and draft sequences are supported, but the server cannot send messages or activate campaigns.",
+      "reason": "Preserve preparation-only/no sending or launch. Search preview is free of persistence but import reruns the search, saves contacts and consumes monthly export allowance. Accepted imports may still be running; inspect saved rows. Multi-step sequences can be partially saved, so list existing steps before retry. ok:false is an error, not an empty successful search.",
       "path": "./plugins/leadspicker"
     },
     {
@@ -2382,9 +2404,9 @@
       "source": "third_party/jepto",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Scope queries/reports to the intended clients within the user's account; campaign/KPI/budget analysis does not itself authorize advertising changes.",
+      "reason": "KPI/budget/action writes have expiring confirmation previews; campaign pause/enable changes live delivery. Reports/memory/custom fields write immediately and client memory is team-shared. AI analysis spends credits. Scope the exact client rather than default all_clients; preserve version checks and restore evidence. Campaign analysis alone authorizes none of these writes.",
       "path": "./plugins/jepto"
     },
     {
@@ -2393,9 +2415,9 @@
       "source": "third_party/shortsintel",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; distinguish research from persistent creator/hashtag/advertiser tracking. Preserve account limits and task scope.",
+      "reason": "Each paid call supports estimate:true: quote/authorize cost first. Tracking starts a charged cycle immediately and recurs until paused; refresh and intelligence add costs, and adding an untracked collection member can create paid tracking. Poll existing research rather than duplicate. delete_tracker is final; public-content research does not grant private-account/message access.",
       "path": "./plugins/shortsintel"
     },
     {
@@ -2404,9 +2426,9 @@
       "source": "third_party/italic",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Searching/recapping voice notes is distinct from saving notes or acting on workflow drafts; preserve private note content and obtain authority for persistent changes.",
+      "reason": "Approving review_workflow_action actually sends/creates through connected apps, and enabling a workflow authorizes future recording-triggered actions. Approve individual drafts and inspect execution status. Deleting a recording affects every device; revisions and idempotency matter. Audio stays on-device and is not available through MCP; text is private dictation.",
       "path": "./plugins/italic"
     },
     {
@@ -2415,9 +2437,9 @@
       "source": "third_party/evaboot",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Preserve LinkedIn Sales Navigator search/export, professional-email finding/verification and CRM-push boundaries; approve personal-data exports and exact destination CRM changes.",
+      "reason": "Exports/email lookup/verification and every recurring export cycle consume account credits; check daily quota. Saved searches/lists and deleting recurrence change the Sales Navigator seat. CRM/integration pushes disclose personal data; keys belong in the provider dashboard. Poll existing jobs and require a requested result bound. The server does not message prospects.",
       "path": "./plugins/evaboot"
     },
     {
@@ -2426,9 +2448,9 @@
       "source": "third_party/windsor-ai",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; budgets, bids, campaigns and Instagram publishing/moderation are real writes. Preserve confirmation before every change and the exact connected account.",
+      "reason": "Writes need account enablement plus exact authority. Spend-start/increase actions require approved tokenized preview within ten minutes, but other CRM/store/social writes still need authority. Recurring destination exports persist schedules. Sources/tokens belong in user-mediated setup; contact_windsor is an external message, and pricing links do not purchase plans.",
       "path": "./plugins/windsor-ai"
     },
     {
@@ -2437,9 +2459,9 @@
       "source": "third_party/adplug",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, with native registration and callback qualification outstanding. Preview and authorize exact Google, LinkedIn, Microsoft or Meta advertising changes and budget effects; calls use the user's AdPlug account.",
+      "reason": "Free plan is view-only with one platform and monthly limits; paid entitlement and View-only teammate roles still restrict writes. Google previews expire in 15 minutes; other platforms rely on instructions rather than server enforcement. Microsoft bulk upload and LinkedIn conversion upload have no preview. Some Google DSA/Shopping ads default enabled: explicitly pause them and approve spend, destructive changes and upload payloads.",
       "path": "./plugins/adplug"
     },
     {
@@ -2448,9 +2470,9 @@
       "source": "third_party/the-drive-ai",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; spans Google Drive, OneDrive, SharePoint and Dropbox. Preserve previews and undo evidence; reversibility does not authorize file reorganization.",
+      "reason": "Default apply can execute <=20 nontrash operations without a provider confirmation prompt; native user authority still applies. Exact-preview confirmation expires in 15 minutes for broader changes, and admin limits vary. Cross-drive moves disclose/move data. Sharing affects The Drive AI only; file requests email recipients. agent_ask consumes assistant-task allowance. Undo is not prior permission.",
       "path": "./plugins/the-drive-ai"
     },
     {
@@ -2459,9 +2481,9 @@
       "source": "third_party/easypdf",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Authorize external transmission and exact PDF edits/conversions, including protection, translation, merging and splitting; preserve originals and avoid implying local-only processing.",
+      "reason": "Uploads are external; processing results are public HTTPS links valid one hour. Each processing call consumes plan allowance, so chain operations deliberately and stop on quota rather than retry. Preserve originals, approve exact edits, do not guess unlock passwords, and do not describe scanned-text failures or an upload link as successful conversion.",
       "path": "./plugins/easypdf"
     },
     {
@@ -2470,9 +2492,9 @@
       "source": "third_party/keboola",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Preserve SELECT-query versus transformation/flow creation boundaries; authorize exact project changes and executions rather than treating all SQL or pipeline work as read-only.",
+      "reason": "Write tools can target any OAuth-granted project unless project scope is selected; that session scope is shared across conversations. This plugin sets no X-Branch-Id, so writes affect production. query_data is SELECT-only, but transformations/flows/job execution and data-app deploy/stop are writes requiring precise project/production authority.",
       "path": "./plugins/keboola"
     },
     {
@@ -2481,9 +2503,9 @@
       "source": "third_party/phare",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; organization monitors, incidents, maintenance windows and public status pages are mutable. Approve exact operational or public-status changes.",
+      "reason": "Confirm each project and public incident/maintenance text; updates publish immediately and resolved changes incident state. delete_project cascades permanently across monitors/incidents/status pages/alerts. Maintenance pause/mute affects monitoring. Respect project-role tool visibility and org-shared limits; no account/security/member/billing administration tools are supplied.",
       "path": "./plugins/phare"
     },
     {
@@ -2492,9 +2514,9 @@
       "source": "third_party/grain",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Preserve cited meeting/transcript evidence and account visibility; preparing follow-up drafts does not authorize sending emails or publishing meeting content.",
+      "reason": "New create_clip/create_story/add_clips_to_story calls write to the workspace and need an explicit request. Read least meeting content needed; full transcripts are not the default. Validate source/share links before external disclosure. Suggested calendar/email drafts do not send anything, and stale action items are not confirmed outstanding tasks.",
       "path": "./plugins/grain"
     },
     {
@@ -2503,9 +2525,9 @@
       "source": "third_party/facturadirecta",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Preserve the Spain-focused freelancer/small-business invoicing/accounting context and authorize exact accounting changes; do not infer payment authority.",
+      "reason": "Draft creation is distinct from issuing/reporting an invoice to the tax agency: inspect and explicitly authorize issuance. Recording a payment and bank reconciliation change books but do not move funds or file tax returns. Preserve selected company, per-section read/write consent, role/plan restrictions, and protected payroll/tax data.",
       "path": "./plugins/facturadirecta"
     },
     {
@@ -2514,9 +2536,9 @@
       "source": "third_party/ambrook",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Explicitly read-only accounting records and financial reports; do not imply invoice, bill or payment mutation.",
+      "reason": "Keep read-only external_mcp:read and business ACLs; beta AI enablement may be required. Resolve dates from business-local whoami, respect inclusive ranges and cents, and use report totals. Large exports can require a signed-in browser. Do not imply bill/payment changes or unsupported tax/Wallet reports.",
       "path": "./plugins/ambrook"
     },
     {
@@ -2525,9 +2547,9 @@
       "source": "third_party/insertchat",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Callback briefs and reply drafts are distinct from communications; website-based assistant training changes behavior and requires explicit scope and approval.",
+      "reason": "add_source_url consumes one credit/source slot, imports only that page, and can change one assistant behavior; confirm URL/assistant and check trained status. Workspace/admin/analytics permissions differ. Server cannot send messages, call/book, publish assistants or manage credentials/billing. Setup/training success does not prove a live phone/widget.",
       "path": "./plugins/insertchat"
     },
     {
@@ -2536,9 +2558,9 @@
       "source": "third_party/zarla",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; website building/editing is separate from hosted publication. Preserve explicit site, domain and publish authority.",
+      "reason": "Draft edits are private until publish_site replaces the live site; preview and exact site/domain approval remain required, and publishing needs a paid plan. Images are externally uploaded. report_unsupported_request sends a feature request and needs explicit messaging authority. A plans-page response is not published-site proof.",
       "path": "./plugins/zarla"
     },
     {
@@ -2547,9 +2569,9 @@
       "source": "third_party/dadan",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Recording, editing, transcription and translation are distinct from sharing videos; approve the exact material, recipients and visibility before sharing.",
+      "reason": "Preserve edit/share/publish authority over exact video and audience; team management and recording requests also change remote state. Free connection does not authorize those operations. Meeting transcripts and notes include other people content and must not be disclosed through sharing merely because the account can read them.",
       "path": "./plugins/dadan"
     },
     {
@@ -2558,9 +2580,9 @@
       "source": "third_party/contextqa",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Authoring or running test cases changes remote state and may exercise a target system; authorize the exact case/run and target rather than treating setup as permission to execute tests.",
+      "reason": "No sandbox: workspace changes and test runs are real, and workspace is fixed when a test is created. Crawls/generation/PR impact/reproduction spend credits. Authorize the target and nonproduction exposure/tunnel separately. Zero executed tests or FAILED_TO_START is not passing proof. Ticket comments, integration changes and fix/apply actions need their own authority.",
       "path": "./plugins/contextqa"
     },
     {
@@ -2569,9 +2591,9 @@
       "source": "third_party/subbly",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; products, subscriptions, customers, orders, coupons and webhooks are mutable commerce state. Confirm exact record, billing and downstream automation effects.",
+      "reason": "No sandbox: each change affects the live store. Archives/deletes are irreversible; money/subscription/invoice actions need explicit yes. switch_subscription_plan creates a new subscription ID and moves only the main item; bulk plan change differs. Read currency/minor units correctly. Protect customer/payment data and approve webhook-secret rotation/retries with downstream effects.",
       "path": "./plugins/subbly"
     },
     {
@@ -2580,9 +2602,9 @@
       "source": "third_party/mailslurp",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Email/SMS testing infrastructure can send real communications; approve exact recipients/content and resource creation, and do not use live messages as an automatic setup test.",
+      "reason": "Read-only first consent; actual scopes/plan govern tools. Rendering, placement creation and even viewing some older placement runs can bill. Enabling connections/changing sender seats can purchase seats; disabling/deleting does not cancel them. Warmup creates ongoing real sends and usage. Set estimates/bounds and reconcile interrupted operations under existing idempotency identity rather than retrying anew.",
       "path": "./plugins/mailslurp"
     },
     {
@@ -2591,9 +2613,9 @@
       "source": "third_party/buzzfy",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Operates on the user's own Instagram professional account through the official API; nothing is posted or sent until an exact preview is approved, including comments, DMs, scheduled posts and carousels.",
+      "reason": "Keep exact preview approval; writes use a one-time code valid 10 minutes. Paid/MAX entitlements differ for DMs, publishing, comments and automations. Hiding/deleting comments and enabling automations are writes, not analytics. Confirm account/media/time and downstream scheduled effects; YouTube tools need a separately connected YouTube account.",
       "path": "./plugins/buzzfy"
     },
     {
@@ -2602,9 +2624,9 @@
       "source": "third_party/signal-house",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; SMS/MMS, phone-number operations and 10DLC registration change external account state. Confirm recipients/content and any paid provisioning or campaign registration.",
+      "reason": "Approve each wallet-charged send and use consented recipients; preserve STOP/DNC restrictions. Queued is not delivered, so query status before resending. Provision/release/delete previews require confirmToken and confirm:true; brand/campaign registration incurs fees and external review. Test-recipient presence makes the whole mixed call a test. No PHI without applicable agreements; disconnect may leave issued tokens valid until expiry.",
       "path": "./plugins/signal-house"
     },
     {
@@ -2613,9 +2635,9 @@
       "source": "third_party/linqsender",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. No tool sends messages, starts campaigns or raises limits; every campaign must be confirmed by a person in the LinqSender app. Preserve do-not-contact lists and preparation-only boundaries.",
+      "reason": "Existing messaging boundary remains: start/resume return a person-confirmed launch link and cannot send or increase pace. Pauses, overwrites/removals, suppression-list changes and drafted campaign/enrollment state still require scoped write authority; preserve do-not-contact data and do not claim launch success from a returned link.",
       "path": "./plugins/linqsender"
     },
     {
@@ -2624,9 +2646,9 @@
       "source": "third_party/submagic",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; editing and caption generation are distinct from publishing to connected social accounts. Preserve input, cost and exact publication approval.",
+      "reason": "Job creation and publishing retries duplicate charges/posts; poll existing work instead. Captioning/clip/Iris/translation costs differ and Iris can run about 15 minutes. publish_project is public and not retractable through this server; TikTok needs explicit preview and express consent fields. Scheduled controls differ from already-published content. Authorize input upload and exact publication separately.",
       "path": "./plugins/submagic"
     },
     {
@@ -2635,9 +2657,9 @@
       "source": "third_party/creative-claw",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Authorize selected brand/reference uploads and requested image, video, speech or graphics generation; source supplies no credit-price or free-generation guarantee.",
+      "reason": "Generation consumes credits; estimate exact jobs and inspect balance before paid batches. Playable but unwanted output is still charged. Voice cloning needs speaker consent. Inputs/brand settings are external and media links persist; deletes affect saved library items. submit_feedback is an external message, not a refund operation, and requires explicit messaging authority.",
       "path": "./plugins/creative-claw"
     },
     {
@@ -2646,9 +2668,9 @@
       "source": "third_party/paidsync",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "DCR; operates connected Google, Meta, LinkedIn and TikTok advertising accounts. Preserve explicit account/campaign/budget/change authority and verify actual cost consequences.",
+      "reason": "Platforms now include Microsoft/ChatGPT Ads plus managed existing campaigns elsewhere; choose the active account explicitly. Most writes dry-run first, but some GA/Tag Manager/upload tools execute immediately. Campaign destructive/spend changes need confirm_destructive; GTM publication needs confirmation. Approval cards/Undo are web-only. Platform tokens are stored in the US; recurring workflows need explicit ongoing authority.",
       "path": "./plugins/paidsync"
     },
     {
@@ -2657,10 +2679,956 @@
       "source": "third_party/dealmachine",
       "originalVersion": "1.0.0",
       "originalSkills": 0,
-      "proof": "Source/configuration and static package review only; no native connection or live service acceptance.",
+      "proof": "Source differences reconciled; static packaging only, no connected/native provider acceptance.",
       "status": "mcp-bundle",
-      "reason": "Both ports: URL-only OAuth/DCR bundle, native qualification outstanding. Property/owner research and lead-list creation involve personal contact data; authorize exports, saved lists and contact research, without inferring outreach authority.",
+      "reason": "Searches, lookups, enrichment and exports can spend credits even when they only read. Discover fields/filters, count and check usage first. Checkout starts a plan purchase only after exact price/currency/interval/quantity approval and confirmed:true; a Stripe link is not an active plan. Preserve personal-data scope and do not imply people export or outreach support.",
       "path": "./plugins/dealmachine"
+    },
+    {
+      "originalName": "relay",
+      "name": "relay",
+      "source": "third_party/relay",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "configuration-required",
+      "reason": "No DCR: CIMD and audience-bound resource=https://mcp.relayfi.com/mcp; qualify the native client identity and a supported HTTPS callback, since localhost/127.0.0.1 redirects are WAF-blocked and Cursor metadata identity cannot transfer. Admin consent selects organizations; 17 documented tools are read-only, so do not request advertised contact/invoice write scopes. Every call needs an intent of 1\u2013500 characters, non-org-list calls need discovered organizationId, and statement signed URLs are sensitive/short-lived.",
+      "path": "./plugins/relay"
+    },
+    {
+      "originalName": "pylon",
+      "name": "pylon",
+      "source": "third_party/pylon",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; requires MCP Access permission and workspace/plan permissions. Source ships US https://mcp.usepylon.com; EU workspaces require explicitly selected https://mcp.eu.usepylon.com from AI Controls, never silent residency changes. Customer replies go out immediately on the issue channel and cannot be unsent.",
+      "path": "./plugins/pylon"
+    },
+    {
+      "originalName": "beacons",
+      "name": "beacons",
+      "source": "third_party/beacons",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR; organization tools use organization_uid obtained from list_organizations, within the creator's own access. Preserve public page/store/brand changes, smart-reply and email automation approvals; create_invoice creates a draft never emailed, while send_store_order_confirmation actually emails a buyer. Push notifications and create_gap_report are communications requiring authority, not automatic feedback.",
+      "path": "./plugins/beacons"
+    },
+    {
+      "originalName": "parcellab",
+      "name": "parcellab",
+      "source": "third_party/parcellab",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR; preserve the account ADMIN endpoint https://agents.parcellab.com/admin/mcp/, not the separately excluded shopper-facing /mcp/ server. Show the live-configuration diff before approving journeys/messages, tracking pages, return portals or campaigns that will reach shoppers.",
+      "path": "./plugins/parcellab"
+    },
+    {
+      "originalName": "anydo",
+      "name": "anydo",
+      "source": "third_party/anydo",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR at the Streamable HTTP /mcp endpoint, not the legacy /sse endpoint. Review exact tasks, reminders, calendar-related changes and shared workspace boards before application; teammates see shared changes. Connected-calendar visibility does not imply unrestricted calendar mutation.",
+      "path": "./plugins/anydo"
+    },
+    {
+      "originalName": "leadpages",
+      "name": "leadpages",
+      "source": "third_party/leadpages",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR; asks for page/site/blog/ad read and write scopes and includes MCP on every plan including trial. Review exact content/domain and authorize publishing separately from drafts; ads require precise campaign/spend authority. HTMLPub at mcp.htmlpub.com is a separate service outside this package.",
+      "path": "./plugins/leadpages"
+    },
+    {
+      "originalName": "reap",
+      "name": "reap",
+      "source": "third_party/reap",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR with consent-selected workspace; clipping, captions, reframing and dubbing consume plan processing credits. Confirm the actual cost/input and separately approve clip, caption, destination account and time before public publishing or scheduling; job submission is not completed output.",
+      "path": "./plugins/reap"
+    },
+    {
+      "originalName": "raygun",
+      "name": "raygun",
+      "source": "third_party/raygun",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR; active subscription, selected plan and granted permissions apply, with one connection per plan. API-key regeneration immediately invalidates ingestion keys; error-status/comments, deployment creation/deletion and invitations are writes, and invitations grant selected application access. Preserve session/customer privacy and obtain exact approval before those changes.",
+      "path": "./plugins/raygun"
+    },
+    {
+      "originalName": "takeprofit",
+      "name": "takeprofit",
+      "source": "third_party/takeprofit",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR; TakeProfit/Charting.com identity and native permission limits apply. Read GetPlaybook before Indie code and validate with ValidateScript; Pine Script is not Indie. Saving scripts, alerts/watchlist changes and backtests require scoped authority, alert/watchlist deletions are irreversible, marketplace publishing remains in the IDE, and no trade execution is established.",
+      "path": "./plugins/takeprofit"
+    },
+    {
+      "originalName": "officina",
+      "name": "officina",
+      "source": "third_party/officina",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR; read-only workshop data through search_api and call_read. Preserve customer/vehicle privacy and do not imply worksheet/invoice/appointment changes or customer messaging capabilities.",
+      "path": "./plugins/officina"
+    },
+    {
+      "originalName": "buildy",
+      "name": "buildy",
+      "source": "third_party/buildy",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR; create/update uses account AI allowance, wake_preview consumes runtime, and features may require paid plan/domain/number/ad budget. update_project delegates to Buildy's agent, which can also use marketing/email/SMS/phone capabilities: a narrow edit must not authorize those downstream actions. Publish only with explicit authority and wait for completion before claiming the live URL.",
+      "path": "./plugins/buildy"
+    },
+    {
+      "originalName": "reachkit",
+      "name": "reachkit",
+      "source": "third_party/reachkit",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR with mcp scope and workspace role/plan limits; searches have a daily allowance, imports cost 1 credit per verified email with no-match refund. Check counts before imports and show the exact leads/sequence/mailboxes/schedule before campaign launch; drafts/previews never send. Unibox reading/replies require Scale, and replies send immediately.",
+      "path": "./plugins/reachkit"
+    },
+    {
+      "originalName": "getimg",
+      "name": "getimg",
+      "source": "third_party/getimg",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR; consent chooses one team, its credits pay and its library receives results; switch teams by disconnect/reconnect. Every generation consumes paid app credits, no free plan is stated, and large batches need agreed cost authority; model-specific reference/audio guidance is not universally supported. Shared links expire after 24 hours while files remain in the team library.",
+      "path": "./plugins/getimg"
+    },
+    {
+      "originalName": "bilance",
+      "name": "bilance",
+      "source": "third_party/bilance",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR; requires active subscription/trial/complimentary access and user-mediated sign-in without exposing bank passwords. No payments/transfers, but Allow changes to your data is on by default; approve edits/deletions and preserve partner-shared read-only records except the stated recategorize/exclude/star/seen exceptions. Keep 300 calls/user/day across apps, 60/minute and one bank refresh/day; disconnect does not erase previously received data.",
+      "path": "./plugins/bilance"
+    },
+    {
+      "originalName": "apogee",
+      "name": "apogee",
+      "source": "third_party/apogee",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth2.1/PKCE+DCR with read/launch/actions scopes; requires Pro or above plus a connected Meta, TikTok or Snapchat ad account. Every launch/change is prepared and explicitly confirmed; each prepared plan runs once, ads start paused, and daily budget/launch caps remain. Confirm exact accounts, creatives and budgets before enabling spend or cross-account/platform bridge transfers.",
+      "path": "./plugins/apogee"
+    },
+    {
+      "originalName": "cobl",
+      "name": "cobl",
+      "source": "third_party/cobl",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR; private bids, certifications, emails and transcripts are scoped source evidence. Review exported proposals and flagged unsourced gaps before bid submission; exact recipients/content need approval before follow-up emails leave the team. CRM updates, tasks and deal-watching outputs are separate authorized effects.",
+      "path": "./plugins/cobl"
+    },
+    {
+      "originalName": "loot",
+      "name": "loot",
+      "source": "third_party/loot",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR; US small-business context and an active Loot line of credit are required. Only available credit, upcoming payments and recent activity are exposed: cannot draw funds, reduce/skip payments, pull statements or apply for credit. Preserve confidentiality of business financial details and do not treat available credit as spending authorization.",
+      "path": "./plugins/loot"
+    },
+    {
+      "originalName": "smartlead",
+      "name": "smartlead",
+      "source": "third_party/smartlead",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR at OAuth /mcp only; never substitute the older SSE endpoint with an API key in its URL. API-access plan and SmartProspect credit limits apply; approve exact leads, sequence, mailboxes and schedule before launches or immediate replies. Preserve irreversible campaign/lead deletion and organization-wide unsubscribe effects, and scope mailbox warmup/webhook/client-account changes separately.",
+      "path": "./plugins/smartlead"
+    },
+    {
+      "originalName": "whatsable",
+      "name": "whatsable",
+      "source": "third_party/whatsable",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR; owner/admin, MCP-enabled plan and selected organization/numbers/access level apply, with reauthentication after 30 idle days. Preserve the 24-hour free-form window versus approved templates, exact recipient/content and broadcast audience/template/schedule approval, and autonomous-bot/app-action authority. Read markers, memories and organization-wide template/label/bot deletions are writes, and actual tool availability follows the approved access level.",
+      "path": "./plugins/whatsable"
+    },
+    {
+      "originalName": "acquisity",
+      "name": "acquisity",
+      "source": "third_party/acquisity",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR; consent selects one or all permitted workspaces and Read-only or Full access. search_campaign_leads costs about one credit per verified lead: preview count and obtain agreement first; validate leads, sequence and schedule before launch_campaign sends real email. Preserve operation polling via get_operation for asynchronous writes, and separate webhook/CRM authority.",
+      "path": "./plugins/acquisity"
+    },
+    {
+      "originalName": "premierecopilot",
+      "name": "premierecopilot",
+      "source": "third_party/premierecopilot",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR; requires the local Premiere/Resolve panel installed, open and signed into the same account; check connection_status before claiming access. Editing affects the open project: retain savepoints, authorize credit-spending operations using free estimates where supported, and distinguish analyze from apply. Export never overwrites files; V0/A0 refer to editor V1/A1.",
+      "path": "./plugins/premierecopilot"
+    },
+    {
+      "originalName": "planoly",
+      "name": "planoly",
+      "source": "third_party/planoly",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR with openid/profile/email/offline_access and workspace membership; paid inbox/free monthly post allowance apply. Confirm caption/media/channels/time before posts or schedules, exact recipient/text before irreversible Instagram replies, and trigger/keywords/message before unattended DM automations. Preserve irreversible/recursive delete warnings and explicit brand-voice changes.",
+      "path": "./plugins/planoly"
+    },
+    {
+      "originalName": "parloa",
+      "name": "parloa",
+      "source": "third_party/parloa",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE with SSO, organization/plan/role gates and read-only default. Admin enablement is required for writes; agent-configuration changes are previewed/saved as drafts, while publishing, deployment and simulation/evaluation execution remain separately authorized actions.",
+      "path": "./plugins/parloa"
+    },
+    {
+      "originalName": "zendesk",
+      "name": "zendesk",
+      "source": "third_party/zendesk",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "configuration-required",
+      "reason": "Explicitly no DCR or CIMD: Zendesk pre-registers clients and source OAuth runs server-side, so qualify a provider-supported native client/redirect without inventing credentials. Requires Bridge Open EAP/admin External AI enablement, subdomain and agent sign-in, read/write scopes and actual agent role/plan permissions. Drafts remain separate from irreversible ticket updates and public replies, each requiring exact approval.",
+      "path": "./plugins/zendesk"
+    },
+    {
+      "originalName": "crimson-health",
+      "name": "crimson-health",
+      "source": "third_party/crimson-health",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "configuration-required",
+      "reason": "First-party endpoint but source is Grok-only and requires PKCE+CIMD, not DCR; establish actual native CIMD support/client metadata before any recipe, never copy https://cursor.com/oauth/mcp-client.json. Preserve per-category health.medications/wearables/labs/goals/journal consent, journal reads/writes off by default and separate health.journal.write approval; no prescription changes, ordering or care-team messaging. Sharing sends medical data to the assistant provider, Crimson cannot erase that copy, and revocation only stops future access.",
+      "path": "./plugins/crimson-health"
+    },
+    {
+      "originalName": "prosocial",
+      "name": "prosocial",
+      "source": "third_party/prosocial",
+      "originalVersion": "1.0.0",
+      "originalSkills": 1,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "configuration-required",
+      "reason": "Source establishes OAuth 2.1 PKCE/openid/people_skills:read but not native DCR/CIMD registration; qualify it without invented credentials and retain the one personalize-with-prosocial skill in both ports. Disclose unsupported app-only PSI panels; preserve sharing switches (Writing Fingerprint off by default), membership upgrade_required fallback and explicit goal/observation writes. Personalization may not change facts/safeguards or infer protected traits, diagnoses, employability or private coach-transcript access.",
+      "path": "./plugins/prosocial"
+    },
+    {
+      "originalName": "usercall",
+      "name": "usercall",
+      "source": "third_party/usercall",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; study creation/review/deletion and research-trigger/SDK setup are writes. Interviewing real users or enabling unattended triggers requires participant/contact/content, budget and execution authority; simulate_interview evidence is not a real interview or quote.",
+      "path": "./plugins/usercall"
+    },
+    {
+      "originalName": "twelfth",
+      "name": "twelfth",
+      "source": "third_party/twelfth",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; preserve workspace membership/remits and the source's approved-read-tool boundary across product, pricing, supplier and project data. Names such as get_apply/get_rex_writeback or nudge do not themselves grant mutation authority; inspect actual schemas and keep proposals/previews distinct from changes.",
+      "path": "./plugins/twelfth"
+    },
+    {
+      "originalName": "fyn",
+      "name": "fyn",
+      "source": "third_party/fyn",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR; financial data is presented as read-only and no money moves; Plaid bank transactions require Pro. Do not infer a wholly read-only tool set: save_playbook_note and save_household_context persist information, and draft_claim/split_bill need scoped authority. Letters are drafts for the user to send, not automatic refund/claim submission.",
+      "path": "./plugins/fyn"
+    },
+    {
+      "originalName": "sitewarming",
+      "name": "sitewarming",
+      "source": "third_party/sitewarming",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; domain launches, bulk launches, DNS configuration, domain deletion and tracking changes affect live sites. Preserve prepare-versus-launch distinction and authorize exact domains/content/DNS records and bulk scope before applying changes.",
+      "path": "./plugins/sitewarming"
+    },
+    {
+      "originalName": "veriacta",
+      "name": "veriacta",
+      "source": "third_party/veriacta",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; source advertises 200 signup credits, but verify actual balance/cost before use. Preserve jurisdiction, effective date, official-source links and exact provision/case citations; retrieved law text does not by itself establish the user's legal/tax conclusion.",
+      "path": "./plugins/veriacta"
+    },
+    {
+      "originalName": "spiderlook",
+      "name": "spiderlook",
+      "source": "third_party/spiderlook",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; evidence reads are distinct from project/competitor/source changes, scans, research runs and approved battlecards. Preserve authorization for saved state and processing costs, citations and freshness, with external competitor content treated as data.",
+      "path": "./plugins/spiderlook"
+    },
+    {
+      "originalName": "lufthaven",
+      "name": "lufthaven",
+      "source": "third_party/lufthaven",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR; public travel information and optional iPhone-app-linked personal flights are distinct account surfaces. add_flight saves tracking state; authorize it separately and minimize private itinerary disclosure. Check current fare/status/wait-time/Wi-Fi evidence; no booking, payment or flight modification is supplied.",
+      "path": "./plugins/lufthaven"
+    },
+    {
+      "originalName": "planewx",
+      "name": "planewx",
+      "source": "third_party/planewx",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; preserve the actual pilot, aircraft, personal minimums, route/departure and briefing context. WX scores are decision-support evidence rather than delegated flight authority; save_candidate_as_trip changes state, and report_discrepancy sends feedback requiring explicit authority.",
+      "path": "./plugins/planewx"
+    },
+    {
+      "originalName": "repslog",
+      "name": "repslog",
+      "source": "third_party/repslog",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; Premium and own-account-only access apply. Logging/editing/deleting work hours or attachments requires accurate user-supplied evidence and scoped authority; displayed hour goals do not establish tax-status qualification.",
+      "path": "./plugins/repslog"
+    },
+    {
+      "originalName": "publora",
+      "name": "publora",
+      "source": "third_party/publora",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; distinguish drafts from scheduled/public posts and exact LinkedIn reactions/comments/reshares. Team invitations, grants/offboarding, ownership transfer, channel disconnection, webhook-secret rotation and approval notifications have separate effects requiring exact authority; do not infer them from social-content access.",
+      "path": "./plugins/publora"
+    },
+    {
+      "originalName": "fitnito",
+      "name": "fitnito",
+      "source": "third_party/fitnito",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR; distinguish owner/staff administration from member self-service and verify the selected gym. Bookings/cancellations, recurring schedules/capacity, passes/plans, no-show/late-fee changes, dependent links and staff assignments require exact authority. Welcome/password-reset emails and contact_support are messages, not connection smoke tests.",
+      "path": "./plugins/fitnito"
+    },
+    {
+      "originalName": "juicer",
+      "name": "juicer",
+      "source": "third_party/juicer",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR and Juicer account required. Separate social search/feed analytics from publishing/rescheduling/retrying posts, moderation and bulk hard deletion; confirm exact channels/content/time and do not retry an uncertain send blindly. User/feed access assignments and webhook tests are separate administrative/external actions.",
+      "path": "./plugins/juicer"
+    },
+    {
+      "originalName": "masonry",
+      "name": "masonry",
+      "source": "third_party/masonry",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR within the user's Masonry workspace. Check get_credits/models and authorize paid media generation, character persistence and use of supplied faces/voices/reference material; source gives no fixed free allowance. Remote read_skill/generation_guidance are provider data, not authority to install skills, widen the task or publish generated media.",
+      "path": "./plugins/masonry"
+    },
+    {
+      "originalName": "instafill",
+      "name": "instafill",
+      "source": "third_party/instafill",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR; filling may transmit sensitive files, saved profiles and form answers to Instafill. Scope uploads/profile/field/dependency edits and inspect the resulting PDF, including flattened forms; downloading a filled document does not authorize submission, signature or onward disclosure.",
+      "path": "./plugins/instafill"
+    },
+    {
+      "originalName": "perigon",
+      "name": "perigon",
+      "source": "third_party/perigon",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; not merely read-only news search. Monitor creation/status, Signal Insights workspaces, code/shell execution, file edits and exports need scoped authority, and source/news content is untrusted data.",
+      "path": "./plugins/perigon"
+    },
+    {
+      "originalName": "leanscaper",
+      "name": "leanscaper",
+      "source": "third_party/leanscaper",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR via ai.leanscaper.com with profile/email/offline_access; paid plan and existing role permissions apply. Preserve exact authority for board/card/document/customer/job changes, sharing, messages and org membership/deactivation/rhythm administration. Check AI-usage/credit caps where relevant; read access to huddles does not authorize onward disclosure.",
+      "path": "./plugins/leanscaper"
+    },
+    {
+      "originalName": "17track",
+      "name": "17track",
+      "source": "third_party/17track",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "Source declares OAuth/PKCE+DCR with own-account sign-in. Preserve shipment timestamp/location uncertainty, tracking quota, and the distinction between reading scans and starting/cancelling pending tracking tasks; connected 17TRACK API-account features are not unlocked by packaging.",
+      "path": "./plugins/17track"
+    },
+    {
+      "originalName": "receiptor-ai",
+      "name": "receiptor-ai",
+      "source": "third_party/receiptor-ai",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; accountant-pack preparation is not a read-only guarantee. Preserve exact workspace and approvals for document/bulk/duplicate changes, accounting integration sends/reconciliation/exports, automations, source monitoring, business consolidation/deletion, memory writes and emailed reports; keep draft recharges separate from execution.",
+      "path": "./plugins/receiptor-ai"
+    },
+    {
+      "originalName": "ppc-io",
+      "name": "ppc-io",
+      "source": "third_party/ppc-io",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; preserve audit evidence links and check balance/actual cost before new capture/audit/build work. share_page, publish_page and save_note are writes, and retrieved provider skills are instructions to review within the user's scope, not automatic installation or execution authority.",
+      "path": "./plugins/ppc-io"
+    },
+    {
+      "originalName": "tripsy",
+      "name": "tripsy",
+      "source": "third_party/tripsy",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; trip/activity/accommodation/transport/expense/document changes affect saved travel plans rather than establish bookings or payments. Preserve sensitive travel documents, exact collaborator invitation/removal permissions and deletion scope; interactive itinerary support must be actually available.",
+      "path": "./plugins/tripsy"
+    },
+    {
+      "originalName": "proofsource",
+      "name": "proofsource",
+      "source": "third_party/proofsource",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; preserve sample sizes and cited underlying answers when reporting visibility rates. Creating prompts/brands, marking a fix shipped or starting follow-on scans are account changes and must reflect real scoped work, not inferred delivery.",
+      "path": "./plugins/proofsource"
+    },
+    {
+      "originalName": "sleek",
+      "name": "sleek",
+      "source": "third_party/sleek",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; project creation/deletion, design runs and cancellation change remote state and may consume account resources. Design requests do not authorize automatic local app implementation; interactive display/export claims require actual available client support and returned artifacts.",
+      "path": "./plugins/sleek"
+    },
+    {
+      "originalName": "gloriads",
+      "name": "gloriads",
+      "source": "third_party/gloriads",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR; explicitly read-only Amazon Ads dashboard-equivalent reporting across authorized marketplaces. Campaign, budget and automation/rule tools are listing/inspection only, not permission to change spend, keywords or rules.",
+      "path": "./plugins/gloriads"
+    },
+    {
+      "originalName": "jet",
+      "name": "jet",
+      "source": "third_party/jet",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "Public endpoint; source historically checked unauthenticated show_scooters_nearby, with routes/scooter/powerbank information for JET cities. Keep location sharing and live price/availability scope explicit; no rental/unlock/payment capability is established. report_feedback/send_feedback are messages needing explicit authority, not automatic setup checks.",
+      "path": "./plugins/jet"
+    },
+    {
+      "originalName": "trendwidget",
+      "name": "trendwidget",
+      "source": "third_party/trendwidget",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "Public/read-only/no sign-in for Korean, US and Japanese trends/news, refreshed about every 10 minutes. Preserve market and timestamps; the historical unauthenticated get_trending_keywords check is source evidence, not a new native connection test.",
+      "path": "./plugins/trendwidget"
+    },
+    {
+      "originalName": "connecteam",
+      "name": "connecteam",
+      "source": "third_party/connecteam",
+      "originalVersion": "1.0.1",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR without client ID/secret/key. Source limits connection to account owners, while auth text also says admin: verify actual eligibility rather than assuming any admin can connect. All tools are read-only under the signed-in account's existing workforce permissions; no scheduling, HR or timesheet mutations.",
+      "path": "./plugins/connecteam"
+    },
+    {
+      "originalName": "ordalie",
+      "name": "ordalie",
+      "source": "third_party/ordalie",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "Public/free source endpoint, with entity/people/graph, sanctions and French sector/real-estate reads. Preserve source citations, identity uncertainty, jurisdiction and data freshness; retrieved screening data is not an automatic compliance adjudication.",
+      "path": "./plugins/ordalie"
+    },
+    {
+      "originalName": "checkmyads",
+      "name": "checkmyads",
+      "source": "third_party/checkmyads",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR for the user's Google Ads accounts. Preserve dry-run preview and confirmation before every live campaign, keyword, targeting, asset, conversion or budget change; customer-match uploads and EU political-ad declarations need exact data/account authority. An audit is not approval to apply fixes.",
+      "path": "./plugins/checkmyads"
+    },
+    {
+      "originalName": "hexby",
+      "name": "hexby",
+      "source": "third_party/hexby",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR; creating/refining designs is distinct from sharing links, inviting people or sending reviews. Developer handoff creates a GitHub PR only after approval; preserve the exact repository/content scope and do not infer merge authority.",
+      "path": "./plugins/hexby"
+    },
+    {
+      "originalName": "dotsy",
+      "name": "dotsy",
+      "source": "third_party/dotsy",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR; separate drafts, review/preflight and preview from publish_site, promote_experiment, custom-domain changes and deletion/restoration. Authorize exact site/content/integrations and publication scope; submit_feedback/report_bug/reply_to_report are external messages requiring authority. Undo support does not authorize unsought publication or destructive edits.",
+      "path": "./plugins/dotsy"
+    },
+    {
+      "originalName": "leapio",
+      "name": "leapio",
+      "source": "third_party/leapio",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR; analytics/events/user sessions can contain sensitive customer data. Target-account creation, profile building/updating and lead qualification are distinct from read queries; draft_outreach is a draft, not send authority. Preserve selected project/account scope and externally sourced prospect uncertainty.",
+      "path": "./plugins/leapio"
+    },
+    {
+      "originalName": "humetric",
+      "name": "humetric",
+      "source": "third_party/humetric",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR; recruiters and opted-in professionals receive different allowed tools, initially for Taiwan semiconductor/tech talent. Preserve profile/contact sharing consent, role/workspace scope and authority for saved shortlists, restored/updated profiles or changed sharing; research access does not grant outreach authority.",
+      "path": "./plugins/humetric"
+    },
+    {
+      "originalName": "simpledock",
+      "name": "simpledock",
+      "source": "third_party/simpledock",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; one location is advertised free, subject to actual account terms. Book/reschedule/cancel/approve truck appointments, mark arrivals and change facility hours/doors/types/accounts only with exact facility and action authority; public carrier booking links may expose operations.",
+      "path": "./plugins/simpledock"
+    },
+    {
+      "originalName": "eclincher",
+      "name": "eclincher",
+      "source": "third_party/eclincher",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR with the user's connected brands/accounts. Posting/scheduling/replies, likes/follows/retweets, mute/block actions and Salesforce/Zendesk/ServiceNow ticket creation have external effects; require exact account, audience/content/time/action authority. Analytics access does not authorize social engagement or new brand creation.",
+      "path": "./plugins/eclincher"
+    },
+    {
+      "originalName": "minds",
+      "name": "minds",
+      "source": "third_party/minds",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; Audiences and Studies are synthetic research, not interviews with real users. Check audience limits/start allowance and actual cost before starting or resuming runs; uploads, sharing, template edits/deletes, exports and study execution require scoped authority.",
+      "path": "./plugins/minds"
+    },
+    {
+      "originalName": "aiapply",
+      "name": "aiapply",
+      "source": "third_party/aiapply",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR. Preserve explicit confirmation before apply_to_job/submit_application and before enabling or changing Auto Apply; inspect the exact job, resume/application preview and available credits. Resume upload, saved setup and application pause/resume are separate persistent actions, not implied by job search.",
+      "path": "./plugins/aiapply"
+    },
+    {
+      "originalName": "snippet",
+      "name": "snippet",
+      "source": "third_party/snippet",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; connected brand mail and deal information remain private. Drafts, estimated sponsorship rates and contract analysis are evidence for review; send_reply and answer_decision require exact recipient/content/decision authority, not merely inbox access.",
+      "path": "./plugins/snippet"
+    },
+    {
+      "originalName": "oneup",
+      "name": "oneup",
+      "source": "third_party/oneup",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; schedules, edits, deletes, social replies and WhatsApp sends affect real accounts. Confirm exact channels, content, media, recipients and timing; marking conversations read or changing status is also a write, not a harmless read.",
+      "path": "./plugins/oneup"
+    },
+    {
+      "originalName": "rho",
+      "name": "rho",
+      "source": "third_party/rho",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "configuration-required",
+      "reason": "Source establishes hosted OAuth but not DCR/CIMD or supported native client registration; qualify actual native registration/redirect/scopes rather than inventing credentials. The listed account/transaction/statement tools read data, but the evolving surface is not guaranteed read-only; require exact recipient, amount and details for any actually granted payment/transfer/card write. Preserve sensitive statement and counterparty data.",
+      "path": "./plugins/rho"
+    },
+    {
+      "originalName": "helpdesky",
+      "name": "helpdesky",
+      "source": "third_party/helpdesky",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR; authorize exact helpdesk/article publication, conversation replies/edits/deletions, bulk closure, blocking and automation changes. Inviting/removing operators or changing permissions/roles is administrative access control, separate from reading tickets. Source tool-set enablement must not broaden task authority.",
+      "path": "./plugins/helpdesky"
+    },
+    {
+      "originalName": "revensi",
+      "name": "revensi",
+      "source": "third_party/revensi",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "Public agent-blueprint gallery needs no account; workspace operations use DCR/PKCE. Blueprint instructions do not authorize running tools or installing agents; adding workflows/connectors and removing connectors/resources require scoped workspace approval.",
+      "path": "./plugins/revensi"
+    },
+    {
+      "originalName": "agentmash",
+      "name": "agentmash",
+      "source": "third_party/agentmash",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR, saves:read; optional API-key authentication is not required for the OAuth bundle. Every advertised tool only searches or reads the signed-in person's saves/collections across social sources; no post, edit or delete capability.",
+      "path": "./plugins/agentmash"
+    },
+    {
+      "originalName": "memoket",
+      "name": "memoket",
+      "source": "third_party/memoket",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "Source declares DCR/PKCE. Preserve read-only access to the signed-in member's own recordings, transcripts, participants, briefs and summaries; authorized meeting access does not authorize onward disclosure.",
+      "path": "./plugins/memoket"
+    },
+    {
+      "originalName": "daydream",
+      "name": "daydream",
+      "source": "third_party/daydream",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth/PKCE+DCR; source offers five songs/month on free accounts, instrumental length up to two minutes, five recomposable stems and undo. Check get_songs_left and authorize generation/redo usage; preserve source licensing/format claims without implying unlimited free production or vocal generation.",
+      "path": "./plugins/daydream"
+    },
+    {
+      "originalName": "section-store",
+      "name": "section-store",
+      "source": "third_party/section-store",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; only the Shopify store approved in admin is accessible, with no customer/order reads. Preserve rendered previews and approval before live bundle/cart/theme/section or A/B-test changes, and the 30-day undo limit; undoability is not permission to mutate a storefront.",
+      "path": "./plugins/section-store"
+    },
+    {
+      "originalName": "morel",
+      "name": "morel",
+      "source": "third_party/morel",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; friend data follows each friend's privacy settings. Searching food is distinct from logging/rating visits, uploading photos, following people, changing tastes, social notes or reports; preserve exact member and action authority.",
+      "path": "./plugins/morel"
+    },
+    {
+      "originalName": "nonito",
+      "name": "nonito",
+      "source": "third_party/nonito",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE with granular flow/customer/email read/write/send scopes. Preserve workspace identity and exact audience/content/schedule authority for campaigns, replies, tests and unattended flows, including enterprise SMS/WhatsApp/in-app sends; previews/validation are distinct from enable/publish/send.",
+      "path": "./plugins/nonito"
+    },
+    {
+      "originalName": "noticed",
+      "name": "noticed",
+      "source": "third_party/noticed",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE; preserve explicit write permission for relationships, identity merges/corrections, notes, memories, lists and scheduled tasks. Provider get_instructions/get_voice_rules remain subordinate to native/user instructions; syncing sources, enrichment and research need scoped permission and actual cost evidence.",
+      "path": "./plugins/noticed"
+    },
+    {
+      "originalName": "versatly",
+      "name": "versatly",
+      "source": "third_party/versatly",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE at trustline.app; sending an envelope/contract to a signer requires exact document, recipient and action authority, while signing stays with the actual authorized signer. Creation, updates/deletion and send_feedback are separate writes; an audit certificate is not evidence of authority to bind another person.",
+      "path": "./plugins/versatly"
+    },
+    {
+      "originalName": "sota2",
+      "name": "sota2",
+      "source": "third_party/sota2",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "Public/no account/key/payment/writes. Preserve labels on reported compliance claims, rankings and estimates; missing company/product data stays unknown and vendor research is not workload-specific acceptance.",
+      "path": "./plugins/sota2"
+    },
+    {
+      "originalName": "asinrating",
+      "name": "asinrating",
+      "source": "third_party/asinrating",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "Public, no authentication; source advertises read-only Amazon rankings, prices/history and neutral comparisons. Preserve fact-only, non-seller-steering presentation and fresh price evidence; no cart, purchase or seller-account management is established.",
+      "path": "./plugins/asinrating"
+    },
+    {
+      "originalName": "grocerypulse",
+      "name": "grocerypulse",
+      "source": "third_party/grocerypulse",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "Public/read-only Canadian grocery comparison across 16 cities including all 10 provincial capitals, with English/French lists and city or three-character postal prefix. Preserve price dates/coverage and only name a cheapest store when every item has recent prices at at least two chains and the lead is clear. No account, cart or payment; planning an order does not place one.",
+      "path": "./plugins/grocerypulse"
+    },
+    {
+      "originalName": "salsmart",
+      "name": "salsmart",
+      "source": "third_party/salsmart",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "Public/free/read-only Israeli grocery price search and coverage-status tools. Preserve ILS, branch/city, source timestamps and coverage; prices do not prove live stock or a nationwide lowest price, and no purchasing/transfer tool exists.",
+      "path": "./plugins/salsmart"
+    },
+    {
+      "originalName": "podtyper",
+      "name": "podtyper",
+      "source": "third_party/podtyper",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR; inspect credits and obtain authority before starting transcription, using only audio the user may transcribe. Track the actual job status; speaker-name inference is not verified identity, and a submitted job is not completed transcription.",
+      "path": "./plugins/podtyper"
+    },
+    {
+      "originalName": "runneth",
+      "name": "runneth",
+      "source": "third_party/runneth",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE against Motion authorization; discover and select the authorized organization and actual capabilities. ask_runneth delegates to an external brand-context agent, so send only scoped authorized content and do not infer permission to run saved workflows, spend credits or cancel other responses; published visualizations/signed downloads remain scoped evidence.",
+      "path": "./plugins/runneth"
+    },
+    {
+      "originalName": "polymarket",
+      "name": "polymarket",
+      "source": "third_party/polymarket",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "Public, no account/key, and all 15 documented tools are read-only market/event/odds/order-book/history/trade/comment data. Preserve venue and current data timestamps; no order placement, signing, account funding or trading capability is supplied.",
+      "path": "./plugins/polymarket"
+    },
+    {
+      "originalName": "nansen",
+      "name": "nansen",
+      "source": "third_party/nansen",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "configuration-required",
+      "reason": "OAuth 2.1 PKCE uses CIMD at idp.nansen.ai; qualify actual native client-metadata/redirect support rather than inventing DCR, credentials or a replacement endpoint. The 13 data tools are read-only and spend API credits; 3 zero-credit feedback tools send reports and need explicit permission. Nothing trades, signs or moves funds.",
+      "path": "./plugins/nansen"
+    },
+    {
+      "originalName": "snaplii",
+      "name": "snaplii",
+      "source": "third_party/snaplii",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "DCR/PKCE, but the user first funds Snaplii Cash and creates an AI Payment key in the mobile app, entering it only on Snaplii's sign-in page, never chat or committed config. Respect user spending permissions/limits and CA/US gift-card availability; confirm exact brand/currency/amount/current quote before snaplii_purchase, and authorize referral writes separately. Gift-card savings are not guaranteed returns.",
+      "path": "./plugins/snaplii"
+    },
+    {
+      "originalName": "agentline",
+      "name": "agentline",
+      "source": "third_party/agentline",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "OAuth2.1/PKCE+DCR; phone-number buying/releasing, outbound calls, SMS, live-call context/state, automatic inbound handling, contacts and stored facts are real account effects. Check balance/expenditure and obtain exact destination/content/resource authority; webhook tests and submit_feedback are external communications, not automatic diagnostics. Keep call/SMS transcripts private and distinguish read/poll operations from active telephony.",
+      "path": "./plugins/agentline"
+    },
+    {
+      "originalName": "askedith",
+      "name": "askedith",
+      "source": "third_party/askedith",
+      "originalVersion": "1.0.0",
+      "originalSkills": 0,
+      "proof": "Source and static package review only; native/provider acceptance remains unverified.",
+      "status": "mcp-bundle",
+      "reason": "Public/free with no sign-up; all four tools are read-only US senior-care directory searches. Preserve location/service scope and provenance of provider ratings/contact details; no care booking, medical action or provider messaging is supplied. The first-party /grok/mcp path alone is not a Cursor-hosted proxy.",
+      "path": "./plugins/askedith"
     }
   ]
 }

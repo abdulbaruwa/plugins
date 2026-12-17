@@ -1,8 +1,8 @@
 {
   "name": "plivo",
   "displayName": "Plivo",
-  "version": "1.0.0+claude.4158d303",
-  "description": "Send SMS and WhatsApp messages, make calls, and manage phone numbers on your Plivo account.",
+  "version": "1.0.0+claude.fc2369ef",
+  "description": "Send SMS, make calls, buy and manage phone numbers, diagnose failed calls and messages, and call any Plivo API operation with Plivo.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -15,8 +15,11 @@
     "sms",
     "whatsapp",
     "voice",
+    "calls",
     "phone numbers",
     "messaging",
+    "10dlc",
+    "telephony",
     "mcp"
   ],
   "icon": "./assets/logo.svg"

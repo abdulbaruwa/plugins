@@ -1,0 +1,23 @@
+{
+  "name": "agentmash",
+  "displayName": "AgentMash",
+  "version": "1.0.0+claude.0d1af16f",
+  "description": "AgentMash lets a person search the posts they saved on X, LinkedIn, Instagram, Reddit, YouTube, and Facebook.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://agentmash.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "agentmash",
+    "bookmarks",
+    "saved-posts",
+    "x",
+    "linkedin",
+    "reddit",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

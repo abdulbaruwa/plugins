@@ -1,0 +1,23 @@
+{
+  "name": "runneth",
+  "displayName": "Runneth",
+  "version": "1.0.0+claude.cef24dd6",
+  "description": "Runneth is Motion's creative strategy teammate. Connect it and your assistant hands off any question that depends on your brand's ads, so you get answers from your real results instead of general advice.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://runneth.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "runneth",
+    "motion",
+    "meta-ads",
+    "tiktok-ads",
+    "creative-strategy",
+    "ads",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}
