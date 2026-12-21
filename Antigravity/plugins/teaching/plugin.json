@@ -1,0 +1,12 @@
+{
+  "name": "teaching",
+  "displayName": "Teaching",
+  "version": "1.0.0+antigravity.1bafe740",
+  "description": "Skill mapping, practice plans, and learning retrospectives. Builds personalized roadmaps with milestones and practice checkpoints, and runs periodic reviews to adjust based on progress.",
+  "logo": "assets/avatar.png",
+  "author": {
+    "name": "Cursor"
+  },
+  "homepage": "https://github.com/cursor/plugins",
+  "repository": "https://github.com/cursor/plugins"
+}

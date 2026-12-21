@@ -1,0 +1,12 @@
+{
+  "name": "pr-review-canvas",
+  "displayName": "PR Review Canvas",
+  "version": "0.1.0+antigravity.269d732d",
+  "description": "Render PR diffs as review canvases grouped by importance.",
+  "logo": "assets/avatar.png",
+  "author": {
+    "name": "Cursor"
+  },
+  "homepage": "https://github.com/cursor/plugins/tree/main/pr-review-canvas",
+  "repository": "https://github.com/cursor/plugins"
+}
