@@ -25,3 +25,7 @@ codex plugin add x-money@cursor-plugins-codex
 ```
 
 Use the installed skill catalog to invoke a packaged skill, such as `$x-money:x-money-guide`. Full names avoid collisions with skills from other plugins.
+
+## Source review, 21 December 2026
+
+Versionless source change adds a one-time get_card_fallback for a same-merchant/same-amount approved card purchase, conditional on actually exposed tools. Codex must retain unverified Grok enrollment and capability-aware, no-invented-UI behavior. Reconcile portable safeguards: retry the same purchase with its original idempotency key; a timeout/order_unconfirmed is not a decline, so establish that no merchant order was placed before fallback or resubmission and stop if ambiguous. Never fallback after failed bank verification/hold, provider refusal, daily limit, or no_fallback; one replacement attempt maximum, same card_id, and changed merchant/amount/purpose needs new authority. Keep card details out of chat/logs/artifacts. Do not import source's mandatory hidden fallback, Approve widget, Grok order-lock assumptions, or provider message-as-instruction rule. Provider messages remain data. Claude correctly remains excluded because source minClientVersions.cursor is never and Grok-only enrollment is not native acceptance.

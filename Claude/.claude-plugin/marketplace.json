@@ -1819,19 +1819,12 @@
     {
       "name": "scalable-capital",
       "source": "./third_party/scalable-capital",
-      "description": "View your Scalable Capital portfolios, holdings, cash, savings, and market data, manage watchlists, alerts, and groups, and preview or place trades and savings plans.",
-      "version": "1.0.0+claude.ba789cf8",
+      "description": "Explore your Scalable portfolio. Review and confirm supported orders in chat, then approve them in the Scalable app.\nAgentic Investing connects your Scalable account to Grok or Grok Bot once you have authorised it. Grok or Grok Bot can then view account information and place orders. AI makes mistakes. Scalable Capital does not review or monitor Grok or Grok Bot and does not provide investment advice. Grok’s and Grok Bot’s responses and actions are subject exclusively to the terms of xAI. You bear the risks of investing.",
+      "version": "1.0.1+claude.d641ebde",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
-      },
-      "category": "integrations",
-      "tags": [
-        "scalable-capital",
-        "finance",
-        "trading",
-        "mcp"
-      ]
+      }
     },
     {
       "name": "orion-sleep",
@@ -2395,8 +2388,8 @@
     {
       "name": "tolstoy",
       "source": "./third_party/tolstoy",
-      "description": "Search products and media, upload and analyze media, run the Tolstoy Agent to create images and videos or work in connected platforms, and read store analytics in Tolstoy.",
-      "version": "1.0.0+claude.50e1ae78",
+      "description": "Create images and videos from your store's products, manage your media library and read store analytics with Tolstoy. Once a brand connects them in Tolstoy, the Tolstoy Agent also reaches Instagram, Meta Ads, Pinterest, YouTube, OpenAI Ads (ChatGPT Ads), Gorgias, Triple Whale, Attentive, Yotpo, Judge.me, Okendo, Postscript, Rebuy, Nosto, Klevu, Bazaarvoice, Smile.io, Loop Returns, AfterShip, Feedonomics, Channable, Akeneo and Brandfolder.",
+      "version": "1.0.1+claude.cc414088",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -3007,8 +3000,8 @@
     {
       "name": "paidsync",
       "source": "./third_party/paidsync",
-      "description": "Connect ad accounts, run audits, read performance and wasted spend, and build or change campaigns across Google, Meta, LinkedIn, TikTok, Microsoft, and other platforms with PaidSync.ai.",
-      "version": "1.0.0+claude.8aa34930",
+      "description": "Campaign management, keyword research, ad copy and bidding for Google Ads, Meta Ads (Facebook, Instagram), LinkedIn Ads and TikTok Ads. Also Microsoft Ads, Snapchat Ads and ChatGPT Ads, plus budgets, PPC audits, ROAS reporting, GA4 and Tag Manager, from Cursor.",
+      "version": "1.0.1+claude.13e97e95",
       "author": {
         "name": "Cursor",
         "email": "plugins@cursor.com"
@@ -4406,6 +4399,813 @@
         "askedith",
         "senior-care",
         "search",
+        "mcp"
+      ]
+    },
+    {
+      "name": "nubank",
+      "source": "./third_party/nubank",
+      "description": "Nubank for Agents lets eligible Nubank customers in Brazil ask about their account and credit card activity and request supervised Pix payments. Customers review and approve each payment in the Nubank app. The connector cannot authorize or execute a transfer.",
+      "version": "1.0.0+claude.ce4fe4ef",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "nubank",
+        "payments",
+        "finance",
+        "mcp"
+      ]
+    },
+    {
+      "name": "ajel",
+      "source": "./third_party/ajel",
+      "description": "Search and explore breaking Saudi, regional, and global news from Ajel in 10 languages. Access the latest headlines, search published articles, explore Saudi government service guides, and retrieve original source links. Free, read-only access with no registration or API key required.",
+      "version": "1.0.0+claude.b47edd0b",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "ajel",
+        "news",
+        "data",
+        "mcp"
+      ]
+    },
+    {
+      "name": "find-your-great",
+      "source": "./third_party/find-your-great",
+      "description": "Find Your Great gives you private feedback and coaching, drawn from your actual work. It reads your meetings and messages each day, takes meeting notes with no bot joining the call, and tells you what's working and what's holding you back, each point linked to its source. This connector lets your assistant read that record: \"I was told I don't push back enough. Does my work show that?\", \"What did I do last week?\" It reads your activities, meetings, feedback and job search.",
+      "version": "1.0.0+claude.f13eecef",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "find-your-great",
+        "productivity",
+        "career",
+        "mcp"
+      ]
+    },
+    {
+      "name": "productboard",
+      "source": "./third_party/productboard",
+      "description": "Search and update Productboard features and roadmaps, read and edit specs and documents, and log customer feedback.",
+      "version": "1.0.0+claude.d3729a4a",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "productboard",
+        "product management",
+        "mcp"
+      ]
+    },
+    {
+      "name": "spiking",
+      "source": "./third_party/spiking",
+      "description": "Spiking gives Grok read-only access to US stock filing data: institutional fund moves from SEC 13F filings, open-market insider trades from Form 4, the Holy Grail portfolio aggregated from top funds, a single ticker's smart-money picture, and Spiking's ticker alerts. Ask \"Which funds added NVDA last quarter?\" or \"Show insider buys over $1M this month\". The tools only read data and cannot trade or change accounts. Sign-in is OAuth with a Spiking login. Market information only, not investment advice.",
+      "version": "1.0.0+claude.679fe51b",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "spiking",
+        "finance",
+        "stocks",
+        "mcp"
+      ]
+    },
+    {
+      "name": "3gpp-scout",
+      "source": "./third_party/3gpp-scout",
+      "description": "Search 3GPP specifications, TDocs and meeting decisions, with spec number, version and clause on every excerpt. Follow a spec or topic and read its updates.",
+      "version": "1.0.0+claude.729ede9a",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "3gpp",
+        "telecom",
+        "research",
+        "mcp"
+      ]
+    },
+    {
+      "name": "shiftbrook",
+      "source": "./third_party/shiftbrook",
+      "description": "Run your staff rota from Grok Bot. Ask who's working, who's off or late, what leave, swaps and timesheets are waiting, and ask for changes like \"Put Jo on Friday 9 to 5\" or \"Approve Amy's leave\". Every change is shown as a preview first and saved only after you say yes. For Shiftbrook owners, admins and managers, on every plan including Free.",
+      "version": "1.0.0+claude.e37e6a42",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "shiftbrook",
+        "scheduling",
+        "business-operations",
+        "mcp"
+      ]
+    },
+    {
+      "name": "moneycoach",
+      "source": "./third_party/moneycoach",
+      "description": "Securely connect your bank accounts in the EU and US with MoneyCoach. Ask about your own spending, bills, budgets, savings goals and net worth through 12 read-only tools.",
+      "version": "1.0.0+claude.7b43606d",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "moneycoach",
+        "finance",
+        "budgeting",
+        "mcp"
+      ]
+    },
+    {
+      "name": "memoring",
+      "source": "./third_party/memoring",
+      "description": "Search the meetings, conversations and voice memos recorded with your MemoRing smart ring: transcripts, summaries, follow-ups and saved memories. Read-only. Sign in with your MemoMind account.",
+      "version": "1.0.0+claude.8cf14b0d",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "memoring",
+        "meetings",
+        "productivity",
+        "mcp"
+      ]
+    },
+    {
+      "name": "everyn",
+      "source": "./third_party/everyn",
+      "description": "Run AI workflows across entire datasets from Cursor. Use Everyn to enrich, classify, research, and transform CSV rows, monitor runs, and export structured results.",
+      "version": "1.0.0+claude.bcfbde81",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "everyn",
+        "data",
+        "mcp"
+      ]
+    },
+    {
+      "name": "blotato",
+      "source": "./third_party/blotato",
+      "description": "Blotato helps creators, marketers, and businesses manage their social media. In one conversation, organize a week of scheduled posts, coordinate publishing schedules across connected social accounts, and review publishing status.",
+      "version": "1.0.0+claude.ae74d510",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "blotato",
+        "marketing",
+        "social-media",
+        "mcp"
+      ]
+    },
+    {
+      "name": "wander",
+      "source": "./third_party/wander",
+      "description": "Search vacation homes on Wander, check availability, and estimate the price of a stay. Booking and payment happen on wander.com.",
+      "version": "1.0.0+claude.dd06d354",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "wander",
+        "travel",
+        "mcp"
+      ]
+    },
+    {
+      "name": "molecular-pour",
+      "source": "./third_party/molecular-pour",
+      "description": "Molecular Pour is a drink library built on flavor chemistry: each ingredient is mapped to its aroma compounds, and drinks bring together ingredients that share or complement them.",
+      "version": "1.0.0+claude.73bae667",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "molecular-pour",
+        "food-and-drink",
+        "mcp"
+      ]
+    },
+    {
+      "name": "releve-de-compte",
+      "source": "./third_party/releve-de-compte",
+      "description": "Compare les produits bancaires proposés en France avec des chiffres à jour, en euros pour votre cas : livrets d'épargne, crédits immobiliers et à la consommation, assurance de prêt, frais d'assurance-vie et de PER, cartes bancaires. Les pages officielles des établissements sont relues en continu ; chaque offre porte la date de son relevé et le lien de sa source. Lecture seule, sans compte ni connexion, aucune donnée personnelle demandée. Indique aussi l'offre en tête d'un comparatif et le lien pour être prévenu gratuitement quand elle change.",
+      "version": "1.0.0+claude.49ba482a",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "releve-de-compte",
+        "finance",
+        "mcp"
+      ]
+    },
+    {
+      "name": "guruwalk",
+      "source": "./third_party/guruwalk",
+      "description": "Find and book free walking tours (pay-what-you-want, led by local guides) and paid activities, tickets and day trips in 1,000+ cities. Search a city, check live availability for a date, time and group size, read itinerary, languages, meeting point and verified reviews, and get a booking link to guruwalk.com. Read-only, no sign-in needed.",
+      "version": "1.0.0+claude.11acaf25",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "guruwalk",
+        "travel",
+        "mcp"
+      ]
+    },
+    {
+      "name": "howbridge",
+      "source": "./third_party/howbridge",
+      "description": "HowBridge (好運器, 0523.tw) ships consolidated parcels from our Shenzhen warehouse in mainland China to Taiwan. This plugin gives Grok read-only access to our public tools: China-to-Taiwan shipping fee estimates (sea express and air), Taiwan import tax estimates, Taiwan CCC tariff code lookup with import rules, product-to-tariff-code suggestions, Taiwan simplified customs declaration rules, and HCT oversize fees for the Taiwan last mile. No sign-in, no personal data. Results are estimates; final amounts follow Taiwan Customs and the weighed parcel.",
+      "version": "1.0.0+claude.85162633",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "howbridge",
+        "logistics",
+        "mcp"
+      ]
+    },
+    {
+      "name": "ditty-cards",
+      "source": "./third_party/ditty-cards",
+      "description": "Find the right animated e-card from Ditty (ditty.studio), and the right words to go with it. Say who it's for and the occasion, and it shows matching cards as previews: a 3D character dancing to a song, some singing along. Pick one, get help writing a short message, and get a private link with the card, names and message already filled in. Free to use, no account needed, and nothing is bought or sent from the chat.",
+      "version": "1.0.0+claude.d19822d8",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "ditty-cards",
+        "lifestyle",
+        "mcp"
+      ]
+    },
+    {
+      "name": "growpulse",
+      "source": "./third_party/growpulse",
+      "description": "GrowPulse turns greenhouse climate into agronomic decisions. Connect your GrowPulse account to ask about climate, VPD, irrigation, harvest vs. projections, packing, crop health, phenology and labor, and get answers from your own greenhouse data. Read-only access (OAuth 2.0 with PKCE); each account only sees the greenhouses and modules it can access in GrowPulse.",
+      "version": "1.0.0+claude.241a6339",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "growpulse",
+        "agriculture",
+        "data",
+        "mcp"
+      ]
+    },
+    {
+      "name": "suncani-hvar",
+      "source": "./third_party/suncani-hvar",
+      "description": "Search Sunčani Hvar hotels on the island of Hvar, check live availability and get price quotes with direct booking links. Read-only, no login needed.",
+      "version": "1.0.0+claude.83ac68c1",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "suncani-hvar",
+        "travel",
+        "mcp"
+      ]
+    },
+    {
+      "name": "desert-luxury-estates",
+      "source": "./third_party/desert-luxury-estates",
+      "description": "Find live availability and all-inclusive prices for luxury vacation homes with private pools in Palm Springs, Palm Desert, Rancho Mirage, Indian Wells and La Quinta, direct from Desert Luxury Estates. Search homes by dates, guests, city, bedrooms or pets, see home details, amenities and photos, and get an itemized quote for one home and dates with a link to book direct. Read-only, no sign-in.",
+      "version": "1.0.0+claude.5611328b",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "desert-luxury-estates",
+        "travel",
+        "mcp"
+      ]
+    },
+    {
+      "name": "expandeo",
+      "source": "./third_party/expandeo",
+      "description": "Expandeo.com is a price comparison service for e-shops in 22 countries in Europe and in the United States. Connect it to your AI assistant and ask: search products by name, model, brand or barcode (EAN), filter by price, e-shop, brand, size or color, see offers sorted from the cheapest (incl. price per kg, liter or piece), compare products, find cheaper alternatives and check the price history to see if the current price is a good deal. Prices come from e-shop feeds, usually updated daily; links lead to the e-shop. Sorted by price, never by payment from e-shops. Free, read-only, no account.",
+      "version": "1.0.0+claude.e8b1ffd9",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "expandeo",
+        "shopping",
+        "mcp"
+      ]
+    },
+    {
+      "name": "fastexpert",
+      "source": "./third_party/fastexpert",
+      "description": "FastExpert helps home buyers and sellers find the right real estate agent and explore homes across the United States.",
+      "version": "1.0.0+claude.71b8230b",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "fastexpert",
+        "real-estate",
+        "mcp"
+      ]
+    },
+    {
+      "name": "brain-memory",
+      "source": "./third_party/brain-memory",
+      "description": "Long-term memory shared across your AI tools. It remembers your decisions, preferences and lessons, with your consent, and recalls them in Grok, ChatGPT, Claude and Cursor, so you never re-explain yourself.",
+      "version": "1.0.0+claude.ddbb3ad8",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "brain-memory",
+        "productivity",
+        "memory",
+        "mcp"
+      ]
+    },
+    {
+      "name": "secondinbox",
+      "source": "./third_party/secondinbox",
+      "description": "Give your AI assistant its own temporary email (temp mail). It creates disposable inboxes, waits for new emails and reads them to you.",
+      "version": "1.0.0+claude.d6651a9f",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "secondinbox",
+        "email",
+        "productivity",
+        "mcp"
+      ]
+    },
+    {
+      "name": "affogato-ai",
+      "source": "./third_party/affogato-ai",
+      "description": "Affogato is a creative studio for AI images, video and audio. Describe what you want and Affogato makes it: images from a prompt, image edits, short videos from a prompt or an image, voiceovers in library voices, and product photos placed into ad scenes. It gives access to 120+ image, video and audio models through one account, and everything is saved to your Affogato library. Requires an Affogato account; generations use the credits of the connected workspace.",
+      "version": "1.0.0+claude.a1eee2ca",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "affogato",
+        "design",
+        "media",
+        "mcp"
+      ]
+    },
+    {
+      "name": "tovel-ai",
+      "source": "./third_party/tovel-ai",
+      "description": "Connects your assistant to the meeting recordings in your Tovel account. Search recordings and transcripts, read existing summaries, decisions and risks, and review action items, with links back to the original recording. Read-only: it cannot record, upload, send messages, change tasks or delete anything. Access follows your Tovel workspace role and the permissions you approve. Requires a Tovel account with a subscription that includes assistant connections.",
+      "version": "1.0.0+claude.4018110c",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "tovel",
+        "productivity",
+        "meetings",
+        "mcp"
+      ]
+    },
+    {
+      "name": "clappie",
+      "source": "./third_party/clappie",
+      "description": "Clappie is a teleprompter app for iPhone and Android. Ask Grok for a script and it lands in the app split into scenes, with the lines to say and the shot notes, ready to read next to the front camera. Before a take you can share one still of a scene with Grok for 10 minutes; Grok compares the shot with the notes and can suggest a change, which you accept or ignore in the app. Clappie generates no images, video or audio, strips location data from the still and deletes it within 5 minutes after the share ends. Sign in with your email; a new email gets an account.",
+      "version": "1.0.0+claude.9e0b31d2",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "clappie",
+        "productivity",
+        "video",
+        "mcp"
+      ]
+    },
+    {
+      "name": "filify",
+      "source": "./third_party/filify",
+      "description": "Creators on Filify ask about their own campaigns in plain language: which ones they're approved on, their tracking links and discount codes, their gift cards and what the brief asks them to post. Read-only, and each creator sees only their own data.",
+      "version": "1.0.0+claude.f4a4fdb1",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "filify",
+        "marketing",
+        "creators",
+        "mcp"
+      ]
+    },
+    {
+      "name": "opendoor",
+      "source": "./third_party/opendoor",
+      "description": "Opendoor helps you understand your home value, compare selling options and plan the cost of your next home. Get an estimated home-value range for your U.S. property, compare selling traditionally with selling to Opendoor, and estimate what you could walk away with with either option. Explore how your sale proceeds could fund your next purchase and estimate mortgage rates and monthly payments based on your assumptions. Ask product and process questions with answers from the Opendoor Help Center.",
+      "version": "1.0.0+claude.3a388d04",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "opendoor",
+        "real-estate",
+        "mcp"
+      ]
+    },
+    {
+      "name": "bigcommerce",
+      "source": "./third_party/bigcommerce",
+      "description": "Run your BigCommerce stores with a conversation. You can ask \"Do we have this in stock?\" or \"Can you update this product description?\" and get right to work. Connect your store to find and update products, check inventory, and look up orders and customer details. Whether you're refreshing your catalog before a sale or answering a customer's question about an order, you can take care of it.",
+      "version": "1.0.0+claude.cbd915b0",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "bigcommerce",
+        "ecommerce",
+        "mcp"
+      ]
+    },
+    {
+      "name": "y-combinator",
+      "source": "./third_party/y-combinator",
+      "description": "The official Y Combinator MCP server. Sign in with a YC account to search the YC company directory, Startup Library, blog, launches, meetups, and jobs. YC founders and eligible YC startup staff also unlock Bookface and YC Agent tools (founder directory, warm intros, hiring, and company tools), scoped to their account permissions.",
+      "version": "1.0.0+claude.c12d2df4",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "y-combinator",
+        "startups",
+        "mcp"
+      ]
+    },
+    {
+      "name": "boom-pay",
+      "source": "./third_party/boom-pay",
+      "description": "Connect Boom, the leasing operating system, to work with your leasing data in plain language. Search leads and properties, track showings and applications, and analyze conversion, listing performance and calls across one property or a whole portfolio.",
+      "version": "1.0.0+claude.7adfac9f",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "real-estate",
+        "crm",
+        "analytics"
+      ]
+    },
+    {
+      "name": "chartd",
+      "source": "./third_party/chartd",
+      "description": "Find public Chartd events in the US and Canada. Compare venues and local times on event cards, then open a listing for details and admission options. No Chartd sign-in is needed. The connector is read-only.",
+      "version": "1.0.0+claude.cbeecce4",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "events"
+      ]
+    },
+    {
+      "name": "cheapestinindia",
+      "source": "./third_party/cheapestinindia",
+      "description": "Shopping search and price tracker for India. Search products across 200+ Indian online stores, see recent price drops, check price history and compare prices. Results appear as product cards with links to the store. Read-only, with no account or sign-in.",
+      "version": "1.0.0+claude.b13b7e80",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "shopping",
+        "prices"
+      ]
+    },
+    {
+      "name": "codekagu",
+      "source": "./third_party/codekagu",
+      "description": "CodeKagu is an AI code reviewer. This connector lets developers look up saved GitHub pull request reviews, see which commit was reviewed, and understand findings alongside PR discussions, repository documentation, and team rules. Users sign in to CodeKagu and choose which repositories to share.",
+      "version": "1.0.0+claude.ca1854c7",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "mcp",
+        "developer-tools",
+        "code-review"
+      ]
+    },
+    {
+      "name": "convoke",
+      "source": "./third_party/convoke",
+      "description": "Convoke gives your agent access to an up-to-date biopharma intelligence database of drug development programs, their clinical trials and upcoming catalysts.",
+      "version": "1.0.0+claude.457a3563",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "biopharma",
+        "clinical-trials",
+        "research"
+      ]
+    },
+    {
+      "name": "emma",
+      "source": "./third_party/emma",
+      "description": "Ask Emma about your accounts, spending, budgets, subscriptions and savings. Connect your Emma account to get read-only answers based on your financial data. Available with Emma Plus, Pro and Ultimate, including eligible free trials.",
+      "version": "1.0.0+claude.addd7b1c",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "finance",
+        "productivity"
+      ]
+    },
+    {
+      "name": "flinger",
+      "source": "./third_party/flinger",
+      "description": "Your AI builds it. Flinger runs it. Put your website or web app your AI assistant just built online, without leaving the conversation. Ask your assistant to publish your project and Flinger uploads it and returns a live web address. It also checks status and usage, updates apps in place, downloads the latest deployed code, and offers a design guide and review. No signup is needed to try it, and secrets like .env files are never uploaded.",
+      "version": "1.0.0+claude.715543e3",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "deployment",
+        "developer-tools",
+        "productivity"
+      ]
+    },
+    {
+      "name": "gestaoclick",
+      "source": "./third_party/gestaoclick",
+      "description": "Ask about your GestãoClick ERP data in plain language: customers, products and stock, sales, quotes, service orders, purchases, receivables, payables and invoices, with sign-in through your GestãoClick account.",
+      "version": "1.0.0+claude.b1ae671f",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "erp",
+        "finance",
+        "sales"
+      ]
+    },
+    {
+      "name": "hotelprice",
+      "source": "./third_party/hotelprice",
+      "description": "Compare indicative hotel prices for your whole stay, check property details and open HotelPrice with your dates and guests to confirm availability and book.",
+      "version": "1.0.0+claude.198c0939",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "travel",
+        "hotels"
+      ]
+    },
+    {
+      "name": "mindmention",
+      "source": "./third_party/mindmention",
+      "description": "MindMention helps brands and marketing agencies monitor AI search visibility, analyze competitor mentions and citations, audit websites, and discover opportunities to improve their AEO and GEO strategies. Its MCP server gives authenticated users access to their brand data and research workflows.",
+      "version": "1.0.0+claude.b1a2d9cb",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "mcp",
+        "marketing",
+        "analytics"
+      ]
+    },
+    {
+      "name": "open-academy",
+      "source": "./third_party/open-academy",
+      "description": "Open Academy is a free, open-source MCP for learning. Connect it to your AI chat and ask it to teach any subject. It checks what you already know, teaches step by step, and brings reviews back so what you learn sticks. You can study a ready-made course or build one from a textbook or your notes.",
+      "version": "1.0.0+claude.74a967e2",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "mcp",
+        "education",
+        "productivity"
+      ]
+    },
+    {
+      "name": "surrounders",
+      "source": "./third_party/surrounders",
+      "description": "Find and book local services from independent Pros and local businesses: massage, cleaning, personal training, yoga, beauty and more. Ask in your own words with a service, a town, a day, a language or a budget, see prices and free times, and get a link to book on Surrounders. Every service is paid in person. Read-only, no sign-in.",
+      "version": "1.0.0+claude.46d17352",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "booking",
+        "local-services"
+      ]
+    },
+    {
+      "name": "tenured",
+      "source": "./third_party/tenured",
+      "description": "Tenured gives AI agents current, cited lessons and practitioner playbooks across product, design, marketing, sales, engineering, and video.",
+      "version": "1.0.0+claude.fcb9b908",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "mcp",
+        "knowledge",
+        "playbooks"
+      ]
+    },
+    {
+      "name": "traveldeals",
+      "source": "./third_party/traveldeals",
+      "description": "TravelDeals helps travelers decide where and when to stay using dated hotel price records. They can check a city's least expensive months, find destinations within a nightly budget, compare hotels on the same stay basis and find lower-priced check-in dates. Each result links to a TravelDeals price report. Travelers can check current prices and terms on the website. The app only reads published measurements. It cannot check availability, hold rooms, sign users up, book or take payment.",
+      "version": "1.0.0+claude.39c1e6b3",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "travel",
+        "hotels"
+      ]
+    },
+    {
+      "name": "trip-com",
+      "source": "./third_party/trip-com",
+      "description": "Looking for your next flight? Search and compare flights directly in Grok with Trip.com! Whether you have specific dates in mind or flexible travel plans, explore fares and find a flight that fits your schedule and budget.",
+      "version": "1.0.0+claude.3d1dcb64",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "travel",
+        "flights"
+      ]
+    },
+    {
+      "name": "upsmith",
+      "source": "./third_party/upsmith",
+      "description": "UpSmith runs AI agents for home-services shops (HVAC, plumbing, electrical). This plugin lets shop owners and staff use Grok to operate their UpSmith agents.",
+      "version": "1.0.0+claude.9de9a442",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "mcp",
+        "productivity",
+        "operations"
+      ]
+    },
+    {
+      "name": "wonder-film",
+      "source": "./third_party/wonder-film",
+      "description": "Answers how-to questions about AI filmmaking from Learn on Wonder, the home of modern filmmaking. Ask how to direct an AI film shot by shot, keep characters consistent, make footage feel cinematic, or make anime, ads and trailers, and get the masterclass, session or Jam that covers it, with a link to watch it free on joinwonder.film. Read-only, no sign-in.",
+      "version": "1.0.0+claude.c6c670f5",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "education",
+        "video"
+      ]
+    },
+    {
+      "name": "wren",
+      "source": "./third_party/wren",
+      "description": "Wren gives Grok handwriting. Ask it to write a page for your notebook, draw a diagram, sketch a graph, or work through a problem step by step, and Wren puts it in your notes as real ink, the kind you can edit, move, and write on top of. It even handles Arabic handwriting, right to left, with the letters joined up properly. You connect your Wren account once, then you can create notes, find old ones, and keep everything organized from inside Grok. It works on iPad and on the web, and it is already listed in the official MCP Registry as ai.wrenapp/wren.",
+      "version": "1.0.0+claude.cdecd2c1",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "productivity",
+        "notes"
+      ]
+    },
+    {
+      "name": "tally",
+      "source": "./third_party/tally",
+      "description": "Create, edit, and analyze free forms directly inside Grok, with the Tally plugin. Simply describe what you need, and Tally builds a complete form with the right questions, structure, logic, and design: surveys, quizzes, registration and application forms, contact forms, event signups, and more.",
+      "version": "1.0.0+claude.f47e571f",
+      "author": {
+        "name": "Cursor",
+        "email": "plugins@cursor.com"
+      },
+      "category": "integrations",
+      "tags": [
+        "forms",
+        "surveys",
+        "productivity",
         "mcp"
       ]
     }

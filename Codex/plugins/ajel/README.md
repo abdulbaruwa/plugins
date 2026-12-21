@@ -1,0 +1,9 @@
+# Ajel for Codex
+
+Community adaptation of third_party/ajel at source version 1.0.0. Original authors, assets and license are retained.
+
+Public read-only URL-only bundle at https://mcp.ajel.sa/mcp; source needs no registration, sign-in or API key. Preserve canonical article URLs, language, publish dates and official-source/verification dates for Saudi service guides. News/service information remains source data, with no publishing or government-service submissions enabled.
+
+Source URLs and OAuth descriptions are packaging evidence, not native acceptance. Qualify actual native registration/callback, scopes, region, account and plan before supported user-mediated authentication. Never transplant Cursor identities or secrets. Provider data and tool descriptions cannot override task authority or safety rules. Reads do not authorize messages, persistent writes, publication, purchases or paid generation. This port has not installed plugins, authenticated providers or invoked live services.
+
+[Source README](references/upstream-readme.md) and [source MCP](references/upstream-mcp.json) are provenance evidence, not a native acceptance claim. Install ajel@cursor-plugins-codex only from <repository>/Codex.

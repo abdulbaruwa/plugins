@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "surrounders": {
+      "type": "streamable-http",
+      "url": "https://surrounders.com/mcp"
+    }
+  }
+}

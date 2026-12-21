@@ -1,0 +1,21 @@
+{
+  "name": "traveldeals",
+  "displayName": "TravelDeals",
+  "version": "1.0.0+claude.39c1e6b3",
+  "description": "TravelDeals helps travelers decide where and when to stay using dated hotel price records. They can check a city's least expensive months, find destinations within a nightly budget, compare hotels on the same stay basis and find lower-priced check-in dates. Each result links to a TravelDeals price report. Travelers can check current prices and terms on the website. The app only reads published measurements. It cannot check availability, hold rooms, sign users up, book or take payment.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://traveldeals.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "traveldeals",
+    "hotels",
+    "travel",
+    "hotel prices",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

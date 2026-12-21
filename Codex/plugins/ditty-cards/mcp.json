@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "ditty-cards": {
+      "type": "streamable-http",
+      "url": "https://ditty.studio/mcp"
+    }
+  }
+}

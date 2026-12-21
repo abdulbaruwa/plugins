@@ -71,6 +71,30 @@ class ManualSkillPackageTests(unittest.TestCase):
                 self.assertFalse((package / ".mcp.json").exists())
 
 
+class ProviderQualificationTests(unittest.TestCase):
+    def test_host_bound_connectors_are_absent_from_both_native_catalogs(self):
+        codex = json.loads((ROOT / "Codex/.agents/plugins/marketplace.json").read_text())
+        claude = json.loads((ROOT / "Claude/.claude-plugin/marketplace.json").read_text())
+        for name in ("expedia", "onenote"):
+            for port, catalog, prefix in (("Codex", codex, "Codex/plugins"),
+                                          ("Claude", claude, "Claude/third_party")):
+                with self.subTest(port=port, provider=name):
+                    self.assertNotIn(name, {entry["name"] for entry in catalog["plugins"]})
+                    self.assertFalse((ROOT / prefix / name).exists())
+
+    def test_unqualified_oauth_is_not_an_automatic_connection_or_recipe(self):
+        readme = (ROOT / "Claude/README.md").read_text()
+        for name in ("leadconnector", "liftplan", "luma", "mailchimp", "realanalytica", "stealthcrx"):
+            with self.subTest(provider=name):
+                codex = ROOT / "Codex/plugins" / name
+                self.assertTrue((codex / f"skills/setup-{name}/SKILL.md").is_file())
+                self.assertFalse((codex / "mcp.json").exists())
+                self.assertFalse((ROOT / "Claude/third_party" / name).exists())
+                row = next(line for line in readme.splitlines() if line.startswith(f"| {name} | "))
+                self.assertNotIn("claude mcp add", row)
+                self.assertIn("qualify", row.lower())
+
+
 class ClaudeOverrideTests(unittest.TestCase):
     def test_versionless_source_change_behind_renderer_override_is_rejected(self):
         # A source fix must not be hidden merely because the generated file is

@@ -1,0 +1,39 @@
+{
+  "name": "leadconnector",
+  "description": "Run your CRM, marketing, and payments from GrokBot",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.leadconnectorhq.com/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "leadconnector",
+    "crm",
+    "contacts",
+    "conversations",
+    "opportunities",
+    "pipelines",
+    "calendars",
+    "appointments",
+    "payments",
+    "marketing",
+    "workflows",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "LeadConnector",
+        "shortDescription": "Run your CRM, marketing, and payments from GrokBot",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/setup-leadconnector/SKILL.md"
+    }
+  }
+}

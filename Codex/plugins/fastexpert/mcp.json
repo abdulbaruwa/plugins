@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "fastexpert": {
+      "type": "streamable-http",
+      "url": "https://feai-services-api.fastexpert.com/mcp/user"
+    }
+  }
+}

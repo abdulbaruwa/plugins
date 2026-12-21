@@ -1,0 +1,32 @@
+{
+  "name": "gestaoclick",
+  "description": "Ask about your Gest\u00e3oClick ERP data in plain language: customers, products and stock, sales, quotes, service orders, purchases, receivables, payables and invoices, with sign-in through your Gest\u00e3oClick account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://gestaoclick.com.br",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "gestaoclick",
+    "erp",
+    "sales",
+    "inventory",
+    "invoices",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Gest\u00e3oClick",
+        "shortDescription": "Ask about your Gest\u00e3oClick ERP data in plain language: customers, products and stock, sales, quotes, service orders, purchases, receivables,",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

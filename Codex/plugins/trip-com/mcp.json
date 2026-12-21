@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "trip-com": {
+      "type": "streamable-http",
+      "url": "https://fly.trip.com/flight/mcp/grok"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "chartd",
+  "displayName": "Chartd",
+  "version": "1.0.0+claude.cbeecce4",
+  "description": "Find public Chartd events in the US and Canada. Compare venues and local times on event cards, then open a listing for details and admission options. No Chartd sign-in is needed. The connector is read-only.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://chartdapp.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "chartd",
+    "events",
+    "local events",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

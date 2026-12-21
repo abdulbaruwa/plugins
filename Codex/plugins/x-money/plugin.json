@@ -1,7 +1,7 @@
 {
   "name": "x-money",
-  "version": "1.0.0-codex.2",
-  "description": "Provider MCP endpoint and cautious capability-aware workflow; Codex enrollment is unverified.",
+  "version": "1.0.0-codex.3",
+  "description": "Use your X Money Card, send money to users on X, manage your finances, view your balance and browse through your transaction history.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -28,7 +28,7 @@
     "com.openai": {
       "interface": {
         "displayName": "X Money",
-        "shortDescription": "Provider MCP endpoint and cautious capability-aware workflow; Codex enrollment is unverified.",
+        "shortDescription": "Use your X Money Card, send money to users on X, manage your finances, view your balance and browse through your transaction history.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"
