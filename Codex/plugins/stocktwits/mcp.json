@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "stocktwits": {
+      "type": "streamable-http",
+      "url": "https://mcp.stocktwits.com/mcp"
+    }
+  }
+}

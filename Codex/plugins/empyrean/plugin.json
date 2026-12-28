@@ -1,0 +1,32 @@
+{
+  "name": "empyrean",
+  "description": "Empyrean runs the back office of a small business from the AI assistant the owner already uses: email, calendar, records, invoices, Canadian payroll and documents.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://empyreandynamics.ca",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "empyrean",
+    "back-office",
+    "invoices",
+    "payroll",
+    "scheduling",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Empyrean",
+        "shortDescription": "Empyrean runs the back office of a small business from the AI assistant the owner already uses: email, calendar, records, invoices, Canadian",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

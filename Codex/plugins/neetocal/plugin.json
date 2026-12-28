@@ -1,0 +1,33 @@
+{
+  "name": "neetocal",
+  "description": "Check availability, book and move meetings, and get answers about your bookings by asking your AI assistant.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.neeto.com/neetocal/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "neetocal",
+    "neeto",
+    "scheduling",
+    "calendar",
+    "meetings",
+    "bookings",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "NeetoCal",
+        "shortDescription": "Check availability, book and move meetings, and get answers about your bookings by asking your AI assistant.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

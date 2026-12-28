@@ -1,0 +1,33 @@
+{
+  "name": "neetochat",
+  "description": "Reply to conversations, look up contacts, and pull support reports by asking your AI assistant.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.neeto.com/neetochat/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "neetochat",
+    "neeto",
+    "live-chat",
+    "support",
+    "messaging",
+    "contacts",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "NeetoChat",
+        "shortDescription": "Reply to conversations, look up contacts, and pull support reports by asking your AI assistant.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

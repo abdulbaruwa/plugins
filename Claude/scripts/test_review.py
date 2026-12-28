@@ -75,7 +75,7 @@ class ProviderQualificationTests(unittest.TestCase):
     def test_host_bound_connectors_are_absent_from_both_native_catalogs(self):
         codex = json.loads((ROOT / "Codex/.agents/plugins/marketplace.json").read_text())
         claude = json.loads((ROOT / "Claude/.claude-plugin/marketplace.json").read_text())
-        for name in ("expedia", "onenote"):
+        for name in ("expedia", "onenote", "concur"):
             for port, catalog, prefix in (("Codex", codex, "Codex/plugins"),
                                           ("Claude", claude, "Claude/third_party")):
                 with self.subTest(port=port, provider=name):
@@ -84,7 +84,9 @@ class ProviderQualificationTests(unittest.TestCase):
 
     def test_unqualified_oauth_is_not_an_automatic_connection_or_recipe(self):
         readme = (ROOT / "Claude/README.md").read_text()
-        for name in ("leadconnector", "liftplan", "luma", "mailchimp", "realanalytica", "stealthcrx"):
+        for name in ("leadconnector", "liftplan", "luma", "mailchimp", "realanalytica", "stealthcrx",
+                     "befit", "bitget", "chat613", "lawengine", "lightreel", "nimbata",
+                     "postcue", "prpal", "toneclone", "trafficor", "vinify", "walmart"):
             with self.subTest(provider=name):
                 codex = ROOT / "Codex/plugins" / name
                 self.assertTrue((codex / f"skills/setup-{name}/SKILL.md").is_file())

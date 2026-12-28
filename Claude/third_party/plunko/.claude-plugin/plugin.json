@@ -1,0 +1,22 @@
+{
+  "name": "plunko",
+  "displayName": "Plunko",
+  "version": "1.0.0+claude.430256b6",
+  "description": "Search every Norwegian company, save lists as tables, follow company events and enrich rows with data from Plunko's sources.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://plunko.no",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "plunko",
+    "norway",
+    "companies",
+    "business-data",
+    "enrichment",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

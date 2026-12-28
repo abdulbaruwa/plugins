@@ -1,0 +1,33 @@
+{
+  "name": "neetokb",
+  "description": "Search your knowledge base, draft articles from support conversations, and find content gaps by asking your AI assistant.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.neeto.com/neetokb/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "neetokb",
+    "neeto",
+    "knowledge-base",
+    "docs",
+    "help-center",
+    "articles",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "NeetoKB",
+        "shortDescription": "Search your knowledge base, draft articles from support conversations, and find content gaps by asking your AI assistant.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

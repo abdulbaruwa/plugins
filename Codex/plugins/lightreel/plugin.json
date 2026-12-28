@@ -1,0 +1,35 @@
+{
+  "name": "lightreel",
+  "description": "Lightreel is your 24/7 marketing intern. It researches TikTok, Instagram, and Meta ads to help you find influencers and micro-creators, develop viral strategies, discover winning ad formats, and explore content. Ask things like \"Find 5 US TikTok creators reviewing budgeting apps for college students\" or \"Find 5 Meta ads from Duolingo or Babbel and summarize their hooks and formats.\"",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://lightreel.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "lightreel",
+    "marketing",
+    "tiktok",
+    "instagram",
+    "meta-ads",
+    "creators",
+    "influencers",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Lightreel",
+        "shortDescription": "Lightreel is your 24/7 marketing intern. It researches TikTok, Instagram, and Meta ads to help you find influencers and micro-creators, deve",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/setup-lightreel/SKILL.md"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "jobflurry",
+  "displayName": "JobFlurry",
+  "version": "1.0.0+claude.96c45a5f",
+  "description": "Find companies hiring for full-time, part-time, and contract roles in the US and UK. Search by job title, skill, company, or location, and narrow results by salary or work arrangement. Try \"remote software jobs in New York\" or \"hybrid marketing roles in London.\" Explore job details and benefits, then save your search to find new openings. Sign in with your JobFlurry account to get started.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://jobflurry.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "jobflurry",
+    "jobs",
+    "hiring",
+    "careers",
+    "recruiting",
+    "job-search",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

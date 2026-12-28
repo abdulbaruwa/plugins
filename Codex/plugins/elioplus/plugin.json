@@ -1,0 +1,31 @@
+{
+  "name": "elioplus",
+  "description": "Find IT vendors, resellers, MSPs, distributors and channel partners worldwide. Discover public IT tenders, RFQs, partner deals and buyer/supplier profiles through Elioplus and Prometheon. The connector provides read-only access to public B2B technology data without requiring an account or authentication.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://elioplus.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "elioplus",
+    "channel-partners",
+    "tenders",
+    "b2b",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Elioplus",
+        "shortDescription": "Find IT vendors, resellers, MSPs, distributors and channel partners worldwide. Discover public IT tenders, RFQs, partner deals and buyer/sup",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

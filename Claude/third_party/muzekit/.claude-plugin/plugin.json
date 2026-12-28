@@ -1,0 +1,23 @@
+{
+  "name": "muzekit",
+  "displayName": "Muzekit",
+  "version": "1.0.0+claude.87893266",
+  "description": "Embed a white-label image, video and PDF editor in your product, with hosted templates, brand kits, storage and API renders.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://muzekit.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "muzekit",
+    "design",
+    "templates",
+    "video",
+    "pdf",
+    "rendering",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

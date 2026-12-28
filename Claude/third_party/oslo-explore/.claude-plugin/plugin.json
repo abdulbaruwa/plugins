@@ -1,0 +1,23 @@
+{
+  "name": "oslo-explore",
+  "displayName": "Oslo Explore",
+  "version": "1.0.0+claude.5d1681b9",
+  "description": "Oslo Explore answers where to eat and what to do in Oslo, Norway, from a map and guides picked by hand by a local team. Travellers can ask by dish, area, price, month, weather or dates, or for places close to a sight, and get a short list with the reason for each pick and a link. It also covers events, hosted classes, free self-guided walks, airport transfers and day trips. Places marked as closed are left out. It covers the Oslo area only, is read-only and needs no account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://osloexplore.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "oslo-explore",
+    "oslo",
+    "norway",
+    "travel",
+    "restaurants",
+    "events",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

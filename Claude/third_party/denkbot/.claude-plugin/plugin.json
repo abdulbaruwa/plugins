@@ -1,0 +1,23 @@
+{
+  "name": "denkbot",
+  "displayName": "DenkBot",
+  "version": "1.0.0+claude.1c7373f1",
+  "description": "Gratis AI-, catalogus-, CRM- en koppelings-calculators voor het Nederlandse MKB. 6 read-only tools voor direct inzicht in uren- en eurobesparing, zonder account of dataverzameling.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.denkbot.nl",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "denkbot",
+    "calculators",
+    "automation",
+    "crm",
+    "integrations",
+    "small-business",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

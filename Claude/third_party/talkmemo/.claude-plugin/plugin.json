@@ -1,0 +1,23 @@
+{
+  "name": "talkmemo",
+  "displayName": "TalkMemo",
+  "version": "1.0.0+claude.e72593d9",
+  "description": "TalkMemo is a memo, to-do and calendar app (iOS, Android, Windows/macOS, web). Search, read, create and update your TalkMemo memos, to-dos, schedules, categories and boards.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://talkmemo.me",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "talkmemo",
+    "memos",
+    "notes",
+    "todos",
+    "calendar",
+    "productivity",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

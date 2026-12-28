@@ -1,0 +1,24 @@
+{
+  "name": "foliyo",
+  "displayName": "Foliyo",
+  "version": "1.0.0+claude.b7e2f57a",
+  "description": "Turn AI work into client-ready deliverables. Foliyo helps consultants, agencies and teams publish reports, proposals and presentations as branded, hosted pages directly from their AI tools. Give the thinking behind your work the presentation it deserves, with your brand or your client's brand, controlled sharing, stable links and engagement reporting. The connector is free; a Foliyo account is required. Foliyo offers a Free plan and optional Pro at $29 per workspace/month or $290/year. Operated by Celeria Partners FZCO, UAE.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://foliyo.io",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "foliyo",
+    "deliverables",
+    "proposals",
+    "reports",
+    "presentations",
+    "publishing",
+    "agency",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

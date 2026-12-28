@@ -1,0 +1,22 @@
+{
+  "name": "assignpoint",
+  "displayName": "AssignPoint",
+  "version": "1.0.0+claude.de94f9d4",
+  "description": "AssignPoint helps owners and admins of shift-based teams keep track of jobs, staff and hours. Ask which jobs are coming up, look up a job's location, dates and roles, check staff names and timesheet hours, and set up draft jobs, roles and clients.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.assignpoint.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "assignpoint",
+    "scheduling",
+    "shifts",
+    "staffing",
+    "timesheets",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

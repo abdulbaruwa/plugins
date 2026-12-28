@@ -1,0 +1,34 @@
+{
+  "name": "davinci-ai",
+  "description": "Create images, videos, speech and music right from chat with 50+ AI models in one place, including Seedance, Veo, Kling and Flux. Turn an image into a video, extend, edit or upscale a clip, dub it into another language, or generate a voiceover or a soundtrack. Sign in with your DaVinci AI account; generations use your DaVinci AI credits.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://davinci.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "davinci-ai",
+    "hubx",
+    "image-generation",
+    "video-generation",
+    "audio",
+    "music",
+    "ai-media",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "DaVinci AI",
+        "shortDescription": "Create images, videos, speech and music right from chat with 50+ AI models in one place, including Seedance, Veo, Kling and Flux. Turn an im",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "empyrean",
+  "displayName": "Empyrean",
+  "version": "1.0.0+claude.b1bbfba9",
+  "description": "Empyrean runs the back office of a small business from the AI assistant the owner already uses: email, calendar, records, invoices, Canadian payroll and documents.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://empyreandynamics.ca",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "empyrean",
+    "back-office",
+    "invoices",
+    "payroll",
+    "scheduling",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

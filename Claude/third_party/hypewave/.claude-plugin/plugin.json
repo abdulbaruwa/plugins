@@ -1,0 +1,23 @@
+{
+  "name": "hypewave",
+  "displayName": "HypeWave",
+  "version": "1.0.0+claude.64333706",
+  "description": "Generate and edit AI images, videos, 3D assets, speech, sound effects, and music across top creative models from one credit balance. Includes 14 MCP tools for browsing models, previewing exact credit prices before spending, uploading reference images, running generations, and tracking jobs synced with your Hypewave workspace.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://hypewave.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "hypewave",
+    "image-generation",
+    "video-generation",
+    "audio",
+    "3d",
+    "creative",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

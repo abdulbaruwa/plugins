@@ -1,0 +1,33 @@
+{
+  "name": "dover",
+  "description": "Manage your Dover hiring pipeline: jobs, candidates, applications, interviews, and team. Search and move candidates through stages, read and add notes, schedule interviews, send candidate emails, and manage tags, all with the signed-in user's Dover permissions.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://dover.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "dover",
+    "ats",
+    "recruiting",
+    "hiring",
+    "candidates",
+    "interviews",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Dover",
+        "shortDescription": "Manage your Dover hiring pipeline: jobs, candidates, applications, interviews, and team. Search and move candidates through stages, read and",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

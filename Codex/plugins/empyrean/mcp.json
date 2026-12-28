@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "empyrean": {
+      "type": "streamable-http",
+      "url": "https://app.empyreandynamics.ca/api/mcp"
+    }
+  }
+}

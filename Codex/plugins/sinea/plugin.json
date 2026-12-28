@@ -1,0 +1,31 @@
+{
+  "name": "sinea",
+  "description": "Sinea helps university students plan study sessions, find course material, practise past exam questions and review mistakes with spaced repetition.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://sinea.se",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "sinea",
+    "study",
+    "education",
+    "exams",
+    "spaced-repetition"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Sinea",
+        "shortDescription": "Sinea helps university students plan study sessions, find course material, practise past exam questions and review mistakes with spaced repe",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

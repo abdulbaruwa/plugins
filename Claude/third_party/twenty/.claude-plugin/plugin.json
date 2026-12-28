@@ -1,0 +1,21 @@
+{
+  "name": "twenty",
+  "displayName": "Twenty",
+  "version": "1.0.0+claude.db880858",
+  "description": "Twenty is the #1 open-source CRM. This plugin lets you search, create and update your CRM records (companies, people, opportunities, tasks, notes and custom objects) from chat, with the same permissions you have in Twenty. Sign in with your Twenty account over OAuth; no API key needed.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://twenty.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "twenty",
+    "crm",
+    "sales",
+    "contacts",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

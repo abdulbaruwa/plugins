@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "jakssem": {
+      "type": "streamable-http",
+      "url": "https://www.jakssem.com/mcp"
+    }
+  }
+}

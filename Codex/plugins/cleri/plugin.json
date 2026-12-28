@@ -1,0 +1,32 @@
+{
+  "name": "cleri",
+  "description": "Talk to your field service software: schedule jobs, send estimates and invoices, get paid, and keep every property's details and history in one place.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://cleri.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "field-service",
+    "scheduling",
+    "invoicing",
+    "estimates",
+    "crm",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Cleri",
+        "shortDescription": "Talk to your field service software: schedule jobs, send estimates and invoices, get paid, and keep every property's details and history in ",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "artisthub24": {
+      "type": "streamable-http",
+      "url": "https://artisthub24.com/api/claude-connector/mcp.php"
+    }
+  }
+}

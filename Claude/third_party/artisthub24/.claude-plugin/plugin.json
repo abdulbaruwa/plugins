@@ -1,0 +1,22 @@
+{
+  "name": "artisthub24",
+  "displayName": "artisthub24",
+  "version": "1.0.0+claude.d428c326",
+  "description": "Connects your grok bot to artisthub24 so your grok can directly interact with the crm.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://artisthub24.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "artisthub24",
+    "crm",
+    "artists",
+    "classical-music",
+    "opera",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}
