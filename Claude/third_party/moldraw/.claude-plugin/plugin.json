@@ -1,0 +1,21 @@
+{
+  "name": "moldraw",
+  "displayName": "MolDraw",
+  "version": "1.0.0+claude.377b9ff9",
+  "description": "MolDraw draws and edits chemical structures, reaction schemes and curly-arrow mechanisms from a chat. Find compounds by name or CAS number, check structures, read formula and molecular weight, and export SVG, PNG, PDF or ChemDraw files.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.moldraw.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "moldraw",
+    "chemistry",
+    "chemical-structures",
+    "reactions",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

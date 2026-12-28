@@ -1,0 +1,21 @@
+{
+  "name": "sensya",
+  "displayName": "Sensya",
+  "version": "1.0.0+claude.dd4f9220",
+  "description": "Sensya builds complete workouts right in the chat. Give it your time, equipment, level and goal: you get ordered blocks, sets, reps, rest, and every exercise shown in motion. It also finds or swaps exercises and explains technique. 250+ exercises, in English, French, Italian, Spanish and German. Free, no account needed.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://sensya.app",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "sensya",
+    "workouts",
+    "exercises",
+    "fitness",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

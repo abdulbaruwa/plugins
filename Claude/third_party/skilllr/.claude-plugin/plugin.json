@@ -1,0 +1,22 @@
+{
+  "name": "skilllr",
+  "displayName": "Skilllr",
+  "version": "1.0.0+claude.43deceec",
+  "description": "Skilllr gives companies one shared home for their AI rules, brand voice, and department playbooks. Load live company rules, check drafts against deterministic quality checks before sending, and submit rule improvements to a human-reviewed Inbox.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://skilllr.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "skilllr",
+    "ai-rules",
+    "brand-voice",
+    "playbooks",
+    "quality-checks",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

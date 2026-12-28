@@ -1,0 +1,23 @@
+{
+  "name": "totem-vc",
+  "displayName": "Totem VC",
+  "version": "1.0.0+claude.67064f63",
+  "description": "Connect Totem to Grok to securely query your portfolio, deals, funds, LPs, company financials, valuations, transactions, cap tables, interactions, notes, news, and other fund data using natural language. Access is authenticated through your Totem account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://totemvc.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "totem",
+    "totem-vc",
+    "venture-capital",
+    "portfolio",
+    "deals",
+    "funds",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "nene-media",
+  "description": "Explore HTML motion examples, launch storyboards and free preview images.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://nene.video/claude-motion",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "motion-graphics",
+    "ai-video",
+    "templates",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Nene Media",
+        "shortDescription": "Explore HTML motion examples, launch storyboards and free preview images.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

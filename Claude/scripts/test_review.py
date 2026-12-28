@@ -86,7 +86,9 @@ class ProviderQualificationTests(unittest.TestCase):
         readme = (ROOT / "Claude/README.md").read_text()
         for name in ("leadconnector", "liftplan", "luma", "mailchimp", "realanalytica", "stealthcrx",
                      "befit", "bitget", "chat613", "lawengine", "lightreel", "nimbata",
-                     "postcue", "prpal", "toneclone", "trafficor", "vinify", "walmart"):
+                     "postcue", "prpal", "toneclone", "trafficor", "vinify", "walmart",
+                     "coinbeacon", "ganttmaster", "helpcenter-io", "kcalamari", "pikzels",
+                     "planpadel", "terrads"):
             with self.subTest(provider=name):
                 codex = ROOT / "Codex/plugins" / name
                 self.assertTrue((codex / f"skills/setup-{name}/SKILL.md").is_file())
@@ -98,6 +100,11 @@ class ProviderQualificationTests(unittest.TestCase):
 
 
 class ClaudeOverrideTests(unittest.TestCase):
+    def test_svg_matches_lf_checkout_even_with_crlf_source(self):
+        logo = Path("third_party/lifttrack/assets/logo.svg")
+        self.assertEqual((ROOT / "Claude" / logo).read_bytes(),
+                         (ROOT / logo).read_bytes().replace(b"\r\n", b"\n"))
+
     def test_versionless_source_change_behind_renderer_override_is_rejected(self):
         # A source fix must not be hidden merely because the generated file is
         # overridden. Exercise the real generator on a disposable repository.

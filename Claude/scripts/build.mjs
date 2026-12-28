@@ -400,6 +400,11 @@ function portPlugin(entry, outRoot, ctx, watched) {
     if (rel.startsWith("hooks/") || overrides.has(rel)) continue;
     const source = path.join(srcDir, rel);
     const mode = fs.statSync(source).mode & 0o777;
+    // Claude/.gitattributes checks SVGs out with LF. Hash the same bytes a fresh checkout will have.
+    if (rel.endsWith(".svg")) {
+      writeFile(path.join(outDir, rel), fs.readFileSync(source, "utf8").replaceAll("\r\n", "\n"), mode);
+      continue;
+    }
     if (!TEXT_FILE.test(rel)) {
       writeFile(path.join(outDir, rel), fs.readFileSync(source), mode);
       continue;

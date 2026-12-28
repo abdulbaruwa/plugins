@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "peasy": {
+      "type": "streamable-http",
+      "url": "https://easy.peasyos.com/api/mcp"
+    }
+  }
+}

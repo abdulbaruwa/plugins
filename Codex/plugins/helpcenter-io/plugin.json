@@ -1,0 +1,34 @@
+{
+  "name": "helpcenter-io",
+  "description": "Check OAuth setup for HelpCenter.io article search, draft edits and help center management.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://helpcenter.io",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "helpcenter",
+    "help-center",
+    "knowledge-base",
+    "documentation",
+    "support",
+    "faq",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "HelpCenter.io",
+        "shortDescription": "Check OAuth setup for HelpCenter.io article search, draft edits and help center management.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/setup-helpcenter-io/SKILL.md"
+    }
+  }
+}

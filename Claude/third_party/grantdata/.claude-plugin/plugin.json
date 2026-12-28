@@ -1,0 +1,23 @@
+{
+  "name": "grantdata",
+  "displayName": "GrantData",
+  "version": "1.0.0+claude.f19a5fcd",
+  "description": "GrantData helps nonprofit teams find U.S. organizations by name or EIN, compare peer finances, trace historical grants and shared funders, and review disclosed foundation investments. Its 15 read-only tools use public filings to show what funders have supported in the past.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://grantdata.org/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "grantdata",
+    "grants",
+    "nonprofit",
+    "foundations",
+    "funders",
+    "990",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

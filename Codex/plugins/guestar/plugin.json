@@ -1,0 +1,32 @@
+{
+  "name": "guestar",
+  "description": "Check how easily customers, search engines and AI assistants can find a business online.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://guestar.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "guestar",
+    "seo",
+    "ai-search",
+    "website-audit",
+    "small-business",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Guestar",
+        "shortDescription": "Check how easily customers, search engines and AI assistants can find a business online.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "smb-listings",
+  "displayName": "SMB Listings",
+  "version": "1.0.0+claude.2d70da06",
+  "description": "Search small businesses for sale, gathered from public marketplaces and broker sites, with asking price, cash flow, multiple and price history. Pull comps and SBA loan data, and save a buy box to get new matches.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://smblistings.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "smb",
+    "small-business",
+    "acquisitions",
+    "listings",
+    "comps",
+    "sba",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

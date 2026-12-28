@@ -1,7 +1,7 @@
 {
   "name": "engine",
   "displayName": "Engine",
-  "version": "1.0.0+claude.22adecb2",
+  "version": "1.0.0+claude.25a6dfc9",
   "description": "Search and book hotels, shorten or cancel stays, and check support cases in Engine.",
   "author": {
     "name": "Cursor",
@@ -22,5 +22,5 @@
     "support",
     "mcp"
   ],
-  "icon": "./assets/logo.png"
+  "icon": "./assets/logo.svg"
 }

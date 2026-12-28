@@ -1,0 +1,34 @@
+{
+  "name": "plumbers-with-ai",
+  "description": "Plan Australian plumbing jobs and estimate materials from building plans.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://plumberswithai.com.au",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "plumbers-with-ai",
+    "plumbing",
+    "takeoff",
+    "plans",
+    "construction",
+    "materials",
+    "australia",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Plumbers with AI",
+        "shortDescription": "Plan Australian plumbing jobs and estimate materials from building plans.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

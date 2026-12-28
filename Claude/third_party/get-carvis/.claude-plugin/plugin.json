@@ -1,0 +1,23 @@
+{
+  "name": "get-carvis",
+  "displayName": "Get Carvis",
+  "version": "1.0.0+claude.38bc438d",
+  "description": "Get Carvis provides free new-car buying intelligence, MSRP research, local dealership discovery, negotiation preparation and itemized quote comparison. Six read-only tools help consumers make informed purchasing decisions. No account or payment required.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://getcarvis.com/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "get-carvis",
+    "car-buying",
+    "automotive",
+    "msrp",
+    "dealerships",
+    "negotiation",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

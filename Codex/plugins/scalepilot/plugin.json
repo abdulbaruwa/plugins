@@ -1,0 +1,29 @@
+{
+  "name": "scalepilot",
+  "description": "Search contacts, deals and notes and preview changes to sales records.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://scalepilothq.app",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "scalepilot",
+    "mcp",
+    "integrations"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ScalePilot",
+        "shortDescription": "Search contacts, deals and notes and preview changes to sales records.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "fun-factory",
+  "displayName": "Fun Factory",
+  "version": "1.0.0+claude.d024da7e",
+  "description": "Fun Factory helps parents and caregivers find hands-on activities, crafts, and games for kids ages 0-12, matched to their ages, your available time, your mess tolerance, and where you are. Every idea includes age, time, mess, setting, supplies, safety notes, and a link to open the steps in the Fun Factory iPhone app. No login is required to browse ideas.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://funfactorykids.com/agents",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "fun-factory",
+    "kids",
+    "activities",
+    "crafts",
+    "games",
+    "parenting",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

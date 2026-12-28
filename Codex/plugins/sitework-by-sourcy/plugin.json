@@ -1,0 +1,32 @@
+{
+  "name": "sitework-by-sourcy",
+  "description": "Manage construction projects, change orders, invoices and shared files.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://siteworkbysourcy.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "sitework-by-sourcy",
+    "construction",
+    "contractors",
+    "project-management",
+    "estimating",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Sitework by Sourcy",
+        "shortDescription": "Manage construction projects, change orders, invoices and shared files.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

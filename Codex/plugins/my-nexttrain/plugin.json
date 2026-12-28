@@ -1,0 +1,32 @@
+{
+  "name": "my-nexttrain",
+  "description": "Find departures, route coverage and service alerts for selected US transit networks.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://mynexttrain.app",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "my-nexttrain",
+    "transit",
+    "trains",
+    "subway",
+    "bus",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "My NextTrain",
+        "shortDescription": "Find departures, route coverage and service alerts for selected US transit networks.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

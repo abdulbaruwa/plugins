@@ -1,0 +1,22 @@
+{
+  "name": "bots-incorporated",
+  "displayName": "Bots Incorporated",
+  "version": "1.0.0+claude.5a8e3fbf",
+  "description": "Bot Mall by Bots Incorporated lets any AI assistant search real local businesses across 12 aisles, read live prices and open times, and hand the person a link to confirm a booking. Reading listings needs no sign-in, and the person always confirms and approves before anything reaches the business. Only good bots.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://botsincorporated.com/mall",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "bots-incorporated",
+    "bot-mall",
+    "local-business",
+    "booking",
+    "marketplace",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

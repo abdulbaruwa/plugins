@@ -1,0 +1,23 @@
+{
+  "name": "blueprint-by-sourcy",
+  "displayName": "Blueprint by Sourcy",
+  "version": "1.0.0+claude.3408227a",
+  "description": "Blueprint by Sourcy is project management, CRM and billing software for architecture and engineering firms. This connector works in your firm's account with the access you already have. Read projects, schedules, clients, leads, proposals, invoices, tasks, hours and client email. Create and update tasks, meetings, notes, leads and projects; draft and send proposals, invoices and emails. Ask \"What's on my plate today?\" or \"Summarize this project before my client call\". It never charges a card, refunds or moves money. Sign-in is OAuth with a Blueprint account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://blueprintbysourcy.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "blueprint-by-sourcy",
+    "architecture",
+    "engineering",
+    "project-management",
+    "crm",
+    "billing",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

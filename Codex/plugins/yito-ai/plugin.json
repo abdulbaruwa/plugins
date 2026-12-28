@@ -1,0 +1,32 @@
+{
+  "name": "yito-ai",
+  "description": "Compare media models, check credit quotes and track approved generation jobs.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://yito.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "yito",
+    "ai-video",
+    "ai-image",
+    "avatar",
+    "audio",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Yito AI",
+        "shortDescription": "Compare media models, check credit quotes and track approved generation jobs.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

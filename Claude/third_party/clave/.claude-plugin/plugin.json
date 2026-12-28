@@ -1,0 +1,22 @@
+{
+  "name": "clave",
+  "displayName": "Clave",
+  "version": "1.0.0+claude.d0755870",
+  "description": "Ask James, Clave's AI for restaurant operators, about your sales, stores and operations, and start work in your connected systems. James sees only what you can see in Clave.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://tryclave.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "clave",
+    "restaurants",
+    "operations",
+    "sales",
+    "analytics",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

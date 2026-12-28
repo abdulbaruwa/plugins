@@ -1,0 +1,32 @@
+{
+  "name": "heritage-passport",
+  "description": "Screen citizenship by descent using family birth countries and years and review next steps.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.heritagepassport.co",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "heritage-passport",
+    "citizenship",
+    "ancestry",
+    "genealogy",
+    "second-passport",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Heritage Passport",
+        "shortDescription": "Screen citizenship by descent using family birth countries and years and review next steps.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

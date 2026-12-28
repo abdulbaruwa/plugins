@@ -1,0 +1,32 @@
+{
+  "name": "enterpret",
+  "description": "Find customer feedback across support tickets, calls, surveys and reviews with links to sources.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.enterpret.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "enterpret",
+    "customer-feedback",
+    "customer-intelligence",
+    "analytics",
+    "support",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Enterpret",
+        "shortDescription": "Find customer feedback across support tickets, calls, surveys and reviews with links to sources.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

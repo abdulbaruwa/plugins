@@ -1,0 +1,22 @@
+{
+  "name": "primed-systems",
+  "displayName": "Primed Systems",
+  "version": "1.0.0+claude.a67f516d",
+  "description": "Check whether AI crawlers can reach and read your website. You get a score out of 100, a pass, warn or fail result for each check with the evidence quoted from the site, and up to five fixes in order of impact. Works without an account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://primed.so",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "primed-systems",
+    "ai-visibility",
+    "ai-crawlers",
+    "seo",
+    "website-audit",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

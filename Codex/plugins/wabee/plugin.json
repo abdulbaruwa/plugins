@@ -1,0 +1,32 @@
+{
+  "name": "wabee",
+  "description": "Find WhatsApp conversations and prepare replies and approved message templates.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://wabee.chat",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "wabee",
+    "whatsapp",
+    "messaging",
+    "inbox",
+    "customer-support",
+    "crm"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Wabee",
+        "shortDescription": "Find WhatsApp conversations and prepare replies and approved message templates.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

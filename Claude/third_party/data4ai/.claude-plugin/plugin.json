@@ -1,0 +1,19 @@
+{
+  "name": "data4ai",
+  "displayName": "data4ai",
+  "version": "1.0.0+claude.f2c13ccd",
+  "description": "Look up read-only professional esports data including match scores, win probabilities, Elo team rankings, and tournaments across CS2, League of Legends, Valorant, Dota 2, and more.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://data4ai.xyz",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "data4ai",
+    "mcp",
+    "integrations"
+  ],
+  "icon": "./assets/logo.png"
+}
