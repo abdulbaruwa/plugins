@@ -1,0 +1,26 @@
+{
+  "name": "getimg",
+  "displayName": "getimg.ai",
+  "version": "1.0.0+claude.64988fc0",
+  "description": "Generate and edit images, video, music, speech, and sound effects with your getimg.ai account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://getimg.ai/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "getimg",
+    "getimg.ai",
+    "image generation",
+    "image editing",
+    "video generation",
+    "text to speech",
+    "music",
+    "sound effects",
+    "ai art",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "career-adapter": {
+      "type": "streamable-http",
+      "url": "https://mcp.careeradapter.ai/mcp-grok-v1"
+    }
+  }
+}

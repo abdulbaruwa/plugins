@@ -1,0 +1,35 @@
+{
+  "name": "covanic",
+  "description": "The all-in-one home for your organization: create docs, boards and tasks together, talk in channels, publish it all as your website, and run memberships.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://covanic.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "covanic",
+    "workspace",
+    "docs",
+    "boards",
+    "tasks",
+    "channels",
+    "website",
+    "memberships",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Covanic",
+        "shortDescription": "The all-in-one home for your organization: create docs, boards and tasks together, talk in channels, publish it all as your website, and run",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -20,7 +20,7 @@
     "support",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
@@ -29,7 +29,7 @@
         "shortDescription": "Search and book hotels, shorten or cancel stays, and check support cases in Engine.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
-        "logo": "./assets/logo.png"
+        "logo": "./assets/logo.svg"
       }
     }
   }

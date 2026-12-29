@@ -1,0 +1,32 @@
+{
+  "name": "mapsocket",
+  "description": "Ask about the geofences in your MapSocket project: list them, check which ones contain a point or a list of points, find the nearest ones and measure how far a point is from an edge. It also lists your places and beacons and looks up ground elevation. All ten tools are read-only, and none can show tracked users, trips or events.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://mapsocket.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "mapsocket",
+    "geofences",
+    "places",
+    "beacons",
+    "elevation",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "MapSocket",
+        "shortDescription": "Ask about the geofences in your MapSocket project: list them, check which ones contain a point or a list of points, find the nearest ones an",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

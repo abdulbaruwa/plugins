@@ -1,0 +1,21 @@
+{
+  "name": "hotelprice",
+  "displayName": "HotelPrice",
+  "version": "1.0.0+claude.198c0939",
+  "description": "Compare indicative hotel prices for your whole stay, check property details and open HotelPrice with your dates and guests to confirm availability and book.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.hotelprice.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "hotelprice",
+    "hotels",
+    "travel",
+    "hotel prices",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

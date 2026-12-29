@@ -1,8 +1,8 @@
 {
   "name": "keboola",
   "displayName": "Keboola",
-  "version": "1.0.0+claude.3a0c6e09",
-  "description": "Explore and query your Keboola projects, build SQL transformations and flows, and debug failed jobs.",
+  "version": "1.0.0+claude.a2efd2dd",
+  "description": "Explore and query project data, build and run SQL transformations and flows, debug jobs, and manage Data Streams, data apps, and semantic models in Keboola.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,9 +14,12 @@
     "keboola",
     "data platform",
     "etl",
-    "sql",
     "data pipelines",
+    "sql",
     "transformations",
+    "flows",
+    "data apps",
+    "semantic models",
     "mcp"
   ],
   "icon": "./assets/logo.png"

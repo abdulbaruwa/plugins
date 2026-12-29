@@ -1,8 +1,8 @@
 {
   "name": "easypdf",
   "displayName": "easyPDF",
-  "version": "1.0.0+claude.e67fa1de",
-  "description": "Edit, compress, merge, split, translate, and convert PDF files with easyPDF.",
+  "version": "1.0.0+claude.704e51ce",
+  "description": "Edit PDF text with original fonts, compress, merge, split, rotate, protect, watermark, translate, and convert PDFs to Word, Excel, or PowerPoint with easyPDF.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -16,7 +16,11 @@
     "pdf editor",
     "compress pdf",
     "merge pdf",
+    "split pdf",
+    "translate pdf",
     "convert pdf",
+    "pdf to word",
+    "protect pdf",
     "mcp"
   ],
   "icon": "./assets/logo.png"

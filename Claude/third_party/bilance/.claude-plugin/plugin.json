@@ -1,0 +1,25 @@
+{
+  "name": "bilance",
+  "displayName": "Bilance",
+  "version": "1.0.0+claude.31ecd7ab",
+  "description": "Ask about your Bilance spending, budgets, recurring payments, and net worth, and tidy up your records. Never moves money.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://bilanceapp.com/help/connect-ai-apps",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "bilance",
+    "personal finance",
+    "budgeting",
+    "spending",
+    "net worth",
+    "subscriptions",
+    "transactions",
+    "bank sync",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

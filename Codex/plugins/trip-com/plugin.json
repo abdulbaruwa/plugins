@@ -1,0 +1,31 @@
+{
+  "name": "trip-com",
+  "description": "Looking for your next flight? Search and compare flights directly in Grok with Trip.com! Whether you have specific dates in mind or flexible travel plans, explore fares and find a flight that fits your schedule and budget.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.trip.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "trip.com",
+    "flights",
+    "travel",
+    "airfare",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Trip.com",
+        "shortDescription": "Looking for your next flight? Search and compare flights directly in Grok with Trip.com! Whether you have specific dates in mind or flexible",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "instafill",
+  "displayName": "Instafill.ai",
+  "version": "1.0.0+claude.db84d215",
+  "description": "Fill any PDF form from your files, saved profiles, or a few lines of text, search your form library, and download the finished document.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://instafill.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "instafill",
+    "pdf",
+    "forms",
+    "form-filling",
+    "documents",
+    "paperwork",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

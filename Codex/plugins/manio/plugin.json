@@ -1,0 +1,32 @@
+{
+  "name": "manio",
+  "description": "Read-only access to your Brazilian bank accounts, credit cards, investments and loans through Open Finance. Ask about spending by category or merchant, net worth across all your banks, and personal vs business (PJ) accounts. Sign-in uses OAuth: Manio never sees bank passwords, and no tool can move money.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://manio.app/en/ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "manio",
+    "open-finance",
+    "banking",
+    "brazil",
+    "transactions",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Manio",
+        "shortDescription": "Read-only access to your Brazilian bank accounts, credit cards, investments and loans through Open Finance. Ask about spending by category o",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

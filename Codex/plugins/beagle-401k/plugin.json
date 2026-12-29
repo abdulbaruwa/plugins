@@ -1,0 +1,31 @@
+{
+  "name": "beagle-401k",
+  "description": "Look up a U.S. employer's 401(k) plan: who the provider is, where to log in, whether the employer contributes, plan status and fees, and how to track down an old 401(k) from a former job. Covers about 1.2 million private-sector plans from public Form 5500 filings. Read-only, no sign-in, and it never asks for Social Security numbers or passwords. Some answers include one line about Beagle's own paid 401(k) search service, labeled \"Beagle (paid)\".",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://meetbeagle.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "beagle",
+    "401k",
+    "retirement",
+    "benefits",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Beagle 401(k)",
+        "shortDescription": "Look up a U.S. employer's 401(k) plan: who the provider is, where to log in, whether the employer contributes, plan status and fees, and how",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "tradechain",
+  "description": "Research UK tradespeople using customer reviews and Companies House records.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.trade-chain.xyz",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "tradechain",
+    "tradespeople",
+    "companies-house",
+    "due-diligence",
+    "reviews",
+    "uk",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "TradeChain",
+        "shortDescription": "Research UK tradespeople using customer reviews and Companies House records.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

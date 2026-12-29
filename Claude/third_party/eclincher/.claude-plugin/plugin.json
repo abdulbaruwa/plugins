@@ -1,0 +1,23 @@
+{
+  "name": "eclincher",
+  "displayName": "Eclincher",
+  "version": "1.0.0+claude.d727df0f",
+  "description": "Eclincher connects Grok to your full social media stack: publishing, unified inbox, and analytics across all major networks, including Facebook, Instagram, LinkedIn, X, and YouTube.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.eclincher.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "eclincher",
+    "social-media",
+    "publishing",
+    "inbox",
+    "analytics",
+    "agencies",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

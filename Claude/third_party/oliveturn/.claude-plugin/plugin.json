@@ -1,0 +1,22 @@
+{
+  "name": "oliveturn",
+  "displayName": "OliveTurn",
+  "version": "1.0.0+claude.883334ee",
+  "description": "If you can read the research, your AI should too. Let it analyze scholarly full text from trusted sources you can access. Research Connect is an access and evidence broker for scholarly literature, not a search engine, working with your own entitlements or those of your institution or library.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://research-connect.oliveturn.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "oliveturn",
+    "research-connect",
+    "research",
+    "scholarly",
+    "literature",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

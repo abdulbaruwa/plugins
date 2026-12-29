@@ -1,0 +1,22 @@
+{
+  "name": "contentgrove",
+  "displayName": "contentgrove",
+  "version": "1.0.0+claude.c1f055c2",
+  "description": "See which YouTube videos drive sales for your business. Compare them by views, tracked clicks, conversions, and attributed revenue. Review your tracking links and funnels, and see where your audience is and which devices they use.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://contentgrove.io",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "contentgrove",
+    "youtube",
+    "analytics",
+    "attribution",
+    "marketing",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

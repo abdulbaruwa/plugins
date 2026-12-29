@@ -1,0 +1,32 @@
+{
+  "name": "torim",
+  "description": "Find service businesses in Israel and manage appointment times and waitlists.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://torim.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "torim",
+    "appointments",
+    "booking",
+    "scheduling",
+    "israel",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Torim",
+        "shortDescription": "Find service businesses in Israel and manage appointment times and waitlists.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

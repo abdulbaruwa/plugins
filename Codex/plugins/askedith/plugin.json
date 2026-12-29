@@ -1,0 +1,31 @@
+{
+  "name": "askedith",
+  "description": "AskEdith helps families find care for an aging parent. Tell it a city and what you need, and it shows nearby assisted living, memory care, nursing homes, home care agencies, rehab after a hospital stay, elder law attorneys, hospice and other senior care services. Each result has ratings, an address, a phone number and a website. It covers more than 1 million providers across the US, is free, and needs no sign-up.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://askedith.org",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "askedith",
+    "senior-care",
+    "assisted-living",
+    "home-care",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AskEdith",
+        "shortDescription": "AskEdith helps families find care for an aging parent. Tell it a city and what you need, and it shows nearby assisted living, memory care, n",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

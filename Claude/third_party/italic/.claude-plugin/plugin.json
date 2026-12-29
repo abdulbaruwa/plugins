@@ -1,8 +1,8 @@
 {
   "name": "italic",
   "displayName": "Italic",
-  "version": "1.0.0+claude.12191eeb",
-  "description": "Search, recap, and save your Italic voice notes, and review what your workflows drafted.",
+  "version": "1.0.0+claude.e5317279",
+  "description": "Search, recap, save, and edit your voice notes, manage settings and workflows, and approve or discard the drafts your workflows prepared in Italic.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,7 +13,10 @@
   "keywords": [
     "italic",
     "voice notes",
-    "notes",
+    "dictation",
+    "memos",
+    "clips",
+    "transcripts",
     "workflows",
     "productivity",
     "mcp"

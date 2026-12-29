@@ -1,6 +1,6 @@
 {
   "name": "easypdf",
-  "description": "Edit, compress, merge, split, translate, and convert PDF files with easyPDF.",
+  "description": "Edit PDF text with original fonts, compress, merge, split, rotate, protect, watermark, translate, and convert PDFs to Word, Excel, or PowerPoint with easyPDF.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,16 +14,20 @@
     "pdf editor",
     "compress pdf",
     "merge pdf",
+    "split pdf",
+    "translate pdf",
     "convert pdf",
+    "pdf to word",
+    "protect pdf",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "easyPDF",
-        "shortDescription": "Edit, compress, merge, split, translate, and convert PDF files with easyPDF.",
+        "shortDescription": "Edit PDF text with original fonts, compress, merge, split, rotate, protect, watermark, translate, and convert PDFs to Word, Excel, or PowerP",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

@@ -1,0 +1,21 @@
+{
+  "name": "askedith",
+  "displayName": "AskEdith",
+  "version": "1.0.0+claude.e0aa04cb",
+  "description": "AskEdith helps families find care for an aging parent. Tell it a city and what you need, and it shows nearby assisted living, memory care, nursing homes, home care agencies, rehab after a hospital stay, elder law attorneys, hospice and other senior care services. Each result has ratings, an address, a phone number and a website. It covers more than 1 million providers across the US, is free, and needs no sign-up.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://askedith.org",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "askedith",
+    "senior-care",
+    "assisted-living",
+    "home-care",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

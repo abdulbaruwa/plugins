@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "elioplus": {
+      "type": "streamable-http",
+      "url": "https://mcp.elioplus.com/mcp"
+    }
+  }
+}

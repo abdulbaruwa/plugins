@@ -1,0 +1,32 @@
+{
+  "name": "affogato-ai",
+  "description": "Affogato is a creative studio for AI images, video and audio. Describe what you want and Affogato makes it: images from a prompt, image edits, short videos from a prompt or an image, voiceovers in library voices, and product photos placed into ad scenes. It gives access to 120+ image, video and audio models through one account, and everything is saved to your Affogato library. Requires an Affogato account; generations use the credits of the connected workspace.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://affogato.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "affogato",
+    "ai-images",
+    "ai-video",
+    "text-to-speech",
+    "product-photos",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Affogato AI",
+        "shortDescription": "Affogato is a creative studio for AI images, video and audio. Describe what you want and Affogato makes it: images from a prompt, image edit",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "maxrewards",
+  "description": "Review card spending, bills, expiring offers, subscriptions and points balances.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://maxrewards.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "maxrewards",
+    "mcp",
+    "integrations"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "MaxRewards",
+        "shortDescription": "Review card spending, bills, expiring offers, subscriptions and points balances.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

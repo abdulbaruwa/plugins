@@ -1,0 +1,24 @@
+{
+  "name": "dearcfo",
+  "displayName": "Dear CFO",
+  "version": "1.0.0+claude.a73b81ab",
+  "description": "Ask Grok about your company's own numbers: P&L, balance sheet, and cash flow from QuickBooks/Xero, your Integrated Financial Model with forecast, Monday Morning Metrics, synced CRM and payments data, documents, and your scorecard. Each person signs in with their own Dear CFO login and sees only what they can in the app. Read-only.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://dearcfo.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "dearcfo",
+    "cfo",
+    "finance",
+    "accounting",
+    "quickbooks",
+    "xero",
+    "reporting",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

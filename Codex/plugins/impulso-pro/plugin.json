@@ -1,0 +1,29 @@
+{
+  "name": "impulso-pro",
+  "description": "Manage home service customers, visits, quotes, jobs and invoices in English or Spanish.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://impulsopro.io",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "impulso-pro",
+    "mcp",
+    "integrations"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Impulso Pro",
+        "shortDescription": "Manage home service customers, visits, quotes, jobs and invoices in English or Spanish.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

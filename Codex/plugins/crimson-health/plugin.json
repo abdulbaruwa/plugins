@@ -1,0 +1,36 @@
+{
+  "name": "crimson-health",
+  "description": "Read your Crimson Health medications, labs, wearable trends, and goals, and add journal notes.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.crimson.healthcare/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "crimson health",
+    "crimson",
+    "health record",
+    "medications",
+    "lab results",
+    "wearables",
+    "health journal",
+    "grok",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Crimson Health",
+        "shortDescription": "Read your Crimson Health medications, labs, wearable trends, and goals, and add journal notes.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      },
+      "onboardingSkill": "./skills/setup-crimson-health/SKILL.md"
+    }
+  }
+}

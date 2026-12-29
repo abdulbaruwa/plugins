@@ -1,0 +1,33 @@
+{
+  "name": "depthcarve",
+  "description": "Check laser presets and quotes and generate depth maps for CNC and laser engraving.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://depthcarve.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "depthcarve",
+    "cnc",
+    "laser",
+    "depth-map",
+    "relief",
+    "lightburn",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "DepthCarve",
+        "shortDescription": "Check laser presets and quotes and generate depth maps for CNC and laser engraving.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "customergpt",
+  "description": "Build AI customer-support chatbots from your website content, test their answers, get the embed code, and review conversations, leads and analytics. Requires a CustomerGPT plan with API access (Growth or higher).",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://customergpt.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "customergpt",
+    "chatbot",
+    "customer support",
+    "leads",
+    "analytics",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CustomerGPT",
+        "shortDescription": "Build AI customer-support chatbots from your website content, test their answers, get the embed code, and review conversations, leads and an",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

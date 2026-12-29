@@ -1,0 +1,20 @@
+{
+  "name": "poppin",
+  "displayName": "Poppin",
+  "version": "1.0.0+claude.c6ec6605",
+  "description": "Find events happening in Singapore: what's on near an address, MRT station or area, what's newly listed for your interests, and full event details. Read only, no account needed.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://poppin.sg",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "poppin",
+    "events",
+    "singapore",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

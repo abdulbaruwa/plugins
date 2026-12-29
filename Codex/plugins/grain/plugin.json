@@ -1,6 +1,6 @@
 {
   "name": "grain",
-  "description": "Search your Grain meeting recordings and transcripts for cited answers, follow-ups, and meeting prep.",
+  "description": "Search meetings, notes, action items, and transcripts, pull company dossiers, deals, and coaching feedback, and create clips and stories in Grain.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,18 +12,21 @@
     "grain",
     "meetings",
     "meeting recordings",
-    "transcripts",
-    "follow-ups",
     "meeting notes",
+    "transcripts",
+    "action items",
+    "deals",
+    "coaching",
+    "clips",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Grain",
-        "shortDescription": "Search your Grain meeting recordings and transcripts for cited answers, follow-ups, and meeting prep.",
+        "shortDescription": "Search meetings, notes, action items, and transcripts, pull company dossiers, deals, and coaching feedback, and create clips and stories in ",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.svg"

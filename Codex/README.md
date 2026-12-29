@@ -1,8 +1,8 @@
 # Codex plugin port
 
-A standalone Codex marketplace adapted from this repository's 243 Cursor plugin entries. Packages and tooling live under `Codex/`, with validation in `.github/workflows/codex-ci.yml`. The original plugin folders retain the upstream implementation.
+A standalone Codex marketplace adapted from this repository's 590 Cursor plugin entries. Packages and tooling live under `Codex/`, with validation in `.github/workflows/codex-ci.yml`. The original plugin folders retain the upstream implementation.
 
-The port exposes **214 packages**: 17 adapted workflow plugins, 160 provider MCP bundles, and 37 setup workflows requiring provider qualification. 29 host-specific or unimplemented entries are excluded. Read the [full compatibility review](COMPATIBILITY.md) before assuming feature parity or a connected service.
+The port exposes **556 packages**, including 17 adapted workflow plugins, 471 provider MCP bundles and 68 setup workflows. The catalog excludes 34 host-specific or unimplemented entries. Read the [full compatibility review](COMPATIBILITY.md) before assuming feature parity or a connected service.
 
 This is a community port. Original author metadata and each plugin's MIT license are preserved. It is not an official Cursor or OpenAI release.
 
@@ -62,4 +62,6 @@ When updating a port, compare it with the named source version, preserve attribu
 
 See [Keeping the Codex port current](UPDATING.md) for the fork/remotes, read-only source-diff checker, reconciliation checkpoints, and Codex CI workflow.
 
-The 7 December catalog retires Jobber and Salesforce Headless 360 and changes Xero to remote, read-only, native qualification. See [migration notes](../PORT-MIGRATIONS.md); this repository update does not uninstall existing packages or change saved client configuration.
+## 28 December update
+
+The latest 83 additions include 76 provider connections and seven setup skills. CoinBeacon, GanttMaster, HelpCenter.io, kcalamari, Pikzels, PlanPadel and Terrads need a native OAuth compatibility check before connecting. Engine uses its new light-mode icon. See the [migration notes](../PORT-MIGRATIONS.md) for earlier changes, including the retirement of Lemlist. Updating the catalog leaves existing installations and saved connections untouched.

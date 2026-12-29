@@ -1,6 +1,6 @@
 {
   "name": "newegg",
-  "description": "Browse Newegg deals on computer hardware and electronics, with item names, images, and prices.",
+  "description": "Search Newegg products and deals on computer hardware and electronics, compare prices and ratings, and read product details before buying on newegg.com.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -10,20 +10,22 @@
   "license": "MIT",
   "keywords": [
     "newegg",
-    "deals",
     "shopping",
+    "products",
+    "deals",
     "computer hardware",
     "electronics",
     "pc parts",
+    "prices",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Newegg",
-        "shortDescription": "Browse Newegg deals on computer hardware and electronics, with item names, images, and prices.",
+        "shortDescription": "Search Newegg products and deals on computer hardware and electronics, compare prices and ratings, and read product details before buying on",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

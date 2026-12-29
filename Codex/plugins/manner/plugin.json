@@ -1,0 +1,33 @@
+{
+  "name": "manner",
+  "description": "Manner is the shared home for your small business's facts, contacts, tasks, skills, roles, and rules. Read your business knowledge, save tasks and notes, and check drafts against your rules and voice.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.usemanner.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "manner",
+    "small-business",
+    "knowledge-base",
+    "tasks",
+    "contacts",
+    "productivity",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Manner",
+        "shortDescription": "Manner is the shared home for your small business's facts, contacts, tasks, skills, roles, and rules. Read your business knowledge, save tas",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

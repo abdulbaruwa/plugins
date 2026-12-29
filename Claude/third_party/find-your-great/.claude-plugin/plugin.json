@@ -1,0 +1,22 @@
+{
+  "name": "find-your-great",
+  "displayName": "Find Your Great",
+  "version": "1.0.0+claude.f13eecef",
+  "description": "Find Your Great gives you private feedback and coaching, drawn from your actual work. It reads your meetings and messages each day, takes meeting notes with no bot joining the call, and tells you what's working and what's holding you back, each point linked to its source. This connector lets your assistant read that record: \"I was told I don't push back enough. Does my work show that?\", \"What did I do last week?\" It reads your activities, meetings, feedback and job search.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://findyourgreat.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "find-your-great",
+    "feedback",
+    "coaching",
+    "meetings",
+    "career",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

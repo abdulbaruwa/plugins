@@ -1,8 +1,8 @@
 {
   "name": "insertchat",
   "displayName": "InsertChat",
-  "version": "1.0.0+claude.30df8025",
-  "description": "Review the calls and chats your InsertChat AI receptionist and chatbot handled, look up leads, and train your assistant.",
+  "version": "1.0.0+claude.6f71643c",
+  "description": "Triage the calls and chats your AI receptionist and chatbot handled, draft replies, look up leads, read reports, and add knowledge pages in InsertChat.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,10 +12,13 @@
   "license": "MIT",
   "keywords": [
     "insertchat",
-    "ai chatbot",
     "ai receptionist",
+    "ai chatbot",
+    "shared inbox",
     "customer support",
     "leads",
+    "reports",
+    "knowledge base",
     "mcp"
   ],
   "icon": "./assets/logo.png"

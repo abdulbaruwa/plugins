@@ -1,0 +1,32 @@
+{
+  "name": "upsmith",
+  "description": "UpSmith runs AI agents for home-services shops (HVAC, plumbing, electrical). This plugin lets shop owners and staff use Grok to operate their UpSmith agents.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://upsmith.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "upsmith",
+    "home-services",
+    "hvac",
+    "plumbing",
+    "electrical",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "UpSmith",
+        "shortDescription": "UpSmith runs AI agents for home-services shops (HVAC, plumbing, electrical). This plugin lets shop owners and staff use Grok to operate thei",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

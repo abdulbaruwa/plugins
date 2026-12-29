@@ -1,0 +1,32 @@
+{
+  "name": "freee",
+  "description": "Connect freee Accounting, HR, Invoicing, Sales, Project Management, IT Management and Sign to AI. Draft journal entries, register data, generate financial reports, calculate payroll, import estimates and log work hours, just by describing what you need.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.freee.co.jp/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "freee",
+    "accounting",
+    "hr",
+    "invoicing",
+    "payroll",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "freee",
+        "shortDescription": "Connect freee Accounting, HR, Invoicing, Sales, Project Management, IT Management and Sign to AI. Draft journal entries, register data, gene",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

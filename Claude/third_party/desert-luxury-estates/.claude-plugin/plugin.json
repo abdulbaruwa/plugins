@@ -1,0 +1,21 @@
+{
+  "name": "desert-luxury-estates",
+  "displayName": "Desert Luxury Estates",
+  "version": "1.0.0+claude.5611328b",
+  "description": "Find live availability and all-inclusive prices for luxury vacation homes with private pools in Palm Springs, Palm Desert, Rancho Mirage, Indian Wells and La Quinta, direct from Desert Luxury Estates. Search homes by dates, guests, city, bedrooms or pets, see home details, amenities and photos, and get an itemized quote for one home and dates with a link to book direct. Read-only, no sign-in.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.desertluxuryestates.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "desert-luxury-estates",
+    "palm-springs",
+    "vacation-rentals",
+    "travel",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

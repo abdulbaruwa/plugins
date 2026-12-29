@@ -1,0 +1,19 @@
+{
+  "name": "clickmassa",
+  "displayName": "ClickMassa",
+  "version": "1.0.0+claude.6818c197",
+  "description": "ClickMassa is a customer service and sales platform for WhatsApp, Instagram, Messenger, and Telegram. Check waiting conversations, open deals by stage, team sales, and overdue tasks.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://clickmassa.com.br",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "clickmassa",
+    "mcp",
+    "integrations"
+  ],
+  "icon": "./assets/logo.png"
+}

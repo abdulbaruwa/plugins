@@ -1,0 +1,33 @@
+{
+  "name": "finimpulse",
+  "description": "Financial datasets and market data API: real-time US stock quotes and trades, historical prices, financial statements, analyst estimates, SEC filings, insider transactions, and institutional ownership. Connect your FinImpulse account to access read-only financial data tools.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://finimpulse.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "finimpulse",
+    "finance",
+    "stocks",
+    "market-data",
+    "sec-filings",
+    "financial-statements",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "FinImpulse",
+        "shortDescription": "Financial datasets and market data API: real-time US stock quotes and trades, historical prices, financial statements, analyst estimates, SE",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "compabase",
+  "description": "Look up 3M+ Polish companies from KRS and CEIDG: financials, owners, tenders, sanctions, and public registers. Built for due diligence, sales research, and KYB in Cursor and Grok.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://compabase.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "compabase",
+    "polish companies",
+    "krs",
+    "nip",
+    "company data",
+    "business intelligence",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Compabase",
+        "shortDescription": "Look up 3M+ Polish companies from KRS and CEIDG: financials, owners, tenders, sanctions, and public registers. Built for due diligence, sale",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

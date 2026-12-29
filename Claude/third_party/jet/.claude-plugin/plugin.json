@@ -1,0 +1,23 @@
+{
+  "name": "jet",
+  "displayName": "JET",
+  "version": "1.0.0+claude.d1e07bfa",
+  "description": "JET city mobility: ask how to get from A to B and get a door-to-door route with a JET shared e-scooter on a live map, with time and price.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://jetshr.com.br",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "jet",
+    "scooters",
+    "e-scooter",
+    "mobility",
+    "routes",
+    "powerbank",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

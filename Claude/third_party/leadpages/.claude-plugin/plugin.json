@@ -1,0 +1,25 @@
+{
+  "name": "leadpages",
+  "displayName": "Leadpages",
+  "version": "1.0.0+claude.5d46086a",
+  "description": "Create, edit, and publish Leadpages landing pages, sites, blogs, and ad campaigns.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://leadpages.com/developers/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "leadpages",
+    "landing pages",
+    "website builder",
+    "blogs",
+    "ads",
+    "lead generation",
+    "conversion",
+    "marketing",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

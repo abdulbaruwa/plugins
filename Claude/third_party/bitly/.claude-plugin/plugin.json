@@ -1,0 +1,23 @@
+{
+  "name": "bitly",
+  "displayName": "Bitly",
+  "version": "1.0.0+claude.1ed1beb6",
+  "description": "Create, share, and track links and QR Codes with Bitly, so you can see what's working across every campaign. Brand your short links and customize your QR Codes, then update their destinations anytime. Ask how they're performing and get clear cross-channel analytics, without leaving the conversation.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://bitly.com/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "bitly",
+    "short-links",
+    "qr-codes",
+    "link-management",
+    "analytics",
+    "marketing",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

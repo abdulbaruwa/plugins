@@ -1,6 +1,6 @@
 {
   "name": "signal-house",
-  "description": "Send and track business SMS and MMS, manage phone numbers, and register 10DLC brands and campaigns in Signal House.",
+  "description": "Send and track SMS and MMS, buy and release phone numbers, register and appeal 10DLC brands and campaigns, and check wallet spend in Signal House.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,17 +13,20 @@
     "sms",
     "mms",
     "10dlc",
+    "brand registration",
+    "campaigns",
     "phone numbers",
+    "business texting",
     "messaging",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Signal House",
-        "shortDescription": "Send and track business SMS and MMS, manage phone numbers, and register 10DLC brands and campaigns in Signal House.",
+        "shortDescription": "Send and track SMS and MMS, buy and release phone numbers, register and appeal 10DLC brands and campaigns, and check wallet spend in Signal ",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

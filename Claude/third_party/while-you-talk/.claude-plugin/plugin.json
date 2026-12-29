@@ -1,0 +1,24 @@
+{
+  "name": "while-you-talk",
+  "displayName": "While You Talk",
+  "version": "1.0.0+claude.5b47c7de",
+  "description": "While You Talk lets you search selected calls, quote timestamped transcripts, review summaries and action items, track commitments across meetings, prepare a briefing, check research sources and get sales coaching. All seven tools are read-only. Try three fictional calls without a login, or sign in with a beta account and choose which meetings to share.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://whileyoutalk.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "while-you-talk",
+    "meetings",
+    "transcripts",
+    "calls",
+    "sales-coaching",
+    "briefings",
+    "summaries",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

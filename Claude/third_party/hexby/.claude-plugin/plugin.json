@@ -1,0 +1,22 @@
+{
+  "name": "hexby",
+  "displayName": "Hexby",
+  "version": "1.0.0+claude.74dcd5be",
+  "description": "Describe an app, page, or component, and Hexby turns your ideas into interactive designs you can explore and refine.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://hexby.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "hexby",
+    "ui-design",
+    "design",
+    "prototyping",
+    "handoff",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

@@ -2021,18 +2021,6 @@
       "category": "Productivity"
     },
     {
-      "name": "lemlist",
-      "source": {
-        "source": "local",
-        "path": "./plugins/lemlist"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Productivity"
-    },
-    {
       "name": "linqsender",
       "source": {
         "source": "local",
@@ -2565,6 +2553,4122 @@
       "source": {
         "source": "local",
         "path": "./plugins/zarla"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "17track",
+      "source": {
+        "source": "local",
+        "path": "./plugins/17track"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "acquisity",
+      "source": {
+        "source": "local",
+        "path": "./plugins/acquisity"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "agentline",
+      "source": {
+        "source": "local",
+        "path": "./plugins/agentline"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "agentmash",
+      "source": {
+        "source": "local",
+        "path": "./plugins/agentmash"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "aiapply",
+      "source": {
+        "source": "local",
+        "path": "./plugins/aiapply"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "anydo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/anydo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "apogee",
+      "source": {
+        "source": "local",
+        "path": "./plugins/apogee"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "asinrating",
+      "source": {
+        "source": "local",
+        "path": "./plugins/asinrating"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "askedith",
+      "source": {
+        "source": "local",
+        "path": "./plugins/askedith"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "beacons",
+      "source": {
+        "source": "local",
+        "path": "./plugins/beacons"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "bilance",
+      "source": {
+        "source": "local",
+        "path": "./plugins/bilance"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "buildy",
+      "source": {
+        "source": "local",
+        "path": "./plugins/buildy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "checkmyads",
+      "source": {
+        "source": "local",
+        "path": "./plugins/checkmyads"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "cobl",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cobl"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "connecteam",
+      "source": {
+        "source": "local",
+        "path": "./plugins/connecteam"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "crimson-health",
+      "source": {
+        "source": "local",
+        "path": "./plugins/crimson-health"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "daydream",
+      "source": {
+        "source": "local",
+        "path": "./plugins/daydream"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "dotsy",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dotsy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "eclincher",
+      "source": {
+        "source": "local",
+        "path": "./plugins/eclincher"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "fitnito",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fitnito"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "fyn",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fyn"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "getimg",
+      "source": {
+        "source": "local",
+        "path": "./plugins/getimg"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "gloriads",
+      "source": {
+        "source": "local",
+        "path": "./plugins/gloriads"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "grocerypulse",
+      "source": {
+        "source": "local",
+        "path": "./plugins/grocerypulse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "helpdesky",
+      "source": {
+        "source": "local",
+        "path": "./plugins/helpdesky"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "hexby",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hexby"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "humetric",
+      "source": {
+        "source": "local",
+        "path": "./plugins/humetric"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "instafill",
+      "source": {
+        "source": "local",
+        "path": "./plugins/instafill"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "jet",
+      "source": {
+        "source": "local",
+        "path": "./plugins/jet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "juicer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/juicer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "leadpages",
+      "source": {
+        "source": "local",
+        "path": "./plugins/leadpages"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "leanscaper",
+      "source": {
+        "source": "local",
+        "path": "./plugins/leanscaper"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "leapio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/leapio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "loot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/loot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "lufthaven",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lufthaven"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "masonry",
+      "source": {
+        "source": "local",
+        "path": "./plugins/masonry"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "memoket",
+      "source": {
+        "source": "local",
+        "path": "./plugins/memoket"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "minds",
+      "source": {
+        "source": "local",
+        "path": "./plugins/minds"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "morel",
+      "source": {
+        "source": "local",
+        "path": "./plugins/morel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "nansen",
+      "source": {
+        "source": "local",
+        "path": "./plugins/nansen"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "nonito",
+      "source": {
+        "source": "local",
+        "path": "./plugins/nonito"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "noticed",
+      "source": {
+        "source": "local",
+        "path": "./plugins/noticed"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "officina",
+      "source": {
+        "source": "local",
+        "path": "./plugins/officina"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "oneup",
+      "source": {
+        "source": "local",
+        "path": "./plugins/oneup"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ordalie",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ordalie"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "parcellab",
+      "source": {
+        "source": "local",
+        "path": "./plugins/parcellab"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "parloa",
+      "source": {
+        "source": "local",
+        "path": "./plugins/parloa"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "perigon",
+      "source": {
+        "source": "local",
+        "path": "./plugins/perigon"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "planewx",
+      "source": {
+        "source": "local",
+        "path": "./plugins/planewx"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "planoly",
+      "source": {
+        "source": "local",
+        "path": "./plugins/planoly"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "podtyper",
+      "source": {
+        "source": "local",
+        "path": "./plugins/podtyper"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "polymarket",
+      "source": {
+        "source": "local",
+        "path": "./plugins/polymarket"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ppc-io",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ppc-io"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "premierecopilot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/premierecopilot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "proofsource",
+      "source": {
+        "source": "local",
+        "path": "./plugins/proofsource"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "prosocial",
+      "source": {
+        "source": "local",
+        "path": "./plugins/prosocial"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "publora",
+      "source": {
+        "source": "local",
+        "path": "./plugins/publora"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "pylon",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pylon"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "raygun",
+      "source": {
+        "source": "local",
+        "path": "./plugins/raygun"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "reachkit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/reachkit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "reap",
+      "source": {
+        "source": "local",
+        "path": "./plugins/reap"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "receiptor-ai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/receiptor-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "relay",
+      "source": {
+        "source": "local",
+        "path": "./plugins/relay"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "repslog",
+      "source": {
+        "source": "local",
+        "path": "./plugins/repslog"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "revensi",
+      "source": {
+        "source": "local",
+        "path": "./plugins/revensi"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "rho",
+      "source": {
+        "source": "local",
+        "path": "./plugins/rho"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "runneth",
+      "source": {
+        "source": "local",
+        "path": "./plugins/runneth"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "salsmart",
+      "source": {
+        "source": "local",
+        "path": "./plugins/salsmart"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "section-store",
+      "source": {
+        "source": "local",
+        "path": "./plugins/section-store"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "simpledock",
+      "source": {
+        "source": "local",
+        "path": "./plugins/simpledock"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "sitewarming",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sitewarming"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "sleek",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sleek"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "smartlead",
+      "source": {
+        "source": "local",
+        "path": "./plugins/smartlead"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "snaplii",
+      "source": {
+        "source": "local",
+        "path": "./plugins/snaplii"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "snippet",
+      "source": {
+        "source": "local",
+        "path": "./plugins/snippet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "sota2",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sota2"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "spiderlook",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spiderlook"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "takeprofit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/takeprofit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "trendwidget",
+      "source": {
+        "source": "local",
+        "path": "./plugins/trendwidget"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "tripsy",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tripsy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "twelfth",
+      "source": {
+        "source": "local",
+        "path": "./plugins/twelfth"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "usercall",
+      "source": {
+        "source": "local",
+        "path": "./plugins/usercall"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "veriacta",
+      "source": {
+        "source": "local",
+        "path": "./plugins/veriacta"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "versatly",
+      "source": {
+        "source": "local",
+        "path": "./plugins/versatly"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "whatsable",
+      "source": {
+        "source": "local",
+        "path": "./plugins/whatsable"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "zendesk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/zendesk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "3gpp-scout",
+      "source": {
+        "source": "local",
+        "path": "./plugins/3gpp-scout"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "affogato-ai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/affogato-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ajel",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ajel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "bigcommerce",
+      "source": {
+        "source": "local",
+        "path": "./plugins/bigcommerce"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "blotato",
+      "source": {
+        "source": "local",
+        "path": "./plugins/blotato"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "boom-pay",
+      "source": {
+        "source": "local",
+        "path": "./plugins/boom-pay"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "brain-memory",
+      "source": {
+        "source": "local",
+        "path": "./plugins/brain-memory"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "chartd",
+      "source": {
+        "source": "local",
+        "path": "./plugins/chartd"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "cheapestinindia",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cheapestinindia"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "clappie",
+      "source": {
+        "source": "local",
+        "path": "./plugins/clappie"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "codekagu",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codekagu"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "convoke",
+      "source": {
+        "source": "local",
+        "path": "./plugins/convoke"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "desert-luxury-estates",
+      "source": {
+        "source": "local",
+        "path": "./plugins/desert-luxury-estates"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ditty-cards",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ditty-cards"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "emma",
+      "source": {
+        "source": "local",
+        "path": "./plugins/emma"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "everyn",
+      "source": {
+        "source": "local",
+        "path": "./plugins/everyn"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "expandeo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/expandeo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "fastexpert",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fastexpert"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "filify",
+      "source": {
+        "source": "local",
+        "path": "./plugins/filify"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "find-your-great",
+      "source": {
+        "source": "local",
+        "path": "./plugins/find-your-great"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "flinger",
+      "source": {
+        "source": "local",
+        "path": "./plugins/flinger"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "gestaoclick",
+      "source": {
+        "source": "local",
+        "path": "./plugins/gestaoclick"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "growpulse",
+      "source": {
+        "source": "local",
+        "path": "./plugins/growpulse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "guruwalk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/guruwalk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "hotelprice",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hotelprice"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "howbridge",
+      "source": {
+        "source": "local",
+        "path": "./plugins/howbridge"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "leadconnector",
+      "source": {
+        "source": "local",
+        "path": "./plugins/leadconnector"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "liftplan",
+      "source": {
+        "source": "local",
+        "path": "./plugins/liftplan"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "luma",
+      "source": {
+        "source": "local",
+        "path": "./plugins/luma"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "mailchimp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mailchimp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "memoring",
+      "source": {
+        "source": "local",
+        "path": "./plugins/memoring"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "mindmention",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mindmention"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "molecular-pour",
+      "source": {
+        "source": "local",
+        "path": "./plugins/molecular-pour"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "moneycoach",
+      "source": {
+        "source": "local",
+        "path": "./plugins/moneycoach"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "nubank",
+      "source": {
+        "source": "local",
+        "path": "./plugins/nubank"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "open-academy",
+      "source": {
+        "source": "local",
+        "path": "./plugins/open-academy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "opendoor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/opendoor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "productboard",
+      "source": {
+        "source": "local",
+        "path": "./plugins/productboard"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "realanalytica",
+      "source": {
+        "source": "local",
+        "path": "./plugins/realanalytica"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "releve-de-compte",
+      "source": {
+        "source": "local",
+        "path": "./plugins/releve-de-compte"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "secondinbox",
+      "source": {
+        "source": "local",
+        "path": "./plugins/secondinbox"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "shiftbrook",
+      "source": {
+        "source": "local",
+        "path": "./plugins/shiftbrook"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "spiking",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spiking"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "stealthcrx",
+      "source": {
+        "source": "local",
+        "path": "./plugins/stealthcrx"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "suncani-hvar",
+      "source": {
+        "source": "local",
+        "path": "./plugins/suncani-hvar"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "surrounders",
+      "source": {
+        "source": "local",
+        "path": "./plugins/surrounders"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "tally",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tally"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "tenured",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tenured"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "tovel-ai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tovel-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "traveldeals",
+      "source": {
+        "source": "local",
+        "path": "./plugins/traveldeals"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "trip-com",
+      "source": {
+        "source": "local",
+        "path": "./plugins/trip-com"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "upsmith",
+      "source": {
+        "source": "local",
+        "path": "./plugins/upsmith"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "wander",
+      "source": {
+        "source": "local",
+        "path": "./plugins/wander"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "wonder-film",
+      "source": {
+        "source": "local",
+        "path": "./plugins/wonder-film"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "wren",
+      "source": {
+        "source": "local",
+        "path": "./plugins/wren"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "y-combinator",
+      "source": {
+        "source": "local",
+        "path": "./plugins/y-combinator"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "admoji",
+      "source": {
+        "source": "local",
+        "path": "./plugins/admoji"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "alfredcamera",
+      "source": {
+        "source": "local",
+        "path": "./plugins/alfredcamera"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "apitally",
+      "source": {
+        "source": "local",
+        "path": "./plugins/apitally"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "arfiti",
+      "source": {
+        "source": "local",
+        "path": "./plugins/arfiti"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "armorial",
+      "source": {
+        "source": "local",
+        "path": "./plugins/armorial"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "artisthub24",
+      "source": {
+        "source": "local",
+        "path": "./plugins/artisthub24"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "assignpoint",
+      "source": {
+        "source": "local",
+        "path": "./plugins/assignpoint"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "badonion",
+      "source": {
+        "source": "local",
+        "path": "./plugins/badonion"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "beagle-401k",
+      "source": {
+        "source": "local",
+        "path": "./plugins/beagle-401k"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "befit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/befit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "bitget",
+      "source": {
+        "source": "local",
+        "path": "./plugins/bitget"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "bitly",
+      "source": {
+        "source": "local",
+        "path": "./plugins/bitly"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "blogr",
+      "source": {
+        "source": "local",
+        "path": "./plugins/blogr"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "career-adapter",
+      "source": {
+        "source": "local",
+        "path": "./plugins/career-adapter"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "chat613",
+      "source": {
+        "source": "local",
+        "path": "./plugins/chat613"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "clarifo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/clarifo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "cleri",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cleri"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "compabase",
+      "source": {
+        "source": "local",
+        "path": "./plugins/compabase"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "covanic",
+      "source": {
+        "source": "local",
+        "path": "./plugins/covanic"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "customergpt",
+      "source": {
+        "source": "local",
+        "path": "./plugins/customergpt"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "dashlink",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dashlink"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "davinci-ai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/davinci-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "dearcfo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dearcfo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "denkbot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/denkbot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "domoai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/domoai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "dover",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dover"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "elioplus",
+      "source": {
+        "source": "local",
+        "path": "./plugins/elioplus"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "empyrean",
+      "source": {
+        "source": "local",
+        "path": "./plugins/empyrean"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "everything-marketplaces",
+      "source": {
+        "source": "local",
+        "path": "./plugins/everything-marketplaces"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "evpick",
+      "source": {
+        "source": "local",
+        "path": "./plugins/evpick"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "faceless-video",
+      "source": {
+        "source": "local",
+        "path": "./plugins/faceless-video"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "finimpulse",
+      "source": {
+        "source": "local",
+        "path": "./plugins/finimpulse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "fitbest",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fitbest"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "floor-os",
+      "source": {
+        "source": "local",
+        "path": "./plugins/floor-os"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "fluxnote",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fluxnote"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "foliyo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/foliyo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "forminit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/forminit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "freee",
+      "source": {
+        "source": "local",
+        "path": "./plugins/freee"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "friday-studio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/friday-studio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "generaldash",
+      "source": {
+        "source": "local",
+        "path": "./plugins/generaldash"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "goodspace",
+      "source": {
+        "source": "local",
+        "path": "./plugins/goodspace"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "halfway",
+      "source": {
+        "source": "local",
+        "path": "./plugins/halfway"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "hermetiq",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hermetiq"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "hypewave",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hypewave"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "importyeti",
+      "source": {
+        "source": "local",
+        "path": "./plugins/importyeti"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "is-halal",
+      "source": {
+        "source": "local",
+        "path": "./plugins/is-halal"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "jakssem",
+      "source": {
+        "source": "local",
+        "path": "./plugins/jakssem"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "jobflurry",
+      "source": {
+        "source": "local",
+        "path": "./plugins/jobflurry"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "kaizer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kaizer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "koalafix",
+      "source": {
+        "source": "local",
+        "path": "./plugins/koalafix"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "lawengine",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lawengine"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "lightreel",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lightreel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "manio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/manio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "manner",
+      "source": {
+        "source": "local",
+        "path": "./plugins/manner"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "mapdove",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mapdove"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "mapsocket",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mapsocket"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "mawsool",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mawsool"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "mesh",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mesh"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "mitti",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mitti"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "muzekit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/muzekit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "neetocal",
+      "source": {
+        "source": "local",
+        "path": "./plugins/neetocal"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "neetochat",
+      "source": {
+        "source": "local",
+        "path": "./plugins/neetochat"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "neetodesk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/neetodesk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "neetoform",
+      "source": {
+        "source": "local",
+        "path": "./plugins/neetoform"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "neetoinvoice",
+      "source": {
+        "source": "local",
+        "path": "./plugins/neetoinvoice"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "neetokb",
+      "source": {
+        "source": "local",
+        "path": "./plugins/neetokb"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "neetorecord",
+      "source": {
+        "source": "local",
+        "path": "./plugins/neetorecord"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "nimbata",
+      "source": {
+        "source": "local",
+        "path": "./plugins/nimbata"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "nolang",
+      "source": {
+        "source": "local",
+        "path": "./plugins/nolang"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "oliveturn",
+      "source": {
+        "source": "local",
+        "path": "./plugins/oliveturn"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "oltia",
+      "source": {
+        "source": "local",
+        "path": "./plugins/oltia"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "onarrival",
+      "source": {
+        "source": "local",
+        "path": "./plugins/onarrival"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "opentracks",
+      "source": {
+        "source": "local",
+        "path": "./plugins/opentracks"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "oslo-explore",
+      "source": {
+        "source": "local",
+        "path": "./plugins/oslo-explore"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "owlixi",
+      "source": {
+        "source": "local",
+        "path": "./plugins/owlixi"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "parrotnotes",
+      "source": {
+        "source": "local",
+        "path": "./plugins/parrotnotes"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "perfectweek",
+      "source": {
+        "source": "local",
+        "path": "./plugins/perfectweek"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "plunko",
+      "source": {
+        "source": "local",
+        "path": "./plugins/plunko"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "poppin",
+      "source": {
+        "source": "local",
+        "path": "./plugins/poppin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "postcue",
+      "source": {
+        "source": "local",
+        "path": "./plugins/postcue"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ppl",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ppl"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "projekt",
+      "source": {
+        "source": "local",
+        "path": "./plugins/projekt"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "prpal",
+      "source": {
+        "source": "local",
+        "path": "./plugins/prpal"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "pudgy-pms",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pudgy-pms"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "pulsy",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pulsy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "qa-army",
+      "source": {
+        "source": "local",
+        "path": "./plugins/qa-army"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "qadvo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/qadvo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "quickbooks-desktop-via-conductor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/quickbooks-desktop-via-conductor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "raspberry-ai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/raspberry-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "readyroo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/readyroo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "reelsbuilder",
+      "source": {
+        "source": "local",
+        "path": "./plugins/reelsbuilder"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "reland",
+      "source": {
+        "source": "local",
+        "path": "./plugins/reland"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "sandbox-co",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sandbox-co"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "seepm",
+      "source": {
+        "source": "local",
+        "path": "./plugins/seepm"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "seline",
+      "source": {
+        "source": "local",
+        "path": "./plugins/seline"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "shopfront",
+      "source": {
+        "source": "local",
+        "path": "./plugins/shopfront"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "sinea",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sinea"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "stocktwits",
+      "source": {
+        "source": "local",
+        "path": "./plugins/stocktwits"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "stratosphere-diagrams",
+      "source": {
+        "source": "local",
+        "path": "./plugins/stratosphere-diagrams"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "streams",
+      "source": {
+        "source": "local",
+        "path": "./plugins/streams"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "strokes",
+      "source": {
+        "source": "local",
+        "path": "./plugins/strokes"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "supered",
+      "source": {
+        "source": "local",
+        "path": "./plugins/supered"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "talkmemo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/talkmemo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "teledirectmd",
+      "source": {
+        "source": "local",
+        "path": "./plugins/teledirectmd"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "teleion-labs",
+      "source": {
+        "source": "local",
+        "path": "./plugins/teleion-labs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "the-logging-app",
+      "source": {
+        "source": "local",
+        "path": "./plugins/the-logging-app"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "todev",
+      "source": {
+        "source": "local",
+        "path": "./plugins/todev"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "toneclone",
+      "source": {
+        "source": "local",
+        "path": "./plugins/toneclone"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "trafficor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/trafficor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "twelve-data",
+      "source": {
+        "source": "local",
+        "path": "./plugins/twelve-data"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "twenty",
+      "source": {
+        "source": "local",
+        "path": "./plugins/twenty"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "vinc",
+      "source": {
+        "source": "local",
+        "path": "./plugins/vinc"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "vinify",
+      "source": {
+        "source": "local",
+        "path": "./plugins/vinify"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "vitalsentinel",
+      "source": {
+        "source": "local",
+        "path": "./plugins/vitalsentinel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "voyage-labs",
+      "source": {
+        "source": "local",
+        "path": "./plugins/voyage-labs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "walmart",
+      "source": {
+        "source": "local",
+        "path": "./plugins/walmart"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "while-you-talk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/while-you-talk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "zuvrel",
+      "source": {
+        "source": "local",
+        "path": "./plugins/zuvrel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "3dstudio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/3dstudio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "adrenalinelist",
+      "source": {
+        "source": "local",
+        "path": "./plugins/adrenalinelist"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "agile-growth-labs",
+      "source": {
+        "source": "local",
+        "path": "./plugins/agile-growth-labs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "astorie",
+      "source": {
+        "source": "local",
+        "path": "./plugins/astorie"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "auction-scout",
+      "source": {
+        "source": "local",
+        "path": "./plugins/auction-scout"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "blueprint-by-sourcy",
+      "source": {
+        "source": "local",
+        "path": "./plugins/blueprint-by-sourcy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "bots-incorporated",
+      "source": {
+        "source": "local",
+        "path": "./plugins/bots-incorporated"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "brightturn",
+      "source": {
+        "source": "local",
+        "path": "./plugins/brightturn"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "cinebody",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cinebody"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "clave",
+      "source": {
+        "source": "local",
+        "path": "./plugins/clave"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "clickmassa",
+      "source": {
+        "source": "local",
+        "path": "./plugins/clickmassa"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "clipy",
+      "source": {
+        "source": "local",
+        "path": "./plugins/clipy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "coinbeacon",
+      "source": {
+        "source": "local",
+        "path": "./plugins/coinbeacon"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "contentgrove",
+      "source": {
+        "source": "local",
+        "path": "./plugins/contentgrove"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "cs2-pulse",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cs2-pulse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "data4ai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/data4ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "depthcarve",
+      "source": {
+        "source": "local",
+        "path": "./plugins/depthcarve"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "dx",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dx"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "easyregistry",
+      "source": {
+        "source": "local",
+        "path": "./plugins/easyregistry"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "enterpret",
+      "source": {
+        "source": "local",
+        "path": "./plugins/enterpret"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "estatereimagine",
+      "source": {
+        "source": "local",
+        "path": "./plugins/estatereimagine"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "exhibitview",
+      "source": {
+        "source": "local",
+        "path": "./plugins/exhibitview"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "fire-your-coach",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fire-your-coach"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "fun-factory",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fun-factory"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ganttmaster",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ganttmaster"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "get-carvis",
+      "source": {
+        "source": "local",
+        "path": "./plugins/get-carvis"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "goony",
+      "source": {
+        "source": "local",
+        "path": "./plugins/goony"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "grantdata",
+      "source": {
+        "source": "local",
+        "path": "./plugins/grantdata"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "green-room",
+      "source": {
+        "source": "local",
+        "path": "./plugins/green-room"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "guestar",
+      "source": {
+        "source": "local",
+        "path": "./plugins/guestar"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "hardly-vacant",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hardly-vacant"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "havetml",
+      "source": {
+        "source": "local",
+        "path": "./plugins/havetml"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "helpcenter-io",
+      "source": {
+        "source": "local",
+        "path": "./plugins/helpcenter-io"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "heritage-passport",
+      "source": {
+        "source": "local",
+        "path": "./plugins/heritage-passport"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "impulso-pro",
+      "source": {
+        "source": "local",
+        "path": "./plugins/impulso-pro"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "kcalamari",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kcalamari"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "kira-ai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kira-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "lido-edu",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lido-edu"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "lifttrack",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lifttrack"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "maxrewards",
+      "source": {
+        "source": "local",
+        "path": "./plugins/maxrewards"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "mini-course-generator",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mini-course-generator"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "mirame",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mirame"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "moldraw",
+      "source": {
+        "source": "local",
+        "path": "./plugins/moldraw"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "my-nexttrain",
+      "source": {
+        "source": "local",
+        "path": "./plugins/my-nexttrain"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "mydomainer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mydomainer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "mytripdude",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mytripdude"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "neatrip",
+      "source": {
+        "source": "local",
+        "path": "./plugins/neatrip"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "nene-media",
+      "source": {
+        "source": "local",
+        "path": "./plugins/nene-media"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "okrs-tool",
+      "source": {
+        "source": "local",
+        "path": "./plugins/okrs-tool"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "peakai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/peakai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "peasy",
+      "source": {
+        "source": "local",
+        "path": "./plugins/peasy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "pierce",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pierce"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "pikzels",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pikzels"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "planpadel",
+      "source": {
+        "source": "local",
+        "path": "./plugins/planpadel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "platform-executive",
+      "source": {
+        "source": "local",
+        "path": "./plugins/platform-executive"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "plumbers-with-ai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/plumbers-with-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "primed-systems",
+      "source": {
+        "source": "local",
+        "path": "./plugins/primed-systems"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "querybear",
+      "source": {
+        "source": "local",
+        "path": "./plugins/querybear"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "quillshield",
+      "source": {
+        "source": "local",
+        "path": "./plugins/quillshield"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "sakura-seats",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sakura-seats"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "scalepilot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/scalepilot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "sensya",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sensya"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "sit-connect",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sit-connect"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "sitework-by-sourcy",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sitework-by-sourcy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "skilllr",
+      "source": {
+        "source": "local",
+        "path": "./plugins/skilllr"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "smb-listings",
+      "source": {
+        "source": "local",
+        "path": "./plugins/smb-listings"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "spellingjoy",
+      "source": {
+        "source": "local",
+        "path": "./plugins/spellingjoy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "superset",
+      "source": {
+        "source": "local",
+        "path": "./plugins/superset"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "synch",
+      "source": {
+        "source": "local",
+        "path": "./plugins/synch"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "take",
+      "source": {
+        "source": "local",
+        "path": "./plugins/take"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "terrads",
+      "source": {
+        "source": "local",
+        "path": "./plugins/terrads"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "tiro",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tiro"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "toku",
+      "source": {
+        "source": "local",
+        "path": "./plugins/toku"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "torim",
+      "source": {
+        "source": "local",
+        "path": "./plugins/torim"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "totem-vc",
+      "source": {
+        "source": "local",
+        "path": "./plugins/totem-vc"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "trabajos-online",
+      "source": {
+        "source": "local",
+        "path": "./plugins/trabajos-online"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "tradechain",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tradechain"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "tradic",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tradic"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "trellodial",
+      "source": {
+        "source": "local",
+        "path": "./plugins/trellodial"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "wabee",
+      "source": {
+        "source": "local",
+        "path": "./plugins/wabee"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "weddingkart",
+      "source": {
+        "source": "local",
+        "path": "./plugins/weddingkart"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "yito-ai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/yito-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "zolt-ai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/zolt-ai"
       },
       "policy": {
         "installation": "AVAILABLE",

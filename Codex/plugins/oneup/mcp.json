@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "oneup": {
+      "type": "streamable-http",
+      "url": "https://feed.oneupapp.io/mcp/oneup"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "walmart",
+  "description": "Connect Grok Bot to Walmart's MCP server at sparky-mcp.walmart.com.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.walmart.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "walmart",
+    "shopping",
+    "groceries",
+    "retail",
+    "grok",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Walmart",
+        "shortDescription": "Connect Grok Bot to Walmart's MCP server at sparky-mcp.walmart.com.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/setup-walmart/SKILL.md"
+    }
+  }
+}

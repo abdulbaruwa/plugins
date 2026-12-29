@@ -1,11 +1,11 @@
 {
   "name": "contextqa",
-  "description": "Author, run, and debug ContextQA test cases.",
+  "description": "Write, generate, and run browser, mobile, and API tests, investigate failures, analyze pull request impact, and reproduce bugs with ContextQA.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
   },
-  "homepage": "https://contextqa.com",
+  "homepage": "https://mcp.contextqa.com/docs",
   "repository": "https://github.com/cursor/plugins",
   "license": "MIT",
   "keywords": [
@@ -14,15 +14,19 @@
     "qa",
     "test automation",
     "end-to-end tests",
+    "api testing",
+    "test generation",
+    "regression",
+    "bug reproduction",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "ContextQA",
-        "shortDescription": "Author, run, and debug ContextQA test cases.",
+        "shortDescription": "Write, generate, and run browser, mobile, and API tests, investigate failures, analyze pull request impact, and reproduce bugs with ContextQ",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

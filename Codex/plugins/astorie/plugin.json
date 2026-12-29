@@ -1,0 +1,32 @@
+{
+  "name": "astorie",
+  "description": "Compare image and video models, check credit costs and manage media projects.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://astorie.ai/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "astorie",
+    "image-generation",
+    "video-generation",
+    "ai-media",
+    "canvas",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Astorie",
+        "shortDescription": "Compare image and video models, check credit costs and manage media projects.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

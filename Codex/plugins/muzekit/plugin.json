@@ -1,0 +1,33 @@
+{
+  "name": "muzekit",
+  "description": "Embed a white-label image, video and PDF editor in your product, with hosted templates, brand kits, storage and API renders.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://muzekit.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "muzekit",
+    "design",
+    "templates",
+    "video",
+    "pdf",
+    "rendering",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Muzekit",
+        "shortDescription": "Embed a white-label image, video and PDF editor in your product, with hosted templates, brand kits, storage and API renders.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "totem-vc",
+  "description": "Query venture funds, portfolio companies, deals, financials and investment notes.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://totemvc.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "totem",
+    "totem-vc",
+    "venture-capital",
+    "portfolio",
+    "deals",
+    "funds",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Totem VC",
+        "shortDescription": "Query venture funds, portfolio companies, deals, financials and investment notes.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

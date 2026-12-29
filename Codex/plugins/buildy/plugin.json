@@ -1,0 +1,35 @@
+{
+  "name": "buildy",
+  "description": "Create, edit, preview, and publish websites, web apps, online stores, and sales funnels with Buildy.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.buildy.ai/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "buildy",
+    "website builder",
+    "app builder",
+    "online store",
+    "sales funnel",
+    "landing page",
+    "ai builder",
+    "publishing",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Buildy",
+        "shortDescription": "Create, edit, preview, and publish websites, web apps, online stores, and sales funnels with Buildy.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

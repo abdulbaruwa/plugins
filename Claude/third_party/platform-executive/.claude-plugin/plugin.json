@@ -1,0 +1,22 @@
+{
+  "name": "platform-executive",
+  "displayName": "Platform Executive",
+  "version": "1.0.0+claude.21cf8fd1",
+  "description": "Connect directly to Platform Executive's strategic intelligence database. Search 7,100+ company SWOT analyses, city PEST strategic profiles, industry briefs, research studies, and the full 13-week Disruption Signal Monitor across 12 industries. Free anonymous access covers search, executive summaries, flagship Apple Inc and London reports, and all Disruption Signals; sign in via OAuth for full Premium and Corporate reports and side-by-side entity comparisons.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.platformexecutive.com/data-api-strategic-intelligence/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "platform-executive",
+    "strategic-intelligence",
+    "swot",
+    "market-research",
+    "industry-analysis",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "mini-course-generator",
+  "description": "Build, edit and publish interactive courses and manage learner access.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://minicoursegenerator.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "mini-course-generator",
+    "courses",
+    "learning",
+    "lms",
+    "scorm",
+    "education",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Mini Course Generator",
+        "shortDescription": "Build, edit and publish interactive courses and manage learner access.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

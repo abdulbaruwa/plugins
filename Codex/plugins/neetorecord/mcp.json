@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "neetorecord": {
+      "type": "streamable-http",
+      "url": "https://connect.neetorecord.com/mcp/messages"
+    }
+  }
+}

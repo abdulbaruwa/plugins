@@ -1,6 +1,6 @@
 {
   "name": "zarla",
-  "description": "Build, edit, and publish websites hosted by Zarla.",
+  "description": "Build, edit, design, preview, and publish websites hosted by Zarla, from page blocks and SEO to logos and photos.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,17 +12,20 @@
     "zarla",
     "website builder",
     "websites",
+    "web design",
+    "landing pages",
+    "seo",
     "hosting",
     "small business",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Zarla",
-        "shortDescription": "Build, edit, and publish websites hosted by Zarla.",
+        "shortDescription": "Build, edit, design, preview, and publish websites hosted by Zarla, from page blocks and SEO to logos and photos.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

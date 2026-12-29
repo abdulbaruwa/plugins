@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "neetoform": {
+      "type": "streamable-http",
+      "url": "https://connect.neetoform.com/mcp/messages"
+    }
+  }
+}

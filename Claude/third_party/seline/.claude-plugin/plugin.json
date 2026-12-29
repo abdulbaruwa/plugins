@@ -1,0 +1,23 @@
+{
+  "name": "seline",
+  "displayName": "Seline",
+  "version": "1.0.0+claude.1178a896",
+  "description": "Seline is a privacy-friendly website analytics platform. Connect your Seline account to analyze website traffic, understand visitor behavior, explore acquisition sources, track conversions, and get actionable insights using natural language.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://seline.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "seline",
+    "analytics",
+    "website",
+    "traffic",
+    "visitors",
+    "conversions",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

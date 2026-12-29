@@ -1,0 +1,32 @@
+{
+  "name": "lido-edu",
+  "description": "Research study options in China, tuition and scholarships with dated sources.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://china.lidoedu.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "lido-edu",
+    "education",
+    "china",
+    "universities",
+    "scholarships",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "LIDO EDU",
+        "shortDescription": "Research study options in China, tuition and scholarships with dated sources.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

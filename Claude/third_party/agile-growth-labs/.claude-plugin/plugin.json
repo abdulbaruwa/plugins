@@ -1,0 +1,21 @@
+{
+  "name": "agile-growth-labs",
+  "displayName": "Agile Growth Labs",
+  "version": "1.0.0+claude.35664fa1",
+  "description": "Read-only AI workflow tools, context tax, and client capacity calculators from Agile Growth Labs.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://agilegrowthlabs.com/for-agents",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "agile-growth-labs",
+    "ai-workflows",
+    "calculators",
+    "capacity-planning",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

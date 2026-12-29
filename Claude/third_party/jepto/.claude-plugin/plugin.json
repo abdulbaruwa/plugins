@@ -1,8 +1,8 @@
 {
   "name": "jepto",
   "displayName": "Jepto",
-  "version": "1.0.0+claude.3c4e0e87",
-  "description": "Ask about live Google Ads, GA4, Search Console, Meta Ads, and Google Business Profile data for your Jepto clients.",
+  "version": "1.0.0+claude.7341bc8d",
+  "description": "Query live ads, analytics, and search data for your clients, track KPIs and budgets, pause or enable Google Ads campaigns, and build reports in Jepto.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -16,7 +16,11 @@
     "ga4",
     "search console",
     "meta ads",
+    "google business profile",
     "marketing reports",
+    "kpis",
+    "budgets",
+    "agencies",
     "mcp"
   ],
   "icon": "./assets/logo.png"

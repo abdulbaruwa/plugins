@@ -1,6 +1,6 @@
 {
   "name": "esky",
-  "description": "Get travel information from eSky, the online travel agency, such as the destination countries eSky covers.",
+  "description": "List eSky destination countries and search and compare flight-and-hotel holiday packages, with prices, hotel details, and booking links.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -11,19 +11,21 @@
   "keywords": [
     "esky",
     "travel",
+    "holiday packages",
     "flights",
     "hotels",
-    "holidays",
     "destinations",
+    "vacations",
+    "trip planning",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "eSky",
-        "shortDescription": "Get travel information from eSky, the online travel agency, such as the destination countries eSky covers.",
+        "shortDescription": "List eSky destination countries and search and compare flight-and-hotel holiday packages, with prices, hotel details, and booking links.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

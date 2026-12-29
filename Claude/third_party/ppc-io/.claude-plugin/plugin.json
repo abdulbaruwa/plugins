@@ -1,0 +1,23 @@
+{
+  "name": "ppc-io",
+  "displayName": "PPC.io",
+  "version": "1.0.0+claude.bc519f31",
+  "description": "Postclick audits the landing page your ads send people to and tells you what to change on it.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://ppc.io/postclick",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "ppc-io",
+    "postclick",
+    "landing-page",
+    "ads",
+    "audit",
+    "copy",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

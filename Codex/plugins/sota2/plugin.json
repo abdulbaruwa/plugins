@@ -1,0 +1,32 @@
+{
+  "name": "sota2",
+  "description": "Find and compare AI solutions by industry and task.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.sota2.com/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "sota2",
+    "ai-companies",
+    "ai-solutions",
+    "vendor-comparison",
+    "rankings",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SOTA2",
+        "shortDescription": "Find and compare AI solutions by industry and task.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "name": "wolfram",
   "displayName": "Wolfram",
-  "version": "1.0.0+claude.7f00c59b",
+  "version": "1.0.0+claude.cfb172a2",
   "description": "Get computed answers from Wolfram|Alpha, run Wolfram Language code, and search Wolfram documentation.",
   "author": {
     "name": "Cursor",

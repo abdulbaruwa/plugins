@@ -1,0 +1,21 @@
+{
+  "name": "tenured",
+  "displayName": "Tenured",
+  "version": "1.0.0+claude.fcb9b908",
+  "description": "Tenured gives AI agents current, cited lessons and practitioner playbooks across product, design, marketing, sales, engineering, and video.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://asktenured.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "tenured",
+    "playbooks",
+    "lessons",
+    "knowledge",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "wabee",
+  "displayName": "Wabee",
+  "version": "1.0.0+claude.f902b35f",
+  "description": "Wabee is a shared WhatsApp inbox and messaging tool for businesses. Connect your workspace to find contacts, read chats, answer customers, send approved templates, check message delivery status, and review campaign performance. Sign in to Wabee through OAuth and choose your workspace.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://wabee.chat",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "wabee",
+    "whatsapp",
+    "messaging",
+    "inbox",
+    "customer-support",
+    "crm"
+  ],
+  "icon": "./assets/logo.png"
+}

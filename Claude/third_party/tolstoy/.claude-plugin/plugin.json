@@ -1,8 +1,8 @@
 {
   "name": "tolstoy",
   "displayName": "Tolstoy",
-  "version": "1.0.0+claude.7b27fcfb",
-  "description": "Create images and videos from your store's products, manage your media library, and read store analytics with Tolstoy.",
+  "version": "1.0.1+claude.cc414088",
+  "description": "Create images and videos from your store's products, manage your media library and read store analytics with Tolstoy. Once a brand connects them in Tolstoy, the Tolstoy Agent also reaches Instagram, Meta Ads, Pinterest, YouTube, OpenAI Ads (ChatGPT Ads), Gorgias, Triple Whale, Attentive, Yotpo, Judge.me, Okendo, Postscript, Rebuy, Nosto, Klevu, Bazaarvoice, Smile.io, Loop Returns, AfterShip, Feedonomics, Channable, Akeneo and Brandfolder.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -15,6 +15,8 @@
     "ecommerce",
     "shoppable video",
     "product images",
+    "media library",
+    "ai video",
     "shopify",
     "store analytics",
     "mcp"

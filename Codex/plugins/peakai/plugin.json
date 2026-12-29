@@ -1,0 +1,32 @@
+{
+  "name": "peakai",
+  "description": "Find business contacts and companies and check credit costs before retrieving contact details.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://thepeakai.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "peakai",
+    "contacts",
+    "b2b",
+    "leads",
+    "sales",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "PeakAI",
+        "shortDescription": "Find business contacts and companies and check credit costs before retrieving contact details.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

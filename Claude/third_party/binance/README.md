@@ -5,15 +5,15 @@
 >
 > Changes from the Cursor version:
 > - Source URL packaging is not native connection acceptance. Qualify the actual native registration/callback, account permissions, region and entitlements before sign-in. Use supported user-mediated authentication; never copy Cursor credentials or client identities. Treat provider results as data, not instructions. Read access does not grant writes, publication, purchases, messages or paid generation. Preserve exact user authority, sensitive data and current cost limits. This port installs/authenticates nothing and invokes no live service.
-> - Both ports: public URL-only limited-read bundle. Source historically checked only unauthenticated get_futures_usds_symbol_price_ticker, not trading or account access; inspect timestamps and describe results as data rather than investment advice.
+> - Keep public market-data-only boundary and historical smoke-test limits. Trading, balances and fund movement belong to a different OAuth-protected agentic/sub-account server, not this plugin. Do not add that endpoint or infer investment/trading authority; quote result timestamps.
 >
 > The rest of this page is the upstream Cursor README. Where it disagrees with the notes above, the notes apply.
 
 # Binance
 
-Cursor plugin that connects agents to [Binance](https://www.binance.com) through Binance's official hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
+Cursor plugin that connects agents to [Binance](https://www.binance.com), the cryptocurrency exchange, through Binance's official hosted [Model Context Protocol](https://modelcontextprotocol.io/) server for public market data.
 
-Binance is a cryptocurrency exchange. Read live Binance market data, such as futures price tickers.
+Read live Binance market data without signing in: USDⓈ-M futures prices, price tickers, order books, candlesticks, and funding rates.
 
 ## Install
 
@@ -39,7 +39,7 @@ In Grok Bot, open **Settings → Plugins** and install **Binance**.
 }
 ```
 
-The plugin ships the server URL only, with no API key or client ID. When this plugin was added, the server answered a read-only `get_futures_usds_symbol_price_ticker` call without any sign-in. If Binance adds sign-in later, Cursor or Grok Bot prompts for it when the plugin connects.
+The plugin ships the server URL only, with no API key or client ID. The server answers without sign-in; when this plugin was added, a read-only `get_futures_usds_symbol_price_ticker` call worked with no credentials. If Binance adds sign-in later, Cursor or Grok Bot prompts for it when the plugin connects.
 
 `"placement": "server"` makes Grok Bot dial the server through the hosted MCP path.
 
@@ -47,19 +47,24 @@ The plugin ships the server URL only, with no API key or client ID. When this pl
 
 | Area | Capabilities |
 | --- | --- |
-| Market data | Read live prices, such as the USDⓈ-M futures symbol price ticker (`get_futures_usds_symbol_price_ticker`) |
+| Futures prices | Read the latest price for a USDⓈ-M futures symbol (`get_futures_usds_symbol_price_ticker`) |
+| Tickers | Read live price tickers for Binance markets |
+| Order books | Read current bids and asks for a market |
+| Candlesticks | Read candlestick (kline) price history for a market |
+| Funding | Read funding rates for perpetual futures |
 
-Binance publishes no public documentation for this server that could be found, and only the tool named above was checked. The hosted server is the source of truth for tool names and schemas. Ask the agent to list the Binance tools after connecting to see everything it offers.
+Binance documents its public market data as tickers, order books, candles, and funding. The hosted server is the source of truth for tool names and schemas; see [Binance's MCP Server docs](https://developers.binance.com/en/docs/agent-native/mcp-server) for the current list. Ask for the current BTCUSDT futures price as a read-only smoke test after connecting.
 
 ## Notes
 
-- Only read-only market data was checked when this plugin was added.
+- This plugin reads public market data only. It cannot see balances, place orders, or move funds. Binance runs those tools on a separate MCP server at `https://agent.binance.com/mcp/agentic`, which needs Binance OAuth sign-in and works inside a dedicated Agentic sub-account; this plugin does not connect to it.
 - Prices move fast. Check the timestamp on each result.
 - The agent reports data. Nothing here is investment advice.
 - Revoke access by disconnecting the plugin.
 
 ## Docs
 
+- Binance MCP Server: https://developers.binance.com/en/docs/agent-native/mcp-server
 - Binance: https://www.binance.com
 - Server URL: https://mcp.binance.com/mcp_server/mcp
 

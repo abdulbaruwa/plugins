@@ -1,6 +1,6 @@
 {
   "name": "dewa",
-  "description": "Read the latest news from Dubai Electricity and Water Authority (DEWA).",
+  "description": "Check DEWA bill balances, browse DEWA services, find EV chargers and Customer Happiness Centers, get support options, and read news from Dubai Electricity and Water Authority.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,17 +14,20 @@
     "electricity",
     "water",
     "utility",
+    "bills",
+    "ev charging",
+    "customer happiness centers",
     "news",
     "uae",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "DEWA",
-        "shortDescription": "Read the latest news from Dubai Electricity and Water Authority (DEWA).",
+        "shortDescription": "Check DEWA bill balances, browse DEWA services, find EV chargers and Customer Happiness Centers, get support options, and read news from Dub",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

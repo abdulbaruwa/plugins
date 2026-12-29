@@ -1,13 +1,13 @@
 {
   "name": "windsor-ai",
   "displayName": "Windsor.ai",
-  "version": "1.0.0+claude.a0be9421",
-  "description": "Report on and manage Google, Meta, TikTok, LinkedIn, and Microsoft ads and Instagram through Windsor.ai.",
+  "version": "1.0.0+claude.f4266ccd",
+  "description": "Query data from Google, Meta, TikTok, LinkedIn, and Microsoft ads, GA4, CRMs, and 350+ sources, run confirmed ad and social changes, and schedule exports with Windsor.ai.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
   },
-  "homepage": "https://windsor.ai",
+  "homepage": "https://windsor.ai/documentation/windsor-mcp/",
   "repository": "https://github.com/cursor/plugins",
   "license": "MIT",
   "keywords": [
@@ -16,8 +16,11 @@
     "marketing analytics",
     "google ads",
     "meta ads",
+    "tiktok ads",
+    "linkedin ads",
     "instagram",
     "reporting",
+    "data exports",
     "mcp"
   ],
   "icon": "./assets/logo.svg"

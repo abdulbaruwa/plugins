@@ -1,0 +1,33 @@
+{
+  "name": "liftplan",
+  "description": "LiftPlan is a strength training log. Connect your account to read your workouts, track estimated 1RM and volume, log sessions and build training plans by chatting.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://liftplan.app/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "liftplan",
+    "strength-training",
+    "workouts",
+    "fitness",
+    "training-plans",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "LiftPlan",
+        "shortDescription": "LiftPlan is a strength training log. Connect your account to read your workouts, track estimated 1RM and volume, log sessions and build trai",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/setup-liftplan/SKILL.md"
+    }
+  }
+}

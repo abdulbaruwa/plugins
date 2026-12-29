@@ -1,8 +1,8 @@
 {
   "name": "submagic",
   "displayName": "Submagic",
-  "version": "1.0.0+claude.0e2f7de6",
-  "description": "Edit videos with Submagic's AI editor, add captions, cut short clips, and publish to your socials.",
+  "version": "1.0.0+claude.15a240f9",
+  "description": "Caption and edit videos with Iris, cut YouTube videos into short clips, publish to social accounts, and read post performance with Submagic.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,8 +14,12 @@
     "submagic",
     "video editing",
     "captions",
+    "ai video editor",
     "short clips",
+    "magic clips",
+    "b-roll",
     "social media",
+    "publishing",
     "mcp"
   ],
   "icon": "./assets/logo.svg"

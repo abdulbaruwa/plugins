@@ -1,11 +1,11 @@
 {
   "name": "lmty",
-  "description": "Read tracked competitors, competitive intelligence reports, change logs, evidence, social mentions, and market feeds for your products, and browse LMTY's public Markets, event timelines, and company, product, and person profiles.",
+  "description": "Read tracked competitors, competitive intelligence reports, change logs, evidence, social mentions, and market feeds for your products, and browse LMTY's public company, product, and person profiles, with their event calendars and connections.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
   },
-  "homepage": "https://lmty.dev/market-analyst",
+  "homepage": "https://lmty.com/market-analyst",
   "repository": "https://github.com/cursor/plugins",
   "license": "MIT",
   "keywords": [
@@ -24,13 +24,13 @@
     "product marketing",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.1-codex.1",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "LMTY",
-        "shortDescription": "Read tracked competitors, competitive intelligence reports, change logs, evidence, social mentions, and market feeds for your products, and browse LMT",
+        "shortDescription": "Read tracked competitors, competitive intelligence reports, change logs, evidence, social mentions, and market feeds for your products, and ",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

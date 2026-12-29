@@ -1,0 +1,33 @@
+{
+  "name": "fire-your-coach",
+  "description": "Review training records and prepare changes to workout plans.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://fireyourcoach.co",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "fire-your-coach",
+    "training",
+    "fitness",
+    "workouts",
+    "conditioning",
+    "readiness",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Fire Your Coach",
+        "shortDescription": "Review training records and prepare changes to workout plans.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

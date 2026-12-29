@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "cleri": {
+      "type": "streamable-http",
+      "url": "https://cleribot.cleri.ai/mcp"
+    }
+  }
+}

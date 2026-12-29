@@ -1,13 +1,13 @@
 {
   "name": "raindrop",
   "displayName": "Raindrop.io",
-  "version": "1.0.0+claude.f7a9c5df",
-  "description": "Search, save, and organize your bookmarks in Raindrop.io.",
+  "version": "1.0.0+claude.e7076451",
+  "description": "Search, save, and organize bookmarks, collections, tags, and highlights, and find misplaced, mistagged, duplicate, or broken bookmarks in Raindrop.io.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
   },
-  "homepage": "https://raindrop.io",
+  "homepage": "https://help.raindrop.io/integrations/mcp",
   "repository": "https://github.com/cursor/plugins",
   "license": "MIT",
   "keywords": [
@@ -16,6 +16,9 @@
     "bookmarks",
     "read later",
     "collections",
+    "tags",
+    "highlights",
+    "semantic search",
     "mcp"
   ],
   "icon": "./assets/logo.png"

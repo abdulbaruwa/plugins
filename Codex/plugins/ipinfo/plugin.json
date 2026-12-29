@@ -1,6 +1,6 @@
 {
   "name": "ipinfo",
-  "description": "Look up IP address geolocation, network ownership, and VPN, proxy, and Tor detection with IPinfo.",
+  "description": "Look up IP address data, geolocation, and network ownership, detect VPNs, proxies, Tor, and residential proxies, and check your quota with IPinfo.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -11,19 +11,22 @@
   "keywords": [
     "ipinfo",
     "ip address",
+    "ip lookup",
     "geolocation",
     "asn",
     "vpn detection",
     "proxy detection",
+    "residential proxy",
+    "tor",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "IPinfo",
-        "shortDescription": "Look up IP address geolocation, network ownership, and VPN, proxy, and Tor detection with IPinfo.",
+        "shortDescription": "Look up IP address data, geolocation, and network ownership, detect VPNs, proxies, Tor, and residential proxies, and check your quota with I",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

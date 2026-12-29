@@ -1,6 +1,6 @@
 {
   "name": "emailit",
-  "description": "Send email, verify domains, and manage campaigns and webhooks in Emailit.",
+  "description": "Send transactional email, verify domains and DMARC, manage contacts, audiences, and segments, and run campaigns, automations, forms, and webhooks in Emailit.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,18 +12,23 @@
     "emailit",
     "email",
     "transactional email",
-    "deliverability",
+    "email marketing",
     "campaigns",
+    "automations",
+    "contacts",
+    "deliverability",
+    "dmarc",
     "webhooks",
+    "email verification",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Emailit",
-        "shortDescription": "Send email, verify domains, and manage campaigns and webhooks in Emailit.",
+        "shortDescription": "Send transactional email, verify domains and DMARC, manage contacts, audiences, and segments, and run campaigns, automations, forms, and web",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

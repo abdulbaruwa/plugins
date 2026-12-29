@@ -1,6 +1,6 @@
 {
   "name": "convirza",
-  "description": "Work with Convirza call tracking, conversation analytics, phone numbers, SMS outreach, and AI voice agent reviews.",
+  "description": "Report on calls and attribution, score agents, provision and route tracking numbers, send SMS broadcasts, and manage webhooks, users, and AI voice agents in Convirza.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,18 +12,23 @@
     "convirza",
     "call tracking",
     "conversation analytics",
+    "call recordings",
+    "attribution",
+    "scorecards",
     "phone numbers",
+    "call routing",
     "sms",
+    "webhooks",
     "voice agents",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Convirza",
-        "shortDescription": "Work with Convirza call tracking, conversation analytics, phone numbers, SMS outreach, and AI voice agent reviews.",
+        "shortDescription": "Report on calls and attribution, score agents, provision and route tracking numbers, send SMS broadcasts, and manage webhooks, users, and AI",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

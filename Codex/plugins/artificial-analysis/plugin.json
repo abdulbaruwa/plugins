@@ -1,6 +1,6 @@
 {
   "name": "artificial-analysis",
-  "description": "Compare AI models and API providers on intelligence, price, speed, and latency with Artificial Analysis benchmarks.",
+  "description": "Compare AI models and API providers on intelligence, price, speed, and latency, and rank image, video, speech, and music models with Artificial Analysis benchmarks.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,17 +13,20 @@
     "benchmarks",
     "llm",
     "ai models",
+    "api providers",
     "pricing",
+    "speed",
     "latency",
+    "leaderboard",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Artificial Analysis",
-        "shortDescription": "Compare AI models and API providers on intelligence, price, speed, and latency with Artificial Analysis benchmarks.",
+        "shortDescription": "Compare AI models and API providers on intelligence, price, speed, and latency, and rank image, video, speech, and music models with Artific",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.svg"

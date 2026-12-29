@@ -1,0 +1,23 @@
+{
+  "name": "tally",
+  "displayName": "Tally",
+  "version": "1.0.0+claude.f47e571f",
+  "description": "Create, edit, and analyze free forms directly inside Grok, with the Tally plugin. Simply describe what you need, and Tally builds a complete form with the right questions, structure, logic, and design: surveys, quizzes, registration and application forms, contact forms, event signups, and more.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://tally.so",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "tally",
+    "forms",
+    "surveys",
+    "quizzes",
+    "analytics",
+    "webhooks",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

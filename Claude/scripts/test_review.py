@@ -61,7 +61,50 @@ class ClaudeStatechartTests(unittest.TestCase):
                                      original.stat().st_mode & 0o111, str(target))
 
 
+class ManualSkillPackageTests(unittest.TestCase):
+    def test_prosocial_keeps_its_skill_without_an_unqualified_connection(self):
+        for prefix in ("Codex/plugins", "Claude/third_party"):
+            with self.subTest(port=prefix):
+                package = ROOT / prefix / "prosocial"
+                self.assertTrue((package / "skills/personalize-with-prosocial/SKILL.md").is_file())
+                self.assertFalse((package / "mcp.json").exists())
+                self.assertFalse((package / ".mcp.json").exists())
+
+
+class ProviderQualificationTests(unittest.TestCase):
+    def test_host_bound_connectors_are_absent_from_both_native_catalogs(self):
+        codex = json.loads((ROOT / "Codex/.agents/plugins/marketplace.json").read_text())
+        claude = json.loads((ROOT / "Claude/.claude-plugin/marketplace.json").read_text())
+        for name in ("expedia", "onenote", "concur"):
+            for port, catalog, prefix in (("Codex", codex, "Codex/plugins"),
+                                          ("Claude", claude, "Claude/third_party")):
+                with self.subTest(port=port, provider=name):
+                    self.assertNotIn(name, {entry["name"] for entry in catalog["plugins"]})
+                    self.assertFalse((ROOT / prefix / name).exists())
+
+    def test_unqualified_oauth_is_not_an_automatic_connection_or_recipe(self):
+        readme = (ROOT / "Claude/README.md").read_text()
+        for name in ("leadconnector", "liftplan", "luma", "mailchimp", "realanalytica", "stealthcrx",
+                     "befit", "bitget", "chat613", "lawengine", "lightreel", "nimbata",
+                     "postcue", "prpal", "toneclone", "trafficor", "vinify", "walmart",
+                     "coinbeacon", "ganttmaster", "helpcenter-io", "kcalamari", "pikzels",
+                     "planpadel", "terrads"):
+            with self.subTest(provider=name):
+                codex = ROOT / "Codex/plugins" / name
+                self.assertTrue((codex / f"skills/setup-{name}/SKILL.md").is_file())
+                self.assertFalse((codex / "mcp.json").exists())
+                self.assertFalse((ROOT / "Claude/third_party" / name).exists())
+                row = next(line for line in readme.splitlines() if line.startswith(f"| {name} | "))
+                self.assertNotIn("claude mcp add", row)
+                self.assertIn("qualify", row.lower())
+
+
 class ClaudeOverrideTests(unittest.TestCase):
+    def test_svg_matches_lf_checkout_even_with_crlf_source(self):
+        logo = Path("third_party/lifttrack/assets/logo.svg")
+        self.assertEqual((ROOT / "Claude" / logo).read_bytes(),
+                         (ROOT / logo).read_bytes().replace(b"\r\n", b"\n"))
+
     def test_versionless_source_change_behind_renderer_override_is_rejected(self):
         # A source fix must not be hidden merely because the generated file is
         # overridden. Exercise the real generator on a disposable repository.

@@ -1,7 +1,7 @@
 {
   "name": "wego",
   "displayName": "Wego",
-  "version": "1.0.0+claude.51bb2c67",
+  "version": "1.0.0+claude.dcd55dc2",
   "description": "Search and compare live flights and hotels on Wego, find airports and cities, look up public holidays, and get checkout links to book.",
   "author": {
     "name": "Cursor",

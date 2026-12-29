@@ -1,6 +1,6 @@
 {
   "name": "plivo",
-  "description": "Send SMS and WhatsApp messages, make calls, and manage phone numbers on your Plivo account.",
+  "description": "Send SMS, make calls, buy and manage phone numbers, diagnose failed calls and messages, and call any Plivo API operation with Plivo.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,17 +13,20 @@
     "sms",
     "whatsapp",
     "voice",
+    "calls",
     "phone numbers",
     "messaging",
+    "10dlc",
+    "telephony",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Plivo",
-        "shortDescription": "Send SMS and WhatsApp messages, make calls, and manage phone numbers on your Plivo account.",
+        "shortDescription": "Send SMS, make calls, buy and manage phone numbers, diagnose failed calls and messages, and call any Plivo API operation with Plivo.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.svg"

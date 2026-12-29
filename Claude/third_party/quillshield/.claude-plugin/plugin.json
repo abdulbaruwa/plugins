@@ -1,0 +1,22 @@
+{
+  "name": "quillshield",
+  "displayName": "QuillShield",
+  "version": "1.0.0+claude.317b1a8a",
+  "description": "QuillShield audits the security of your Solidity contracts from the chat. It is an AI security auditor made by QuillAudits. Give it a git repository and it returns a fixed price. Say yes and it runs the full audit, shows the progress and brings back the report. Each finding comes with the exact lines, the impact, a recommended fix and a proof of concept. The connector and every quote are free. Audits are a paid QuillShield service, paid from your prepaid credit only after you confirm the price. For Foundry projects, and Hardhat projects with a five line foundry.toml.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://shield.quillaudits.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "quillshield",
+    "security",
+    "smart-contracts",
+    "solidity",
+    "audit",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

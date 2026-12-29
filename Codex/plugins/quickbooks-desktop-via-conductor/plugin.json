@@ -1,0 +1,35 @@
+{
+  "name": "quickbooks-desktop-via-conductor",
+  "description": "The best QuickBooks Desktop MCP server on the planet: every operation on every record type. Search every transaction, run reports, and create invoices, bills, and payments live in your company file. Works with QuickBooks Enterprise, Premier, Pro, and Accountant. Conductor is built for speed and stability, and nearly 2,000 businesses rely on it to connect QuickBooks Desktop.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://conductor.is",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "quickbooks",
+    "quickbooks-desktop",
+    "conductor",
+    "accounting",
+    "invoices",
+    "bills",
+    "reports",
+    "finance",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "QuickBooks Desktop via Conductor",
+        "shortDescription": "The best QuickBooks Desktop MCP server on the planet: every operation on every record type. Search every transaction, run reports, and creat",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

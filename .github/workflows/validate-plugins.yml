@@ -1,6 +1,7 @@
 name: Validate plugins
 
 on:
+  workflow_dispatch:
   pull_request:
     paths:
       - ".cursor-plugin/marketplace.json"
@@ -27,6 +28,9 @@ jobs:
 
       - name: Validate plugin definitions
         run: node scripts/validate-plugins.mjs
+
+      - name: Test the new plugin auto-merge check
+        run: node --test scripts/test/*.test.mjs
 
       - name: Check generated pstack harness trees
         run: node scripts/generate-pstack-harness-trees.mjs --check

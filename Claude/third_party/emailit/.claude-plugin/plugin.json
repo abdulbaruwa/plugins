@@ -1,8 +1,8 @@
 {
   "name": "emailit",
   "displayName": "Emailit",
-  "version": "1.0.0+claude.d7158237",
-  "description": "Send email, verify domains, and manage campaigns and webhooks in Emailit.",
+  "version": "1.0.0+claude.80f2ebc9",
+  "description": "Send transactional email, verify domains and DMARC, manage contacts, audiences, and segments, and run campaigns, automations, forms, and webhooks in Emailit.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,9 +14,14 @@
     "emailit",
     "email",
     "transactional email",
-    "deliverability",
+    "email marketing",
     "campaigns",
+    "automations",
+    "contacts",
+    "deliverability",
+    "dmarc",
     "webhooks",
+    "email verification",
     "mcp"
   ],
   "icon": "./assets/logo.png"

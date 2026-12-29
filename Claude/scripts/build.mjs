@@ -362,6 +362,10 @@ function contentVersion(outDir, upstreamVersion) {
 function portPlugin(entry, outRoot, ctx, watched) {
   const srcDir = path.join(repoRoot, entry.source);
   const settings = config.PLUGINS[entry.name] ?? {};
+  if (settings.packageManualSkills &&
+      (!config.MANUAL_MCP[entry.name] || !walk(path.join(srcDir, "skills")).some((rel) => rel.endsWith("/SKILL.md")))) {
+    throw new Error(`${entry.name}: packageManualSkills requires a manual MCP qualification and a packaged skill`);
+  }
   const isThirdParty = entry.source.startsWith("third_party/");
   const relOut = `${isThirdParty ? "third_party" : "plugins"}/${entry.name}`;
   const outDir = path.join(outRoot, relOut);
@@ -396,6 +400,11 @@ function portPlugin(entry, outRoot, ctx, watched) {
     if (rel.startsWith("hooks/") || overrides.has(rel)) continue;
     const source = path.join(srcDir, rel);
     const mode = fs.statSync(source).mode & 0o777;
+    // Claude/.gitattributes checks SVGs out with LF. Hash the same bytes a fresh checkout will have.
+    if (rel.endsWith(".svg")) {
+      writeFile(path.join(outDir, rel), fs.readFileSync(source, "utf8").replaceAll("\r\n", "\n"), mode);
+      continue;
+    }
     if (!TEXT_FILE.test(rel)) {
       writeFile(path.join(outDir, rel), fs.readFileSync(source), mode);
       continue;
@@ -461,7 +470,7 @@ function portPlugin(entry, outRoot, ctx, watched) {
 
   let userConfig;
   const mcpPath = path.join(srcDir, "mcp.json");
-  if (fs.existsSync(mcpPath)) {
+  if (fs.existsSync(mcpPath) && !settings.packageManualSkills) {
     const converted = convertMcp(readJson(mcpPath), manifest, settings);
     writeJson(path.join(outDir, ".mcp.json"), { mcpServers: converted.mcpServers });
     userConfig = converted.userConfig;
@@ -650,7 +659,8 @@ function build(outRoot) {
   }
   const entries = cursorMarketplace.plugins
     .map((p) => ({ name: p.name, source: p.source.replace(/^\.\//, "") }))
-    .filter((p) => !config.SKIP[p.name] && !config.MANUAL_MCP[p.name]);
+    .filter((p) => !config.SKIP[p.name] &&
+      (!config.MANUAL_MCP[p.name] || config.PLUGINS[p.name]?.packageManualSkills === true));
   for (const dir of new Set(walk(overridesRoot).filter((rel) => rel.includes("/")).map((rel) => rel.split("/")[0]))) {
     if (!entries.some((p) => p.name === dir)) throw new Error(`overrides/${dir} matches no ported plugin`);
   }

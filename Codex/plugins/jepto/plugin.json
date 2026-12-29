@@ -1,6 +1,6 @@
 {
   "name": "jepto",
-  "description": "Ask about live Google Ads, GA4, Search Console, Meta Ads, and Google Business Profile data for your Jepto clients.",
+  "description": "Query live ads, analytics, and search data for your clients, track KPIs and budgets, pause or enable Google Ads campaigns, and build reports in Jepto.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,16 +14,20 @@
     "ga4",
     "search console",
     "meta ads",
+    "google business profile",
     "marketing reports",
+    "kpis",
+    "budgets",
+    "agencies",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Jepto",
-        "shortDescription": "Ask about live Google Ads, GA4, Search Console, Meta Ads, and Google Business Profile data for your Jepto clients.",
+        "shortDescription": "Query live ads, analytics, and search data for your clients, track KPIs and budgets, pause or enable Google Ads campaigns, and build reports",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

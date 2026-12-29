@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dearcfo": {
+      "type": "http",
+      "url": "https://app.dearcfo.com/api/mcp"
+    }
+  }
+}

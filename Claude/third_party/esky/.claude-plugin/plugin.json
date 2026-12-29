@@ -1,8 +1,8 @@
 {
   "name": "esky",
   "displayName": "eSky",
-  "version": "1.0.0+claude.80cebc90",
-  "description": "Get travel information from eSky, the online travel agency, such as the destination countries eSky covers.",
+  "version": "1.0.0+claude.db88720f",
+  "description": "List eSky destination countries and search and compare flight-and-hotel holiday packages, with prices, hotel details, and booking links.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,10 +13,12 @@
   "keywords": [
     "esky",
     "travel",
+    "holiday packages",
     "flights",
     "hotels",
-    "holidays",
     "destinations",
+    "vacations",
+    "trip planning",
     "mcp"
   ],
   "icon": "./assets/logo.png"

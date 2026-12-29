@@ -1,0 +1,20 @@
+{
+  "name": "molecular-pour",
+  "displayName": "Molecular Pour",
+  "version": "1.0.0+claude.73bae667",
+  "description": "Molecular Pour is a drink library built on flavor chemistry: each ingredient is mapped to its aroma compounds, and drinks bring together ingredients that share or complement them.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://molecularpour.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "molecular-pour",
+    "cocktails",
+    "recipes",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

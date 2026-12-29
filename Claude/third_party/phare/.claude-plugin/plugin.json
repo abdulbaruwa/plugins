@@ -1,21 +1,24 @@
 {
   "name": "phare",
   "displayName": "Phare",
-  "version": "1.0.0+claude.f8af7ead",
-  "description": "Check and manage your Phare uptime monitors, incidents, maintenance windows, and status pages.",
+  "version": "1.0.0+claude.53877903",
+  "description": "Check and manage uptime monitors, heartbeats, incidents, maintenance windows, status pages, and alert rules in Phare.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
   },
-  "homepage": "https://phare.io/mcp",
+  "homepage": "https://docs.phare.io/integrations/mcp",
   "repository": "https://github.com/cursor/plugins",
   "license": "MIT",
   "keywords": [
     "phare",
     "uptime",
     "monitoring",
-    "status pages",
+    "heartbeats",
     "incidents",
+    "maintenance windows",
+    "status pages",
+    "alert rules",
     "mcp"
   ],
   "icon": "./assets/logo.svg"

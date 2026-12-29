@@ -1,8 +1,8 @@
 {
   "name": "gleap",
   "displayName": "Gleap",
-  "version": "1.0.0+claude.591a756a",
-  "description": "Triage Gleap support tickets, reply to customers, manage contacts and CRM pipelines, and write help center articles.",
+  "version": "1.0.0+claude.d5c04159",
+  "description": "Triage tickets and reply to customers, manage contacts and CRM pipelines, write help center articles, and run surveys, emails, and outbound messages in Gleap.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,9 +14,13 @@
     "gleap",
     "customer support",
     "tickets",
+    "live chat",
     "help center",
     "crm",
-    "live chat",
+    "surveys",
+    "email campaigns",
+    "outbound messages",
+    "statistics",
     "mcp"
   ],
   "icon": "./assets/logo.svg"

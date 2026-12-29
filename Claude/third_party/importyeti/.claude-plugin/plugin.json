@@ -1,0 +1,24 @@
+{
+  "name": "importyeti",
+  "displayName": "ImportYeti",
+  "version": "1.0.0+claude.b643ffdc",
+  "description": "Search US and Mexico customs shipment data. Find a company's overseas suppliers, the top importers or exporters of a product, and shipment-level bill of lading and customs declaration details. Read-only. Sign in with an ImportYeti account that has API credits. Docs: https://www.importyeti.com/mcp",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.importyeti.com/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "importyeti",
+    "customs",
+    "shipments",
+    "suppliers",
+    "supply-chain",
+    "trade-data",
+    "bill-of-lading",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

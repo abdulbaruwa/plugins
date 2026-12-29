@@ -1,6 +1,6 @@
 {
   "name": "taskade",
-  "description": "Work with your Taskade projects, tasks, AI agents, automations, and Taskade Genesis apps.",
+  "description": "Manage projects, tasks, AI agents, and automations, edit and build Taskade Genesis apps, and copy App Kits in Taskade.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -15,16 +15,18 @@
     "ai agents",
     "automations",
     "genesis",
+    "app builder",
+    "app kits",
     "productivity",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Taskade",
-        "shortDescription": "Work with your Taskade projects, tasks, AI agents, automations, and Taskade Genesis apps.",
+        "shortDescription": "Manage projects, tasks, AI agents, and automations, edit and build Taskade Genesis apps, and copy App Kits in Taskade.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

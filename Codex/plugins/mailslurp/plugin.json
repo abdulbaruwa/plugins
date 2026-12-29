@@ -1,6 +1,6 @@
 {
   "name": "mailslurp",
-  "description": "Send, receive, and test email and SMS with MailSlurp.",
+  "description": "Render emails on real clients, run inbox placement tests, manage sending connections and sender warmup, and look up API references with MailSlurp.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -11,18 +11,22 @@
   "keywords": [
     "mailslurp",
     "email testing",
-    "test inboxes",
+    "email rendering",
+    "inbox placement",
+    "deliverability",
+    "warmup",
+    "sending connections",
     "sms",
     "email api",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "MailSlurp",
-        "shortDescription": "Send, receive, and test email and SMS with MailSlurp.",
+        "shortDescription": "Render emails on real clients, run inbox placement tests, manage sending connections and sender warmup, and look up API references with Mail",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

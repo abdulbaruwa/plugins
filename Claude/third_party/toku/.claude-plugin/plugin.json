@@ -1,0 +1,19 @@
+{
+  "name": "toku",
+  "displayName": "Toku",
+  "version": "1.0.0+claude.bc1dc375",
+  "description": "Connect Toku to check your organization, review pending HR changes, and see time off and leave balances. Tools depend on your enabled Toku products and role permissions.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.toku.com/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "toku",
+    "mcp",
+    "integrations"
+  ],
+  "icon": "./assets/logo.png"
+}

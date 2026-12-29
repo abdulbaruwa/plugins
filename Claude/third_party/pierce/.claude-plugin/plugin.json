@@ -1,0 +1,22 @@
+{
+  "name": "pierce",
+  "displayName": "Pierce",
+  "version": "1.0.0+claude.6b9b877f",
+  "description": "Turn your website into an interactive product demo in one sentence. No extension, no setup. Edit it by chat (replace names and figures everywhere; guided steps and product tours on copies made with the Pierce Chrome extension), make one demo link per prospect or for a whole list, and see who opened it. Connecting Pierce and making a demo are free today.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://hirepierce.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "pierce",
+    "product-demo",
+    "interactive-demo",
+    "product-tours",
+    "sales",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "platform-executive",
+  "description": "Search company reports, city profiles and industry research.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.platformexecutive.com/data-api-strategic-intelligence/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "platform-executive",
+    "strategic-intelligence",
+    "swot",
+    "market-research",
+    "industry-analysis",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Platform Executive",
+        "shortDescription": "Search company reports, city profiles and industry research.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

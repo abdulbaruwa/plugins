@@ -1,13 +1,13 @@
 {
   "name": "tactiq",
   "displayName": "Tactiq",
-  "version": "1.0.0+claude.8f8c6490",
-  "description": "Search your Tactiq meetings and read their summaries, action items, and transcripts.",
+  "version": "1.0.0+claude.651cf6e1",
+  "description": "Search your Tactiq meetings and read their details, summaries, action items, AI artifacts, transcripts, and transcript excerpts.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
   },
-  "homepage": "https://tactiq.io/help/mcp",
+  "homepage": "https://help.tactiq.io/en/articles/14883619-tactiq-mcp-server",
   "repository": "https://github.com/cursor/plugins",
   "license": "MIT",
   "keywords": [
@@ -17,6 +17,9 @@
     "meeting notes",
     "summaries",
     "action items",
+    "zoom",
+    "google meet",
+    "microsoft teams",
     "mcp"
   ],
   "icon": "./assets/logo.svg"

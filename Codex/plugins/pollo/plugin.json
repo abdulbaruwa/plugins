@@ -1,6 +1,6 @@
 {
   "name": "pollo",
-  "description": "Generate and edit images and video with leading models through one Pollo AI sign-in, with credit estimates.",
+  "description": "Generate and edit images, video, speech, and music with many models, estimate credits, transcribe and translate video, and assemble cuts in Pollo AI.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,15 +14,20 @@
     "ai video",
     "image generation",
     "video generation",
+    "video editing",
+    "audio generation",
+    "music generation",
+    "transcription",
+    "video translation",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Pollo AI",
-        "shortDescription": "Generate and edit images and video with leading models through one Pollo AI sign-in, with credit estimates.",
+        "shortDescription": "Generate and edit images, video, speech, and music with many models, estimate credits, transcribe and translate video, and assemble cuts in ",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

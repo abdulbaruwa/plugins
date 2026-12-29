@@ -1,0 +1,32 @@
+{
+  "name": "noticed",
+  "description": "noticed brings together who you know, your relationship history, and who on your team can make an introduction.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://noticed.so/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "noticed",
+    "networking",
+    "relationships",
+    "introductions",
+    "crm",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "noticed",
+        "shortDescription": "noticed brings together who you know, your relationship history, and who on your team can make an introduction.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "buzzfy",
-  "description": "Audit your Instagram account, find what goes viral in your niche, answer comments and DMs, and schedule posts with Buzzfy.",
+  "description": "Read Instagram stats, comments, and DMs, research what goes viral in your niche, and publish, schedule, and reply after you approve, with Buzzfy.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,16 +13,21 @@
     "instagram",
     "social media",
     "reels",
+    "analytics",
+    "comments",
+    "dms",
+    "publishing",
     "content scheduling",
+    "youtube",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Buzzfy",
-        "shortDescription": "Audit your Instagram account, find what goes viral in your niche, answer comments and DMs, and schedule posts with Buzzfy.",
+        "shortDescription": "Read Instagram stats, comments, and DMs, research what goes viral in your niche, and publish, schedule, and reply after you approve, with Bu",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

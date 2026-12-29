@@ -1,0 +1,23 @@
+{
+  "name": "repslog",
+  "displayName": "REPSLog",
+  "version": "1.0.0+claude.27a0903e",
+  "description": "Log and review work hours for Real Estate Professional Status (REPS) and short-term rental material participation.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.reps-log.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "repslog",
+    "real-estate",
+    "reps",
+    "time-tracking",
+    "short-term-rental",
+    "hours",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

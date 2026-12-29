@@ -1,0 +1,39 @@
+{
+  "name": "rho",
+  "description": "Access your Rho business banking accounts, balances, transactions, statements, and company financial data through Rho's hosted MCP server.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.rho.co",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "rho",
+    "business-banking",
+    "banking",
+    "accounts",
+    "transactions",
+    "statements",
+    "treasury",
+    "cards",
+    "bill-pay",
+    "invoicing",
+    "finance",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Rho",
+        "shortDescription": "Access your Rho business banking accounts, balances, transactions, statements, and company financial data through Rho's hosted MCP server.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/setup-rho/SKILL.md"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "cs2-pulse",
+  "description": "Review Counter-Strike 2 matches and find practice scenarios by map and role.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://cs2.goatwatch.media",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "cs2-pulse",
+    "mcp",
+    "integrations"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CS2 Pulse",
+        "shortDescription": "Review Counter-Strike 2 matches and find practice scenarios by map and role.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

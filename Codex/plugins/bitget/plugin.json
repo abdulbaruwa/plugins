@@ -1,0 +1,34 @@
+{
+  "name": "bitget",
+  "description": "Access real-time crypto and US stock market data from Bitget. Track spot and futures prices, candlestick charts, order books, funding rates, institutional ETF flows, whale signals, US stock financials, and market sentiment.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.bitget.com/activity-hub/agent-hub",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "bitget",
+    "crypto",
+    "stocks",
+    "market-data",
+    "etf",
+    "trading",
+    "finance"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Bitget",
+        "shortDescription": "Access real-time crypto and US stock market data from Bitget. Track spot and futures prices, candlestick charts, order books, funding rates,",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/setup-bitget/SKILL.md"
+    }
+  }
+}

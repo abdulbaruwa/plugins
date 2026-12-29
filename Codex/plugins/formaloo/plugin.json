@@ -1,6 +1,6 @@
 {
   "name": "formaloo",
-  "description": "Build and manage Formaloo forms, submissions, apps, and integrations.",
+  "description": "Build forms with fields, logic, and themes, work with submissions, build apps and dashboards, and set up integrations in Formaloo.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -11,18 +11,22 @@
   "keywords": [
     "formaloo",
     "forms",
+    "surveys",
     "no-code",
     "submissions",
-    "surveys",
+    "dashboards",
+    "data apps",
+    "integrations",
+    "webhooks",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Formaloo",
-        "shortDescription": "Build and manage Formaloo forms, submissions, apps, and integrations.",
+        "shortDescription": "Build forms with fields, logic, and themes, work with submissions, build apps and dashboards, and set up integrations in Formaloo.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.svg"

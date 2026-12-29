@@ -1,0 +1,22 @@
+{
+  "name": "mesh",
+  "displayName": "Mesh",
+  "version": "1.0.0+claude.bb4d796f",
+  "description": "Mesh brings your personal and professional network into Grok and Grok Bot, making it easier to remember people and act on the relationships that matter.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://me.sh",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "mesh",
+    "contacts",
+    "crm",
+    "network",
+    "relationships",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

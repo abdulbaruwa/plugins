@@ -1,6 +1,6 @@
 {
   "name": "pinata",
-  "description": "Upload, share, and manage files on Pinata.",
+  "description": "Upload files to public or private IPFS, organize them into groups, create gateway links, pin by CID, and vectorize files with Pinata.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,16 +13,20 @@
     "ipfs",
     "file storage",
     "uploads",
+    "gateways",
+    "pinning",
+    "groups",
+    "vector search",
     "web3",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Pinata",
-        "shortDescription": "Upload, share, and manage files on Pinata.",
+        "shortDescription": "Upload files to public or private IPFS, organize them into groups, create gateway links, pin by CID, and vectorize files with Pinata.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

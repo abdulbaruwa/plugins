@@ -1,6 +1,6 @@
 {
   "name": "facturadirecta",
-  "description": "Manage invoicing and accounting for freelancers and small businesses in Spain in your FacturaDirecta account.",
+  "description": "Find invoices and expenses, create draft invoices and estimates, record payments, reconcile bank transactions, and read payroll, tax forms, and reports in FacturaDirecta.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,18 +12,23 @@
     "facturadirecta",
     "invoicing",
     "accounting",
+    "invoices",
+    "estimates",
+    "expenses",
+    "payments",
+    "bank reconciliation",
+    "tax forms",
     "spain",
     "freelancers",
-    "small business",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "FacturaDirecta",
-        "shortDescription": "Manage invoicing and accounting for freelancers and small businesses in Spain in your FacturaDirecta account.",
+        "shortDescription": "Find invoices and expenses, create draft invoices and estimates, record payments, reconcile bank transactions, and read payroll, tax forms, ",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.svg"

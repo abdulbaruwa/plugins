@@ -1,0 +1,32 @@
+{
+  "name": "neatrip",
+  "description": "Review plans, bookings, costs and packing lists and preview changes to a trip.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://neatrip.app",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "travel",
+    "trip-planning",
+    "itinerary",
+    "bookings",
+    "packing",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Neatrip",
+        "shortDescription": "Review plans, bookings, costs and packing lists and preview changes to a trip.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "releve-de-compte",
+  "description": "Compare les produits bancaires propos\u00e9s en France avec des chiffres \u00e0 jour, en euros pour votre cas : livrets d'\u00e9pargne, cr\u00e9dits immobiliers et \u00e0 la consommation, assurance de pr\u00eat, frais d'assurance-vie et de PER, cartes bancaires. Les pages officielles des \u00e9tablissements sont relues en continu ; chaque offre porte la date de son relev\u00e9 et le lien de sa source. Lecture seule, sans compte ni connexion, aucune donn\u00e9e personnelle demand\u00e9e. Indique aussi l'offre en t\u00eate d'un comparatif et le lien pour \u00eatre pr\u00e9venu gratuitement quand elle change.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://relevedecompte.fr/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "releve-de-compte",
+    "banking",
+    "finance",
+    "france",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Relev\u00e9 de Compte",
+        "shortDescription": "Compare les produits bancaires propos\u00e9s en France avec des chiffres \u00e0 jour, en euros pour votre cas : livrets d'\u00e9pargne, cr\u00e9dits immobiliers",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

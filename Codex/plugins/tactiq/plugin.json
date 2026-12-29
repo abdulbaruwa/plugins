@@ -1,11 +1,11 @@
 {
   "name": "tactiq",
-  "description": "Search your Tactiq meetings and read their summaries, action items, and transcripts.",
+  "description": "Search your Tactiq meetings and read their details, summaries, action items, AI artifacts, transcripts, and transcript excerpts.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
   },
-  "homepage": "https://tactiq.io/help/mcp",
+  "homepage": "https://help.tactiq.io/en/articles/14883619-tactiq-mcp-server",
   "repository": "https://github.com/cursor/plugins",
   "license": "MIT",
   "keywords": [
@@ -15,15 +15,18 @@
     "meeting notes",
     "summaries",
     "action items",
+    "zoom",
+    "google meet",
+    "microsoft teams",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Tactiq",
-        "shortDescription": "Search your Tactiq meetings and read their summaries, action items, and transcripts.",
+        "shortDescription": "Search your Tactiq meetings and read their details, summaries, action items, AI artifacts, transcripts, and transcript excerpts.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.svg"

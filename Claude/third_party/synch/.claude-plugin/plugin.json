@@ -1,0 +1,22 @@
+{
+  "name": "synch",
+  "displayName": "Synch",
+  "version": "1.0.0+claude.78974dfa",
+  "description": "Synch AI Visibility Check: see how often ChatGPT, Claude, Gemini, Perplexity and Grok name your company when buyers ask about your category, who they name instead, and what to do about it.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://visibility.synchgtm.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "synch",
+    "ai-visibility",
+    "gtm",
+    "marketing",
+    "analytics",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

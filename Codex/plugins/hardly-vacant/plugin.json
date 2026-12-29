@@ -1,0 +1,29 @@
+{
+  "name": "hardly-vacant",
+  "description": "Review vacancies, leases, outstanding balances, maintenance tickets and owner reports.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://hardlyvacant.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "hardly-vacant",
+    "mcp",
+    "integrations"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Hardly Vacant",
+        "shortDescription": "Review vacancies, leases, outstanding balances, maintenance tickets and owner reports.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

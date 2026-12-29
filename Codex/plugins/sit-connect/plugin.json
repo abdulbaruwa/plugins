@@ -1,0 +1,33 @@
+{
+  "name": "sit-connect",
+  "description": "Compare study programs, tuition, scholarships and student housing.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://sitconnect.net",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "sit-connect",
+    "study-abroad",
+    "universities",
+    "scholarships",
+    "student-housing",
+    "education",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SIT Connect",
+        "shortDescription": "Compare study programs, tuition, scholarships and student housing.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

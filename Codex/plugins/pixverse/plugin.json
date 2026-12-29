@@ -1,6 +1,6 @@
 {
   "name": "pixverse",
-  "description": "Create and edit videos and images with PixVerse through conversation.",
+  "description": "Generate and edit videos and images, create speech and music, use templates and effects, and finish footage with timeline edits in PixVerse.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,16 +13,19 @@
     "ai video",
     "video generation",
     "image generation",
-    "creative",
+    "video editing",
+    "voice generation",
+    "music generation",
+    "templates",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "PixVerse",
-        "shortDescription": "Create and edit videos and images with PixVerse through conversation.",
+        "shortDescription": "Generate and edit videos and images, create speech and music, use templates and effects, and finish footage with timeline edits in PixVerse.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

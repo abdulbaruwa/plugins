@@ -1,8 +1,8 @@
 {
   "name": "ambrook",
   "displayName": "Ambrook",
-  "version": "1.0.0+claude.12ee06b2",
-  "description": "Read your Ambrook transactions, invoices, bills, and financial reports.",
+  "version": "1.0.0+claude.5052f3e9",
+  "description": "Read profit and loss, balance sheets, transactions, invoices, bills, and attachments, export reports, and search help articles in Ambrook. Read-only.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,10 +13,15 @@
   "keywords": [
     "ambrook",
     "accounting",
+    "bookkeeping",
     "agriculture",
     "farm finance",
     "financial reports",
-    "bookkeeping",
+    "profit and loss",
+    "balance sheet",
+    "invoices",
+    "bills",
+    "transactions",
     "mcp"
   ],
   "icon": "./assets/logo.png"

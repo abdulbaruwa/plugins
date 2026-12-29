@@ -1,8 +1,8 @@
 {
   "name": "axiom",
   "displayName": "Axiom",
-  "version": "1.0.0+claude.1a1770ad",
-  "description": "Search logs, query metrics, follow traces, and build dashboards and alerts in Axiom.",
+  "version": "1.0.0+claude.6aae5f48",
+  "description": "Query logs, traces, and metrics, explore service maps, and create and manage dashboards, monitors, and notifiers in Axiom.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -14,10 +14,13 @@
     "axiom",
     "observability",
     "logs",
-    "metrics",
     "traces",
+    "metrics",
+    "apl",
+    "service map",
     "monitoring",
     "alerts",
+    "dashboards",
     "mcp"
   ],
   "icon": "./assets/logo.png"

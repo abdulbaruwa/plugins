@@ -1,0 +1,34 @@
+{
+  "name": "fyn",
+  "description": "Read-only personal finance for AI agents: budgets, receipts, net worth, and bills.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://fyn.fyi",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "fyn",
+    "personal-finance",
+    "budgets",
+    "receipts",
+    "net-worth",
+    "bills",
+    "subscriptions",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "FYN",
+        "shortDescription": "Read-only personal finance for AI agents: budgets, receipts, net worth, and bills.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

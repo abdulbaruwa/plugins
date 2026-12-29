@@ -1,0 +1,31 @@
+{
+  "name": "easyregistry",
+  "description": "Find gift registries, manage gift ideas and prepare thank-you messages.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.easyregistry.com.au/ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "easyregistry",
+    "gift-registry",
+    "wishlist",
+    "events",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "EasyRegistry",
+        "shortDescription": "Find gift registries, manage gift ideas and prepare thank-you messages.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

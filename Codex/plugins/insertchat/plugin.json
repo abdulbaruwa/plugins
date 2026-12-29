@@ -1,6 +1,6 @@
 {
   "name": "insertchat",
-  "description": "Review the calls and chats your InsertChat AI receptionist and chatbot handled, look up leads, and train your assistant.",
+  "description": "Triage the calls and chats your AI receptionist and chatbot handled, draft replies, look up leads, read reports, and add knowledge pages in InsertChat.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -10,19 +10,22 @@
   "license": "MIT",
   "keywords": [
     "insertchat",
-    "ai chatbot",
     "ai receptionist",
+    "ai chatbot",
+    "shared inbox",
     "customer support",
     "leads",
+    "reports",
+    "knowledge base",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "InsertChat",
-        "shortDescription": "Review the calls and chats your InsertChat AI receptionist and chatbot handled, look up leads, and train your assistant.",
+        "shortDescription": "Triage the calls and chats your AI receptionist and chatbot handled, draft replies, look up leads, read reports, and add knowledge pages in ",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

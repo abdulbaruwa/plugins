@@ -1,6 +1,6 @@
 {
   "name": "ambrook",
-  "description": "Read your Ambrook transactions, invoices, bills, and financial reports.",
+  "description": "Read profit and loss, balance sheets, transactions, invoices, bills, and attachments, export reports, and search help articles in Ambrook. Read-only.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -11,19 +11,24 @@
   "keywords": [
     "ambrook",
     "accounting",
+    "bookkeeping",
     "agriculture",
     "farm finance",
     "financial reports",
-    "bookkeeping",
+    "profit and loss",
+    "balance sheet",
+    "invoices",
+    "bills",
+    "transactions",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Ambrook",
-        "shortDescription": "Read your Ambrook transactions, invoices, bills, and financial reports.",
+        "shortDescription": "Read profit and loss, balance sheets, transactions, invoices, bills, and attachments, export reports, and search help articles in Ambrook. R",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

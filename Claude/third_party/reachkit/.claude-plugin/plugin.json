@@ -1,0 +1,25 @@
+{
+  "name": "reachkit",
+  "displayName": "Reachkit",
+  "version": "1.0.0+claude.b8b14e67",
+  "description": "Find B2B leads with verified emails, write sequences, launch and track cold email campaigns, and answer replies with Reachkit.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://reachkit.ai/ai-assistants",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "reachkit",
+    "cold email",
+    "outreach",
+    "b2b leads",
+    "prospecting",
+    "sequences",
+    "campaigns",
+    "sales",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

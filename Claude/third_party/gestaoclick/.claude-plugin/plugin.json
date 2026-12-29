@@ -1,0 +1,22 @@
+{
+  "name": "gestaoclick",
+  "displayName": "GestãoClick",
+  "version": "1.0.0+claude.b1ae671f",
+  "description": "Ask about your GestãoClick ERP data in plain language: customers, products and stock, sales, quotes, service orders, purchases, receivables, payables and invoices, with sign-in through your GestãoClick account.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://gestaoclick.com.br",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "gestaoclick",
+    "erp",
+    "sales",
+    "inventory",
+    "invoices",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

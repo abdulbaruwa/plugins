@@ -1,0 +1,34 @@
+{
+  "name": "badonion",
+  "description": "BadOnion Data gives investors read-only access to Korean real-economy data. Ask for monthly exports and imports by HS code for 26 economies, trade series linked to listed companies, company financials, producer prices, GPU rental and memory prices, and monthly sales of Japanese and Taiwanese companies. It returns figures and charts with year-over-year changes, so people can check demand before earnings. 41 tools, all read-only. OAuth sign-in with a BadOnion account; paid plans get the data in their plan.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://badonion.co.kr",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "badonion",
+    "korea",
+    "trade-data",
+    "exports",
+    "financials",
+    "macro",
+    "investing",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "BadOnion",
+        "shortDescription": "BadOnion Data gives investors read-only access to Korean real-economy data. Ask for monthly exports and imports by HS code for 26 economies,",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

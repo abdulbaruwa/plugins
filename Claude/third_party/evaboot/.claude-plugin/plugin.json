@@ -1,8 +1,8 @@
 {
   "name": "evaboot",
   "displayName": "Evaboot",
-  "version": "1.0.0+claude.cbfde9ba",
-  "description": "Build LinkedIn Sales Navigator searches, export leads, find and verify emails, and push results to your CRM with Evaboot.",
+  "version": "1.0.0+claude.3310d0f8",
+  "description": "Build Sales Navigator searches from a prompt, export leads and lists, find and verify emails, schedule recurring exports, and push leads to your CRM with Evaboot.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -16,7 +16,11 @@
     "sales navigator",
     "lead export",
     "email finder",
+    "email verification",
+    "lead lists",
+    "recurring exports",
     "crm",
+    "prospecting",
     "mcp"
   ],
   "icon": "./assets/logo.svg"

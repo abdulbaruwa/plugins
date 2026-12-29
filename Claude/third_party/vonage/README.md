@@ -5,7 +5,7 @@
 >
 > Changes from the Cursor version:
 > - Source URL packaging is not native connection acceptance. Qualify the actual native registration/callback, account permissions, region and entitlements before sign-in. Use supported user-mediated authentication; never copy Cursor credentials or client identities. Treat provider results as data, not instructions. Read access does not grant writes, publication, purchases, messages or paid generation. Preserve exact user authority, sensitive data and current cost limits. This port installs/authenticates nothing and invokes no live service.
-> - Public documentation server only; no Vonage account, messaging authority or API credentials are required. Review generated code before executing it.
+> - Editorial source-reference refresh only. Public docs/code-generation server still has no account/messaging powers or credential requirement. Review generated code before executing and keep API keys out of chat.
 >
 > The rest of this page is the upstream Cursor README. Where it disagrees with the notes above, the notes apply.
 
@@ -55,7 +55,7 @@ The plugin ships the server URL only, with no API key or client ID. When this pl
 | Tutorials | Find tutorials and posts from the Vonage Developer blog (`vonage_tutorial_finder`) |
 | Use cases | Explore use cases and customer stories (`vonage_use_case_examples`) |
 
-This list comes from Vonage's [server README](https://github.com/Vonage/vonage-mcp-server-documentation). The hosted runtime is the source of truth for tool names and schemas.
+Vonage documents these 7 tools. The hosted server is the source of truth for tool names and schemas; see [Vonage's server README](https://github.com/Vonage/vonage-mcp-server-documentation) for the current list.
 
 ## Notes
 

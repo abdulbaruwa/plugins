@@ -1,0 +1,35 @@
+{
+  "name": "kcalamari",
+  "description": "Check OAuth setup for meal logging, saved foods and nutrition goals.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://kcalamari.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "kcalamari",
+    "nutrition",
+    "calories",
+    "protein",
+    "macros",
+    "food-diary",
+    "health",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "kcalamari",
+        "shortDescription": "Check OAuth setup for meal logging, saved foods and nutrition goals.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/setup-kcalamari/SKILL.md"
+    }
+  }
+}

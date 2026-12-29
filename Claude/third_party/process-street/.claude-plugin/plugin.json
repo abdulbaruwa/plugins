@@ -1,8 +1,8 @@
 {
   "name": "process-street",
   "displayName": "Process Street",
-  "version": "1.0.0+claude.d685f020",
-  "description": "Work with Process Street workflows, workflow runs, tasks, users, and data sets.",
+  "version": "1.0.0+claude.c1fc709f",
+  "description": "Start and manage workflow runs, assign and update tasks, fill in form fields, record approvals, and edit data set records in Process Street.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,10 +13,14 @@
   "keywords": [
     "process street",
     "workflows",
+    "workflow runs",
     "checklists",
     "sop",
     "operations",
     "tasks",
+    "form fields",
+    "approvals",
+    "data sets",
     "mcp"
   ],
   "icon": "./assets/logo.svg"

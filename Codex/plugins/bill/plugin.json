@@ -1,6 +1,6 @@
 {
   "name": "bill",
-  "description": "Work with bills, vendors, invoices, customers, and payments in BILL.",
+  "description": "Connect BILL to Grok for instant visibility into your company\u2019s payables, receivables, and spend. Search bills, payments, invoices, and card transactions, and summarize what\u2019s due, outstanding, or trending. Access is read-only and runs as each signed-in user: same data, same access, same permissions as BILL itself.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -18,13 +18,13 @@
     "finance",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.2-codex.1",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "BILL",
-        "shortDescription": "Work with bills, vendors, invoices, customers, and payments in BILL.",
+        "shortDescription": "Connect BILL to Grok for instant visibility into your company\u2019s payables, receivables, and spend. Search bills, payments, invoices, and card",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

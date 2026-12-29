@@ -1,6 +1,6 @@
 {
   "name": "binance",
-  "description": "Read live Binance market data, such as futures price tickers.",
+  "description": "Read live Binance market data with no sign-in, including USD\u24c8-M futures prices, price tickers, order books, candlesticks, and funding rates.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -15,16 +15,20 @@
     "market data",
     "futures",
     "prices",
+    "tickers",
+    "order book",
+    "candlesticks",
+    "funding rates",
     "bitcoin",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Binance",
-        "shortDescription": "Read live Binance market data, such as futures price tickers.",
+        "shortDescription": "Read live Binance market data with no sign-in, including USD\u24c8-M futures prices, price tickers, order books, candlesticks, and funding rates.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

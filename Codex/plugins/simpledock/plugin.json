@@ -1,0 +1,33 @@
+{
+  "name": "simpledock",
+  "description": "SimpleDock is dock appointment scheduling for warehouses, distribution centers, and 3PLs.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://simpledock.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "simpledock",
+    "dock-scheduling",
+    "warehouse",
+    "appointments",
+    "carriers",
+    "3pl",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SimpleDock",
+        "shortDescription": "SimpleDock is dock appointment scheduling for warehouses, distribution centers, and 3PLs.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

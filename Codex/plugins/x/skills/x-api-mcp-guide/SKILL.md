@@ -48,3 +48,10 @@ Developer/billing scopes in the source do not authorize purchases, credit change
 ## Encrypted-send metadata
 
 When the supported native encrypted-payload facility supplies `xdk_version` and the actual `send_chat_message` schema accepts or requires it, pass that supplied value unchanged on every authorized send, including replies, reactions, edits and media. Never invent it from a helper/package minimum version. A missing required version or unsupported encryption facility is a capability gap: offer a draft. The Grok helper clone, reset, dependency installation and venv-swap routines in upstream 2.11.2 remain inapplicable.
+
+
+## Connected-app key metadata and rejected sends
+
+A supported native encrypted-payload facility must preserve the complete public-key entries returned for the approved participants, including `connected_apps`, and any facility-supplied `connected_app_conversation_keys` fields accepted by the actual conversation-key tool schema. Do not reduce those entries to a hand-picked subset, reconstruct cryptographic payloads, invent keys, or drop required fields. If the native facility cannot support that metadata, report the capability gap and offer a draft. Keep private keys and chat credentials in supported secure storage.
+
+Treat `connected-app-keys-required`, `invalid-request` with `Invalid participant keys`, and `recipient-key-changed` as validation or capability failures. Only after an explicit rejection that establishes no message was sent may the supported native facility refresh current participant metadata and reprepare the same approved recipient/text at most once. Preserve the same exact authority and its own complete output. If delivery is ambiguous, verify or stop; never automatically resend. Stop on another failure, `skipped_connected_apps`, or unsupported metadata rather than bypassing encryption or using plaintext. Grok helper installation/reset/venv upgrades, the helper-specific chatxdk 0.8.4 minimum and import repair are not native runtime instructions.

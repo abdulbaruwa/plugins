@@ -1,0 +1,22 @@
+{
+  "name": "everything-marketplaces",
+  "displayName": "Everything Marketplaces",
+  "version": "1.0.0+claude.3257781b",
+  "description": "Research marketplaces, find tools, experts and investors, and use the Everything Marketplaces community from your AI assistant. Search 9,500+ community posts, 200+ group chat recordings, the marketplace toolkit and our investor database, go through Marketplace School, and post or reply under your own name once you approve the text. Requires an active Everything Marketplaces membership; you log in with your membership to connect.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.everythingmarketplaces.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "everything marketplaces",
+    "marketplaces",
+    "community",
+    "investors",
+    "experts",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

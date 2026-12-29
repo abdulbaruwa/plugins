@@ -1,6 +1,6 @@
 {
   "name": "axiom",
-  "description": "Search logs, query metrics, follow traces, and build dashboards and alerts in Axiom.",
+  "description": "Query logs, traces, and metrics, explore service maps, and create and manage dashboards, monitors, and notifiers in Axiom.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,19 +12,22 @@
     "axiom",
     "observability",
     "logs",
-    "metrics",
     "traces",
+    "metrics",
+    "apl",
+    "service map",
     "monitoring",
     "alerts",
+    "dashboards",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Axiom",
-        "shortDescription": "Search logs, query metrics, follow traces, and build dashboards and alerts in Axiom.",
+        "shortDescription": "Query logs, traces, and metrics, explore service maps, and create and manage dashboards, monitors, and notifiers in Axiom.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

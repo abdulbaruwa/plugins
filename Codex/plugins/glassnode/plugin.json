@@ -1,6 +1,6 @@
 {
   "name": "glassnode",
-  "description": "Look up the crypto assets Glassnode covers and its on-chain and market data for Bitcoin, Ethereum, and more.",
+  "description": "Look up the crypto assets and metrics Glassnode covers, read metric metadata, and fetch on-chain and market metrics for one or many assets.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,19 +12,20 @@
     "glassnode",
     "crypto",
     "on-chain",
-    "bitcoin",
-    "ethereum",
     "market data",
     "metrics",
+    "bitcoin",
+    "ethereum",
+    "analytics",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Glassnode",
-        "shortDescription": "Look up the crypto assets Glassnode covers and its on-chain and market data for Bitcoin, Ethereum, and more.",
+        "shortDescription": "Look up the crypto assets and metrics Glassnode covers, read metric metadata, and fetch on-chain and market metrics for one or many assets.",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

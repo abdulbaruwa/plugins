@@ -1,0 +1,31 @@
+{
+  "name": "sensya",
+  "description": "Find exercises and plan workouts around time, equipment and training goals.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://sensya.app",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "sensya",
+    "workouts",
+    "exercises",
+    "fitness",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Sensya",
+        "shortDescription": "Find exercises and plan workouts around time, equipment and training goals.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

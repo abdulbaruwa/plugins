@@ -1,0 +1,22 @@
+{
+  "name": "asinrating",
+  "displayName": "ASINRating",
+  "version": "1.0.0+claude.0cdcae6d",
+  "description": "ASINRating is a read-only MCP connector that gives AI agents structured Amazon shopping intelligence: Top-100 BSR rankings, product profiles, price and price-change history, category briefs, and side-by-side comparisons across core subcategories.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.asinrating.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "asinrating",
+    "amazon",
+    "shopping",
+    "product-research",
+    "prices",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

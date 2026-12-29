@@ -1,0 +1,34 @@
+{
+  "name": "nimbata",
+  "description": "Know which marketing drives your calls. Ask about every call, source and campaign in Nimbata, and set up your tracking without leaving the chat.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.nimbata.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "nimbata",
+    "call-tracking",
+    "marketing-attribution",
+    "analytics",
+    "campaigns",
+    "workflows",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Nimbata",
+        "shortDescription": "Know which marketing drives your calls. Ask about every call, source and campaign in Nimbata, and set up your tracking without leaving the c",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      },
+      "onboardingSkill": "./skills/setup-nimbata/SKILL.md"
+    }
+  }
+}

@@ -1,8 +1,8 @@
 {
   "name": "formaloo",
   "displayName": "Formaloo",
-  "version": "1.0.0+claude.7ef45eb9",
-  "description": "Build and manage Formaloo forms, submissions, apps, and integrations.",
+  "version": "1.0.0+claude.2e4266e7",
+  "description": "Build forms with fields, logic, and themes, work with submissions, build apps and dashboards, and set up integrations in Formaloo.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -13,9 +13,13 @@
   "keywords": [
     "formaloo",
     "forms",
+    "surveys",
     "no-code",
     "submissions",
-    "surveys",
+    "dashboards",
+    "data apps",
+    "integrations",
+    "webhooks",
     "mcp"
   ],
   "icon": "./assets/logo.svg"

@@ -1,0 +1,22 @@
+{
+  "name": "yito-ai",
+  "displayName": "Yito AI",
+  "version": "1.0.0+claude.3ebaab3b",
+  "description": "Unified OAuth 2.1 Remote MCP server for 55 AI video, image, avatar & audio models (Kling 3.0, Seedance 2.0, Veo 3.1, Wan 2.7, Hailuo 3, Nano Banana 2, FLUX) with 1.2x API pricing, cheap-first multi-provider failover, and automatic $0 failure refunds.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://yito.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "yito",
+    "ai-video",
+    "ai-image",
+    "avatar",
+    "audio",
+    "mcp"
+  ],
+  "icon": "./assets/logo.svg"
+}

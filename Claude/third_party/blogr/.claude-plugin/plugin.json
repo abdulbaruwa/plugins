@@ -1,0 +1,22 @@
+{
+  "name": "blogr",
+  "displayName": "blogr",
+  "version": "1.0.0+claude.5f8fda18",
+  "description": "Check your SEO content, approve titles, plan your calendar and edit articles in blogr.ai, right from Grok.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://blogr.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "blogr",
+    "seo",
+    "content",
+    "blogging",
+    "articles",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

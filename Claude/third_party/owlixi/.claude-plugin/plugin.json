@@ -1,0 +1,23 @@
+{
+  "name": "owlixi",
+  "displayName": "Owlixi",
+  "version": "1.0.0+claude.b3725bab",
+  "description": "Ask your assistant who called, review bookings and leads, and update your Owlixi AI receptionist, booking settings, chatbot knowledge base and chat widget.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://owlixi.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "owlixi",
+    "ai-receptionist",
+    "calls",
+    "bookings",
+    "leads",
+    "chatbot",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png"
+}

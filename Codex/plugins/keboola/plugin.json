@@ -1,6 +1,6 @@
 {
   "name": "keboola",
-  "description": "Explore and query your Keboola projects, build SQL transformations and flows, and debug failed jobs.",
+  "description": "Explore and query project data, build and run SQL transformations and flows, debug jobs, and manage Data Streams, data apps, and semantic models in Keboola.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -12,18 +12,21 @@
     "keboola",
     "data platform",
     "etl",
-    "sql",
     "data pipelines",
+    "sql",
     "transformations",
+    "flows",
+    "data apps",
+    "semantic models",
     "mcp"
   ],
-  "version": "1.0.0-codex.1",
+  "version": "1.0.0-codex.2",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Keboola",
-        "shortDescription": "Explore and query your Keboola projects, build SQL transformations and flows, and debug failed jobs.",
+        "shortDescription": "Explore and query project data, build and run SQL transformations and flows, debug jobs, and manage Data Streams, data apps, and semantic mo",
         "developerName": "Cursor (community Codex port)",
         "category": "Productivity",
         "logo": "./assets/logo.png"

@@ -1,13 +1,13 @@
 {
   "name": "contextqa",
   "displayName": "ContextQA",
-  "version": "1.0.0+claude.f1ad4846",
-  "description": "Author, run, and debug ContextQA test cases.",
+  "version": "1.0.0+claude.e8fecbb2",
+  "description": "Write, generate, and run browser, mobile, and API tests, investigate failures, analyze pull request impact, and reproduce bugs with ContextQA.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
   },
-  "homepage": "https://contextqa.com",
+  "homepage": "https://mcp.contextqa.com/docs",
   "repository": "https://github.com/cursor/plugins",
   "license": "MIT",
   "keywords": [
@@ -16,6 +16,10 @@
     "qa",
     "test automation",
     "end-to-end tests",
+    "api testing",
+    "test generation",
+    "regression",
+    "bug reproduction",
     "mcp"
   ],
   "icon": "./assets/logo.png"

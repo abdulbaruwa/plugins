@@ -1,0 +1,33 @@
+{
+  "name": "terrads",
+  "description": "Check OAuth setup for drafting ad copy and generating image and video ads.",
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://terrads.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "terrads",
+    "ads",
+    "marketing",
+    "creative",
+    "video",
+    "mcp"
+  ],
+  "version": "1.0.0-codex.1",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Terrads",
+        "shortDescription": "Check OAuth setup for drafting ad copy and generating image and video ads.",
+        "developerName": "Cursor (community Codex port)",
+        "category": "Productivity",
+        "logo": "./assets/logo.svg"
+      },
+      "onboardingSkill": "./skills/setup-terrads/SKILL.md"
+    }
+  }
+}

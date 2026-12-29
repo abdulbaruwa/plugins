@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "okrs-tool": {
+      "type": "streamable-http",
+      "url": "https://go.okrstool.com/api/public/mcp-v2"
+    }
+  }
+}
